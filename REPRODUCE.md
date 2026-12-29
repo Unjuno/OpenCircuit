@@ -32,3 +32,6 @@ root and `python run.py` from experiments/16.
 For [phase 17](experiments/17/reproduction.md) use the phase-specific
 guide. Run `python run.py` from experiments/18 to recount step attribution.
 For phase 19 see [the decomposition guide](experiments/19/reproduction.md).
+Phase 20 uses [synthetic paired retrieval](experiments/20/reproduction.md).
+See [phase 21](experiments/21/reproduction.md) for fresh table replication.
+For transfer across vocabularies see [phase 22](experiments/22/reproduction.md).

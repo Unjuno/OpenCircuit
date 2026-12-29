@@ -24,3 +24,12 @@ See NEXT_TASK.md for next protocol and experiment-level completion criteria.
 Phase 19 failed on both books. Centered effects offered 4 and 1
 exclusive hits vs 4 and 3 for constant effects. Move to controlled
 context retrieval to reduce single-reference ambiguity.
+
+Phases 20–22 used synthetic three-entry tables. Two two-token answers
+must both match. Phase 21 found prior subtraction stronger than static
+MLP effects on comma tables. Phase 22 changed all key and answer tokens.
+Corrected mean reached 92/256 comma and 78/256 newline. Corrected 31m
+won newline with 113/256. Format effects and sample differences remain
+confounded. No unconditional winner. Treat seeds 20–22 as exposed.
+The research objective is active. Run the offline check above then
+follow NEXT_TASK. For new experiments use the phase 21 environment.

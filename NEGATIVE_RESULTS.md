@@ -14,3 +14,13 @@ No phase beat a majority of size-matched control sets on both books.
 Phase 17 branch routing realized none of 21 available rescues. Native
 routing fell one short of the stronger donor. Only one book in phase 18
 had a majority of second-step rescues.
+
+Phase 19 centered source effects did not beat input-independent effects
+on either development book. See the [overlap matrices](experiments/19/summary.json).
+
+Phase 20 centered retrieval failed. Phase 21 static MLP confirmation
+failed against a prior derived from average native logits, despite gains
+vs mean on comma tables. Newline accuracy remained below the best donor.
+
+Phase 22 corrected mean lost 35 paired hits relative to corrected 31m
+on newline tables. Neither format cleared every control.

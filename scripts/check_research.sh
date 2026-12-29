@@ -22,3 +22,12 @@ for phase in 16 18; do
     (cd "$d/$phase" && python run.py)
     cmp "$d/$phase/results.csv" "experiments/$phase/results.csv"
 done
+for phase in 19 20 21 22; do
+    mkdir "$d/$phase"
+    cp experiments/$phase/{audit.csv,evaluate.py} "$d/$phase/"
+    (cd "$d/$phase" && python evaluate.py)
+    for file in results.csv summary.json; do
+        cmp "$d/$phase/$file" "experiments/$phase/$file"
+    done
+done
+python scripts/verify_retrieval.py

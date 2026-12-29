@@ -7,3 +7,6 @@
 
 Phases 13–19 found prompt-independent confounds and failed conditional
 selection. Phase 20 introduces controlled retrieval before further scaling.
+
+Phases 20–22 linked performance to format. Cross formatting within
+table before adding donors or claiming circuit-specific transfer.

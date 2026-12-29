@@ -9,3 +9,7 @@
 
 [17 held-out routing](experiments/17) · [18 step attribution](experiments/18)
 [19 decomposition of native logit effects](experiments/19)
+
+[20 paired two-query retrieval](experiments/20)
+[21 independent table replication](experiments/21)
+[22 vocabulary transfer](experiments/22)

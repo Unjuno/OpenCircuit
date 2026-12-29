@@ -19,3 +19,10 @@ which branch reweighting alone cannot establish.
 
 H4 update. The phase 17 matched branch router abstained on every held-out
 item. H2 remains open because shared directions can confound descriptors.
+
+H2 update. Phase 19 showed that mean branch effects alone can provide
+exclusive correct continuations. Require evidence of input dependence
+before describing these as conditional functions.
+
+H4 next test. Does a frozen conditional choice between corrected paths
+outperform static choices on paired format changes and unseen separators?
