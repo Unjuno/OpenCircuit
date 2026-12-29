@@ -55,3 +55,4 @@ See [phase 39](experiments/39/reproduction.md) and [phase 40](experiments/40/rep
 [Phase 42 lexical shift](experiments/42/reproduction.md)
 [Phase 43 head selection](experiments/43/reproduction.md)
 [44 transfer](experiments/44/reproduction.md) · [45 targeting](experiments/45/reproduction.md) · [46 position control](experiments/46/reproduction.md)
+[47 reverse transfer](experiments/47/reproduction.md)

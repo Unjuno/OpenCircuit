@@ -30,3 +30,4 @@
 [42 lexical shift and matched margins](experiments/42)
 [43 SmolLM2 query sensitivity](experiments/43)
 [44 SmolLM2 response transfer](experiments/44) · [45 targeting](experiments/45) · [46 position control](experiments/46)
+[47 reverse transfer](experiments/47)

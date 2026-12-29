@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 46 without downloading model weights.
+phase 47 without downloading model weights.
 
 ## Paired retrieval
 
@@ -157,3 +157,7 @@ label-aware query selector gained no additional paired solutions.
 [Targeting diagnostics](experiments/45) on the earlier Pythia data
 found positive gains over [position-matched selection](experiments/46)
 and substantial missed rescue opportunities.
+
+[Reversing transfer](experiments/47) gave 15/128 vs 14 for base and
+five for mean. The NLL improvement was clear, but three rescues and
+two losses leave the exact-match difference uncertain.
