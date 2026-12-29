@@ -50,3 +50,4 @@ Phases 56–57 did not establish learned superiority over self or simple confide
 Phase 59 self amplification tied 14m on all four titles. Phase 60 did not establish an NLL benefit for recurring suffixes. Retire lookup-based head choice on prose.
 Phase 61 improved on equal logits but added one hit to the fitted blend and failed to establish lower NLL vs that anchor.
 Phase 62 signed partition predictions had near-zero correlation with observed joint effects. MSE rose on both books and joint EM fell below the calibrated anchor.
+Phase 64 did not confirm magnitude improvement on both titles. Signed forecast MSE remained above the zero forecast.

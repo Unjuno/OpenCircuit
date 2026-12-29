@@ -1,19 +1,15 @@
-# Phase 59 · Check four-title replication
+# Phase 65 · Unseen head pairs
 
-    tail /tmp/log59
-    ps -eo pid,etime,cmd | grep -E 'python (run|evaluate).py|kill -0 15553'
+    tail /tmp/log65
+    ps -C python -o pid,etime,cmd
     git status -sb
 
-Single writer PID 15553 started 128 batches 0–127. A separate shell
-waits to run python evaluate.py --save. Check completed files before
-restarting. In experiments/59 if interrupted without a writer use
+In experiments/65 restart python run.py only if audit.csv is missing
+and no writer is running. Reuse cached batches. Then run
 
-    python run.py && python evaluate.py --save
+    OPENBLAS_NUM_THREADS=1 python evaluate.py --save
 
-Skip inference when audit.csv and environment.json exist. Recount from
-published rows with python evaluate.py. Read hypothesis.md. Require
-all four adjusted EM lower bounds positive and NLL reduction against
-14m above −0.01 at the lower bound. Document title-level effects,
-retire all four books, update scripts/check_research.sh and PR 1.
-If no replication, isolate repeated-context effects from generic
-language modeling. Keep the overarching goal active.
+Require six positive Spearman correlations passing the blocked
+permutation rule. Review joint vs anchor hits and signed MSE
+independently. Archive analysis, extend checks and update PR 1.
+Next distinguish predictable magnitude from beneficial action.

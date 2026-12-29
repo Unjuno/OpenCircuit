@@ -109,3 +109,11 @@ confidence 175. The same gate scored 42/1024 on natural prose and
 degraded NLL vs mean. Retire 5501,5601 and books 158,768. No general
 winner. Phase 59 running on titles 46,140,215,514 with four CPU threads.
 Use the same frozen 14m and 31m. No additional learned weights.
+
+Through phase 64 complete. 59 and 60 did not replicate a general
+prose benefit of head 13. Phase 61 selected head 11, 38/1024 vs 37
+for calibrated interpolation. Phase 62 signed forecasts failed.
+Phase 63 exposed-book rank signal persisted on two fresh titles in
+64, yet MSE improvement only cleared the bound on one. No established
+prose improvement or scaling trend. Retire all sample books in phases
+59–64. Phase 65 uses new books 829 and 7300, CPU, four threads.

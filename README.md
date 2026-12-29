@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 61 without downloading model weights.
+phase 64 without downloading model weights.
 
 ## Paired retrieval
 
@@ -208,3 +208,8 @@ interpolation remains unresolved.
 failed to beat a zero interaction forecast in two books. [An exploratory
 magnitude fit](experiments/63) reduced MSE on one exposed title. It
 cannot determine whether an intervention improves the answer.
+
+[Locked magnitude replication](experiments/64) reduced prediction
+MSE by 10.9% and 7.3% on two fresh titles. The adjusted interval
+included zero for the second, so the joint rule failed. Neither
+title supported a better signed forecast than predicting zero.
