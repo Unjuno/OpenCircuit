@@ -39,3 +39,4 @@ cp experiments/24/run.py "$d/24/"
 for f in router single; do cmp "$d/24/$f.csv" "experiments/24/$f.csv"; done
 (cd experiments/25 && python verify.py)
 (cd experiments/26 && python verify.py)
+python scripts/verify_shift.py

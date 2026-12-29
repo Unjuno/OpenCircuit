@@ -41,3 +41,4 @@ See [phase 26](experiments/26/reproduction.md) for disjoint vocabulary testing.
 
 For [28](experiments/28) use only the published decisions. For
 [29](experiments/29) retain the local states of phases 23, 25 and 26.
+Use the [phase 30 guide](experiments/30) for fourth vocabulary testing.

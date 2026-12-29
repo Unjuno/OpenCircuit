@@ -18,3 +18,4 @@
 [26 frozen lexical transfer](experiments/26)
 
 [28 whole-table reassignment](experiments/28) · [29 unlabelled adjustment](experiments/29)
+[30 fourth vocabulary confirmation](experiments/30)

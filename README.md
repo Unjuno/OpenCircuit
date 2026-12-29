@@ -92,3 +92,9 @@ router. The adjusted difference from the original router included zero.
 [Phase 26](experiments/26) changed all 48 task vocabulary IDs. The
 frozen hybrid reached 430/1024, above raw mean (332) and below a
 format-only selector (443). The phase 25 advantage did not replicate.
+
+[Whole-table reassignment](experiments/28) suggested the action mix
+changed under vocabulary shift. [Centering decision scores](experiments/29)
+helped on exposed data, but on [number-word keys](experiments/30) the
+adjusted router tied fixed corrected mean at 67/1024. This setting
+simultaneously changed the keys and both answer words.
