@@ -56,3 +56,5 @@
 - [80](experiments/80) Early delimiter attribution
 - [81](experiments/81) Third-position delimiter suppression
 - [82](experiments/82) Scale and neighboring head controls
+- [83](experiments/83) Position-specific repair and damage
+- [84](experiments/84) All keys across all cyclic positions

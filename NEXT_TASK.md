@@ -24,3 +24,8 @@ ranking changes are explained by unconditional row-position priors
 using matched permutations on fresh tables. If supported, replicate
 across a different public family before scaling. Keep independent
 model selection and test splits. The standing objective stays active.
+
+Phase 83 complete. Phase 84 is queued after 79 inference and will
+evaluate automatically. Inspect tail /tmp/log84 and process status
+before resuming. There are 36 batches numbered 0–35. Apply the
+same single-writer, recount and documentation steps above.

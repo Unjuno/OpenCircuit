@@ -151,3 +151,11 @@ specificity against six controls including scale and neighbor head.
 Completion requires locked tests, raw audit, interval recount,
 analysis of either sign and PR sync. Continue with new hypotheses.
 Run tail /tmp/log79 and tail /tmp/log82 then follow NEXT_TASK.md.
+
+Phase 83 found similar point improvements at both endpoints but
+no positive lower bound at the first. Phase 84 reserves 8401 and
+8402 for all-key rotation. Require robust hits across all three
+positions and middle-position gain per experiments/84/hypothesis.md.
+The existing queue starts 84 once 79 inference ends. Use tail
+/tmp/log84 and check for a writer before resuming. Cost budgets
+for all three active sweeps are in cost.json. No models updated.
