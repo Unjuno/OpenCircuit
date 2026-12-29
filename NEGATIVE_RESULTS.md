@@ -51,3 +51,4 @@ Phase 59 self amplification tied 14m on all four titles. Phase 60 did not establ
 Phase 61 improved on equal logits but added one hit to the fitted blend and failed to establish lower NLL vs that anchor.
 Phase 62 signed partition predictions had near-zero correlation with observed joint effects. MSE rose on both books and joint EM fell below the calibrated anchor.
 Phase 64 did not confirm magnitude improvement on both titles. Signed forecast MSE remained above the zero forecast.
+Phase 66 top-quarter inspection passed only five of six adjusted comparisons. Reducing joint calls by 75% saves only 15% of the logical passes including singleton work.

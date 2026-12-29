@@ -65,3 +65,4 @@ See [phase 39](experiments/39/reproduction.md) and [phase 40](experiments/40/rep
 [61 calibrated prose search](experiments/61/reproduction.md)
 [62 joint prediction](experiments/62/reproduction.md) · [63 magnitude replay](experiments/63)
 [64 magnitude replication](experiments/64/reproduction.md)
+[65 rank tests](experiments/65/reproduction.md) · [66 budget replay](experiments/66)

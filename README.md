@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 64 without downloading model weights.
+phase 66 without downloading model weights.
 
 ## Paired retrieval
 
@@ -213,3 +213,9 @@ cannot determine whether an intervention improves the answer.
 MSE by 10.9% and 7.3% on two fresh titles. The adjusted interval
 included zero for the second, so the joint rule failed. Neither
 title supported a better signed forecast than predicting zero.
+
+[Unseen pairs](experiments/65) showed positive interaction magnitude
+rank correlations across three head pairs and two books (0.283–0.431).
+[Inspecting only the top quarter](experiments/66) captured 31.8–65.5%
+of absolute interaction, with five of six adjusted bounds above
+uniform inspection. Neither result predicts a beneficial direction.

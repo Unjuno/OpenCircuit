@@ -40,3 +40,4 @@
 [61 calibrated prose search](experiments/61)
 [62 interaction forecast](experiments/62) · [63 magnitude diagnostic](experiments/63)
 [64 magnitude replication](experiments/64)
+[65 unseen head pairs](experiments/65) · [66 inspection budget](experiments/66)
