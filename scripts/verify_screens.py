@@ -11,7 +11,7 @@ def check(phase, books):
         rows = list(csv.DictReader(f))
     with (folder / "results.csv").open() as f:
         table = list(csv.DictReader(f))
-    assert len(rows) == 1024 and len(table) == 30
+    assert len(rows) == 1024 and len(table) == (26 if phase == 15 else 30)
     passes = []
     for j, book in enumerate(books):
         chunk = rows[j * 512 : (j + 1) * 512]
@@ -25,7 +25,11 @@ def check(phase, books):
         controls = [
             s for k, s in hits.items() if k.endswith(("_unrelated", "_attenuate"))
         ]
-        assert len(arms) == 4 and len(controls) == 8
+        if phase == 15:
+            native = list(hits.values())
+            old = set.union(*native[:3])
+            arms, controls = native[3:7], native[7:]
+        assert len(arms) == 4 and len(controls) == (6 if phase == 15 else 8)
         novel = set.union(*arms) - old
         unique = novel - set.union(*controls)
         assert summary[book] == dict(
@@ -51,3 +55,4 @@ def check(phase, books):
 if __name__ == "__main__":
     check(13, ["1661", "98"])
     check(14, ["74", "174"])
+    check(15, ["35", "219"])
