@@ -75,3 +75,14 @@ For phases 73–78 run python evaluate.py within each directory to
 recount tracked outputs once available. Phases 75 and 78 use earlier
 audits. The other four require local donors for fresh inference.
 Follow the phase README, using one writer per run.
+
+Run python scripts/retrieval_cost.py to check cost.json for the
+Pythia sweeps in 73–84. These are analytical full-run budgets,
+including all candidate, masked and audit passes, independent of
+cache hits and completion status. Count a multiply-add as two FLOPs,
+12h² dense weights per layer and 4L²h attention operations per layer
+for sequence length L and width h. Include vocabulary projection at
+scored positions. Exclude softmax, norms, activation functions,
+selector arithmetic, table generation and statistical analysis.
+Repeated model calls share parameters. Post hoc recounts have zero
+donor calls. Runtime in environment.json may include CPU contention.
