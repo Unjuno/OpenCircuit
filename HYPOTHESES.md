@@ -56,3 +56,7 @@ H3 rank ordering has evidence across three unseen pairs within two layers of 14m
 H3 scale control supersedes partition shift for ranking. H4 remains open. Larger impact has not established benefit. Phase 69 measures both directions.
 H6 width alone failed to improve fixed transfer. Phase 71 tests H8 by freezing the two-donor selector and adding an optional response path.
 H8 missed all two-action headroom in phase 71. Test a later decision on a shared generated prefix.
+
+H4 remains unresolved for longer targets. Phase 76 showed a prefix
+gain alongside a complete-match loss. Phase 77 favored fixed self
+descriptively. Phase 78 supports a fresh conditional switch test.

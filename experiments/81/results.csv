@@ -1,0 +1,7 @@
+method,raw_pairs,masked_pairs,early_queries,rescued_queries
+14m,1,1,249,27
+31m,1,1,143,6
+mean,0,1,270,15
+self,1,2,278,35
+transfer,1,1,193,5
+gate,1,4,279,23

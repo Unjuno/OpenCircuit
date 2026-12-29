@@ -27,3 +27,7 @@ Use phase 67 to compare absolute interaction forecasts against marginal response
 Phase 70 returns to lookup with a third donor width. Distinguish extra candidate opportunities from realized EM.
 Measure realized gains and damage vs the frozen incumbent before considering more donors. Verify head-selection rules on independent families and genuinely different tasks.
 Assess three-token free rollout and shared-prefix decisions before larger model banks.
+
+Replicate agreement switches (79), isolate early separators (81),
+and test response specificity (82). Before scaling, require
+independent model families and open generation beyond lookup.

@@ -60,3 +60,7 @@ Phase 71 lost one pair without rescuing any. Phase 72 found 100 potential additi
 Phases 73–75 failed the free rollout superiority, shared-prefix
 superiority and majority wrong-row hypotheses. More than four fifths
 of rollout failures used at least one out-of-column word.
+
+Phase 76 moved errors to the last step. Phase 77 failed constrained
+superiority against the best donor and fixed amplification.
+Phase 81 recovered 23/279 premature separators and failed all four strict lower-bound tests.

@@ -52,3 +52,7 @@
 - [76](experiments/76) Matched modifier position
 - [77](experiments/77) Constrained whole-value ranking
 - [78](experiments/78) Agreement-stratified switch randomization
+- [79](experiments/79) Independent shared-prefix replication
+- [80](experiments/80) Early delimiter attribution
+- [81](experiments/81) Third-position delimiter suppression
+- [82](experiments/82) Scale and neighboring head controls

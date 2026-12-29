@@ -245,3 +245,10 @@ answer access. The learned gate missed the additional opportunities.
 outside the candidate column. On a separate two-token test,
 [shared-prefix switching](experiments/74) gained seven net pairs
 over the incumbent with an inconclusive simultaneous interval.
+
+[Reordering values](experiments/76) improved first-token accuracy
+but reduced complete success. [Premature separators](experiments/80)
+explained 310 of 346 late errors. With [candidate ranking](experiments/77)
+the selector reached 158/512 vs 155 best donor and 170 fixed self.
+[Matched random switching](experiments/78) suggests a separate
+two-token routing signal that requires independent replication.
