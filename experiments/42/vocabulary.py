@@ -1,3 +1,4 @@
+from pathlib import Path
 import json
 import numpy as np
 from tokenizers import Tokenizer
@@ -5,7 +6,7 @@ from tokenizers import Tokenizer
 
 def shift(rows):
     tok = Tokenizer.from_file("/tmp/14/tokenizer.json")
-    words = json.load(open("config.yaml"))["words"]
+    words = json.loads(Path("config.yaml").read_text())["words"]
     ids = np.array(
         [[tok.encode(" " + w).ids for w in group.split()] for group in words]
     )
