@@ -117,3 +117,14 @@ Phase 63 exposed-book rank signal persisted on two fresh titles in
 64, yet MSE improvement only cleared the bound on one. No established
 prose improvement or scaling trend. Retire all sample books in phases
 59–64. Phase 65 uses new books 829 and 7300, CPU, four threads.
+
+Through 70 complete. Phase 65 magnitude ranks correlated on six
+pair-title cells but simpler weighted norm products led in 67.
+Targeting large responses and flipping signs failed to give a
+general gain (68–69). Phase 70 on 128 fresh lookup tables showed
+70m transfer at 109/512 vs 169 for to31, 168 self and 141 mean3.
+The extra path added 11 oracle opportunities. Retire seed 7001 and
+all phase 65–69 texts. Phase 71 is running on fresh 7101. Four CPU
+threads and 16 GiB RAM available. Three donor files in /tmp/14,
+/tmp/31, /tmp/70. The locked phase 56 gate is checked against all
+2,048 original decisions. No established scaling gain. See NEXT_TASK.md.

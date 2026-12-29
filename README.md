@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 69 without downloading model weights.
+phase 70 without downloading model weights.
 
 ## Paired retrieval
 
@@ -229,3 +229,8 @@ but worse average first-token log probability changes.
 [Sign reversal](experiments/69) did not recover the loss in the
 highest-response quartile. Its average symmetric normalization
 penalty exceeded that for smaller responses by 0.011 nats.
+
+[Adding a wider recipient](experiments/70) improved 70m from 58 to
+109/512 but trailed transfer to 31m at 169. The label-aware query
+ceiling rose from 307 to 318. A usable gate must realize such gains
+without access to answers.

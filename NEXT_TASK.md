@@ -1,15 +1,22 @@
-# Phase 65 · Unseen head pairs
+# Phase 71 · Incremental capability
 
-    tail /tmp/log65
-    ps -C python -o pid,etime,cmd
+    tail /tmp/log71
+    tail /tmp/gate71
+    ps -eo pid,etime,cmd | grep -E 'python (run|policy|evaluate).py|kill -0 18957'
     git status -sb
 
-In experiments/65 restart python run.py only if audit.csv is missing
-and no writer is running. Reuse cached batches. Then run
+Inference PID 18957 runs 112 batches numbered 0–111 with per-batch
+cache. A waiting shell starts policy.py and evaluate.py --save after
+inference exits. Avoid duplicate writers. Check existing outputs first.
+If interrupted, in experiments/71 with no live writer
 
-    OPENBLAS_NUM_THREADS=1 python evaluate.py --save
+    export OPENBLAS_NUM_THREADS=1
+    python run.py && python policy.py && python evaluate.py --save
 
-Require six positive Spearman correlations passing the blocked
-permutation rule. Review joint vs anchor hits and signed MSE
-independently. Archive analysis, extend checks and update PR 1.
-Next distinguish predictable magnitude from beneficial action.
+Skip existing completed stages. Keep incumbent.json frozen. Verify
+all eight simultaneous comparisons and the required extra success.
+Report interventions, base harm, oracle and held-out performance.
+If few overrides, quantify the per-query opportunity under incumbent
+plus to70 separately from the full bank. Document both signs, extend
+scripts/check_research.sh, commit and update PR 1. Continue across
+phase boundaries. There is no established multi-family scaling gain.
