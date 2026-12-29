@@ -19,3 +19,4 @@ Phase 41 tests out-of-envelope successes prospectively before changing the vocab
 Screen SmolLM2 heads in phase 43 before committing to a new response bank.
 Test reverse SmolLM2 transfer before fitting a gate. If oracle gains remain absent, change the circuit or task. Test Pythia rescue and harm separately on fresh templates.
 Phase 49 tests abstention in SmolLM2. Phase 51 tests a full-menu format comparator on fresh paired tables. Then isolate whether conditional computation is needed within formats.
+Compare fixed paths with trained policies by format (55), then learn receiver selection with both self and transfer in the menu on crossed delimiters (56).

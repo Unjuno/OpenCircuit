@@ -1,23 +1,20 @@
-# Monitor phase 49 and phase 51
+# Phase 55 and 56
 
-    tail /tmp/log49
-    tail /tmp/log51
-    ps -eo pid,etime,cmd | grep -E 'python (run|policy|evaluate).py|kill -0 13095'
+    tail /tmp/log55
+    tail /tmp/log56
+    ps -eo pid,etime,cmd | grep -E 'python (run|policy|evaluate).py|kill -0 14817'
     git status -sb
 
-Phase 49 seed 4901, 56 batches numbered 0–55. A waiting shell runs
-policy.py and evaluate.py --save when inference PID 13095 exits.
-A second waiting shell launches the entire phase 51 pipeline then
-(seed 5101, 84 batches numbered 0–83). Check for completed files or
-existing jobs before restarting. Reuse caches and avoid a second writer.
-For interrupted stages without a live job, from the relevant folder
+Phase 55 (seed 5501) runs 84 batches then policy and evaluation.
+Phase 56 (seed 5601) waits for PID 14817 to exit then runs 88 batches,
+policy and evaluation. Do not duplicate running writers. In either
+directory if interrupted, skip existing outputs and resume with
 
     export OPENBLAS_NUM_THREADS=1
     python run.py && python policy.py && python evaluate.py --save
 
-Skip steps already saved. Phase 51 depends on local phase 48 features.
-Read the respective hypotheses, recount both, document negative and
-positive evidence, extend scripts/check_research.sh, commit and update
-PR 1. Require all paired lower bounds positive for either primary rule
-and fewer harms for phase 49. If the phase 51 gate fails vs format
-selection, compare simpler within-format rules. Continue across PRs.
+Use the locked protocols. Phase 55 compares format-specific gate choice
+with a fixed rule. Phase 56 selects the recipient on crossed formats.
+Inspect all paired intervals, damage and limitations. Update records,
+offline checks and PR 1. Continue toward independent tasks and model
+families even after positive results.

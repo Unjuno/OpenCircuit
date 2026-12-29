@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 47 without downloading model weights.
+phase 54 without downloading model weights.
 
 ## Paired retrieval
 
@@ -175,3 +175,10 @@ found little headroom. On [fresh Pythia format pairs](experiments/51),
 mixed training reached 373/1024 vs 368 for a validation-selected
 format rule. The difference was inconclusive. [Deferring deletion](experiments/54)
 failed the prespecified accuracy tolerance.
+
+[Source-only amplification](experiments/52) changes the interpretation.
+With colon/comma it solved 231/512 vs 91 for cross-model transfer.
+With equals/newline transfer solved 218 vs 110 for amplification and
+152 for mean. Twenty-eight transfer successes exceeded the expanded
+interpolation oracle on that format. The preferred recipient depends
+on punctuation in this task.

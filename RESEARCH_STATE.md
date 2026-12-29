@@ -94,3 +94,11 @@ margin reached 414/1024 vs fixed transfer 350, though on equals alone
 transfer led 255 vs 241. These are exposed data. Retire 4701 and 4801.
 No single method is established across tasks. Phase 49 inference active
 and 51 queued sequentially on four CPU threads. See NEXT_TASK.md.
+
+49,51–54 complete. SmolLM2 gate selected transfer on all 512 test
+queries, 29/256 vs 22 for base. Threshold search adds at most one.
+Pythia mixed gate 373 vs format rule 368, no established advantage.
+Phase 52 fixed self response leads on colon/comma at 231/512 while
+transfer leads on equals/newline at 218/512. These are task-specific
+controls. Retire 4901,5101,5201. Phase 55 active, 56 queued. Both
+use frozen Pythia 14m and 31m, CPU with four threads. No scaling claim.

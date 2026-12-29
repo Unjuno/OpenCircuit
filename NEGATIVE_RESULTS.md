@@ -44,3 +44,4 @@ Phase 42 showed lower absolute paired retrieval on a changed inventory (219 vs 3
 Phase 44 rejected a fixed SmolLM2 base to Instruct transfer gain. Both solved one pair vs 11 for the stronger base. No extra oracle pairs. Phase 45 missed more than half of possible transfer rescues on all three Pythia books.
 Phase 48 explicit rescue and harm classifiers missed the strongest donor after formatting changed. Phase 50 mixed training did not surpass constant transfer on equals/newline.
 Phase 49 never abstained. Phase 53 threshold search reached only 30 vs 29/256. Phase 51 did not establish superiority over five-path format choice. Phase 54 delayed deletion failed the accuracy tolerance.
+Phase 52 showed cross-model transfer trailing self amplification by 140 pairs on colon/comma. Always compare both recipients on this lookup task.

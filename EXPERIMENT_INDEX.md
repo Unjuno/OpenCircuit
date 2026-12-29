@@ -33,3 +33,4 @@
 [47 reverse transfer](experiments/47)
 [48 format shift](experiments/48) · [50 cross-fit analysis](experiments/50)
 [49 SmolLM2 abstention](experiments/49) · [51 format baseline](experiments/51) · [53 threshold ceiling](experiments/53) · [54 deferred intervention](experiments/54)
+[52 amplification controls](experiments/52)

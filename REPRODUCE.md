@@ -58,3 +58,4 @@ See [phase 39](experiments/39/reproduction.md) and [phase 40](experiments/40/rep
 [47 reverse transfer](experiments/47/reproduction.md)
 [48 format shift](experiments/48/reproduction.md) · [50 diagnostic](experiments/50/reproduction.md)
 [49 abstention](experiments/49/reproduction.md) · [51 paired replication](experiments/51/reproduction.md) · [53 margin sweep](experiments/53/reproduction.md) · [54 intervention timing](experiments/54/reproduction.md)
+[52 amplification controls](experiments/52/reproduction.md)
