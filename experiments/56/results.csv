@@ -1,0 +1,9 @@
+path,colon_comma,equals_newline,colon_newline,equals_comma,familiar,crossed,self_queries,transfer_queries
+14m,68,54,67,29,122,96,0,0
+31m,10,67,42,18,77,60,0,0
+mean,49,79,84,46,128,130,0,0
+self,119,70,98,68,189,166,2048,0
+transfer,48,120,96,55,168,151,0,2048
+gate,121,102,104,73,223,177,652,679
+separator,119,120,98,55,239,153,1024,1024
+ending,119,120,96,68,239,164,1024,1024
