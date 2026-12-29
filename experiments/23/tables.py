@@ -49,3 +49,23 @@ def data(seed=22):
     assert np.array_equal(x[::2, 17:], x[::2, 2:4])
     assert np.array_equal(x[1::2, 17:], x[1::2, 12:14])
     return x
+
+
+def crossed(seed=23):
+    base = data(seed)[:1024]
+    idx = [0, 2, 3, 5, 7, 8, 10, 12, 13]
+
+    def signatures(rows):
+        return {tuple(sorted(map(tuple, r.reshape(3, 3)))) for r in rows[::2, idx]}
+
+    assert len(signatures(base)) == 512
+    assert not signatures(base) & signatures(data(22))
+    tok = Tokenizer.from_file("/tmp/14/tokenizer.json")
+    forms = []
+    for sep in [":", " ="]:
+        for end in [",", "\n"]:
+            a = base.copy()
+            a[:, [1, 6, 11, 16]] = tok.encode(sep).ids
+            a[:, [4, 9, 14]] = tok.encode(end).ids
+            forms.append(a.reshape(512, 2, 19))
+    return np.stack(forms, axis=1).reshape(-1, 19)
