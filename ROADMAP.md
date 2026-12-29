@@ -26,3 +26,4 @@ Phase 65 tests interaction magnitude rank on three disjoint pairs. Predicting ma
 Use phase 67 to compare absolute interaction forecasts against marginal response size. Separate direction prediction from uncertainty detection.
 Phase 70 returns to lookup with a third donor width. Distinguish extra candidate opportunities from realized EM.
 Measure realized gains and damage vs the frozen incumbent before considering more donors. Verify head-selection rules on independent families and genuinely different tasks.
+Assess three-token free rollout and shared-prefix decisions before larger model banks.

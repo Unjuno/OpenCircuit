@@ -55,3 +55,4 @@ Phase 66 top-quarter inspection passed only five of six adjusted comparisons. Re
 Phase 67 absolute partition shift lost to both response norm products. Phase 68 targeting the highest weighted quartile increased absolute changes but did not rescue any exact hits.
 Phase 69 showed no reversal benefit. A large response marks a higher symmetric penalty and cannot justify intervention by itself.
 Phase 70 wider recipient trailed both self and to31 despite extra oracle opportunities.
+Phase 71 lost one pair without rescuing any. Phase 72 found 100 potential additions with label-aware query choice, and no improvement over matched switching.

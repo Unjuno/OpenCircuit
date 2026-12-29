@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 70 without downloading model weights.
+phase 72 without downloading model weights.
 
 ## Paired retrieval
 
@@ -234,3 +234,8 @@ penalty exceeded that for smaller responses by 0.011 nats.
 109/512 but trailed transfer to 31m at 169. The label-aware query
 ceiling rose from 307 to 318. A usable gate must realize such gains
 without access to answers.
+
+[Adding a separate override](experiments/71) to the frozen gate
+selected the 70m response twice, reducing paired hits from 364 to
+363/1024. The [two-action ceiling](experiments/72) was 464 with
+answer access. The learned gate missed the additional opportunities.
