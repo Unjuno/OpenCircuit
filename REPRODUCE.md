@@ -51,3 +51,4 @@ For [33](experiments/33), [34](experiments/34), [35](experiments/35),
 directory with the phase 11 Pythia files. No books required.
 Keep phase 37 features locally to [run phase 38](experiments/38).
 See [phase 39](experiments/39/reproduction.md) and [phase 40](experiments/40/reproduction.md) for independent CSV checks and model replay.
+[Phase 41 prospective replication](experiments/41/reproduction.md)

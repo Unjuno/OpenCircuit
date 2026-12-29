@@ -74,3 +74,4 @@ Phase 39 full head 13 gate leads on noun retrieval (321/1024 vs 269
 and 182). Its advantage over score-only access is unresolved. Ten
 tables survived the phase 40 retrospective oracle. Retire 3901,3902.
 Phase 41 preregistered with fresh 4101,4102. Same CPU and donor files.
+Phase 41 passed the prospective criterion on 13 out-of-envelope hits, with 340/1024 full vs 278 best donor. Seeds 4101 and 4102 retired. See phase 42 for the new inventory and matched margin.

@@ -26,3 +26,4 @@
 [33 head screen](experiments/33) · [34 joint removal](experiments/34) · [35 position-specific replication](experiments/35) · [36 cross-model response](experiments/36) · [37 routing](experiments/37)
 [38 feature and action controls](experiments/38)
 [39 large paired replication](experiments/39) · [40 continuous mixture oracle](experiments/40)
+[41 prospective interpolation test](experiments/41)

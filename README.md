@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 40 without downloading model weights.
+phase 41 without downloading model weights.
 
 ## Paired retrieval
 
@@ -135,3 +135,8 @@ for improvement over the best donor was +2.73 to +7.42 percentage
 points. The comparison against routing with head scores alone remained
 inconclusive. [Ten successes](experiments/40) were beyond even
 token-specific convex interpolation of the two donors' logits.
+
+[Prospective replication](experiments/41) reached 340/1024 vs 278
+for the best donor and 213 for mean. All seven paired comparisons
+passed. Thirteen successes were outside per-token convex interpolation.
+These results concern synthetic lookup with the same Pythia pair.
