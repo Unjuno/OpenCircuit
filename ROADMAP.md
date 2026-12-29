@@ -21,3 +21,4 @@ Test reverse SmolLM2 transfer before fitting a gate. If oracle gains remain abse
 Phase 49 tests abstention in SmolLM2. Phase 51 tests a full-menu format comparator on fresh paired tables. Then isolate whether conditional computation is needed within formats.
 Compare fixed paths with trained policies by format (55), then learn receiver selection with both self and transfer in the menu on crossed delimiters (56).
 Phase 59 checks four new titles for self amplification beyond neighboring head effects. If prose gains fail, localize copying versus generic prediction before a new gate.
+Test H3 with a label-free interaction forecast in phase 62. Separate the forecast cost from the joint evaluation.

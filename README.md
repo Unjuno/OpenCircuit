@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 60 without downloading model weights.
+phase 61 without downloading model weights.
 
 ## Paired retrieval
 
@@ -198,3 +198,8 @@ mean, with worse NLL than mean. No general language gain established.
 [Four new prose titles](experiments/59) gave 118/4096 for both
 14m and self amplification vs 178 for 31m. [Recurring contexts](experiments/60)
 did not restore the gain. These results limit the lookup interpretation.
+
+[Direct selection on prose](experiments/61) improved two-token hits to
+38/1024 vs 34 for the best individual donor, 33 for equal logits and
+37 for calibrated interpolation. The incremental effect over calibrated
+interpolation remains unresolved.
