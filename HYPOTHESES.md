@@ -30,3 +30,7 @@ outperform static choices on paired format changes and unseen separators?
 H4 update. In phase 23 learned choice beat mean on crossed synthetic
 retrieval but failed the separator control. Whole-table reassignment
 reduced hits in phase 24. This does not establish cross-family routing.
+
+H4. Phase 26 did not retain a significant association with table
+identity in phase 28. Separate changes in the frequency of a decision
+from its relationship to correctness before changing features.

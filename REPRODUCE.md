@@ -38,3 +38,6 @@ For transfer across vocabularies see [phase 22](experiments/22/reproduction.md).
 For [23](experiments/23/reproduction.md) and [24](experiments/24) use the linked instructions.
 Keep phase 23 states locally for [phase 25](experiments/25/reproduction.md).
 See [phase 26](experiments/26/reproduction.md) for disjoint vocabulary testing.
+
+For [28](experiments/28) use only the published decisions. For
+[29](experiments/29) retain the local states of phases 23, 25 and 26.

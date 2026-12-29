@@ -16,3 +16,5 @@
 [23 crossed formats](experiments/23) · [24 decision permutation](experiments/24)
 [25 separator fallback](experiments/25)
 [26 frozen lexical transfer](experiments/26)
+
+[28 whole-table reassignment](experiments/28) · [29 unlabelled adjustment](experiments/29)
