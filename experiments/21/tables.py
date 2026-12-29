@@ -2,7 +2,7 @@ import numpy as np
 from tokenizers import Tokenizer
 
 
-def data():
+def data(seed=21):
     tok = Tokenizer.from_file("/tmp/14/tokenizer.json")
 
     def ids(words):
@@ -18,7 +18,7 @@ def data():
         "dog cat bird fish car tree house book sun moon star road rock ball boat chair"
     )
     assert len(set(keys + colors + nouns)) == 48
-    rng = np.random.default_rng(21)
+    rng = np.random.default_rng(seed)
     rows = []
     seen = set()
     for fmt, n in [(0, 128), (1, 128), (0, 256), (1, 256)]:
