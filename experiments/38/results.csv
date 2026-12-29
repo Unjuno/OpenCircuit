@@ -1,0 +1,8 @@
+method,hits,rescue_vs_14m,harm_vs_14m,exclusive,transfer_queries,exclusive_with_transfer,requires_transfer
+14m,72,0,0,0,0,0,0
+31m,7,3,68,0,0,0,0
+mean,46,9,35,0,0,0,0
+native,72,3,3,1,0,0,0
+action_only,72,5,5,4,76,4,3
+feature_only,75,7,4,1,0,0,0
+full,80,12,4,10,88,10,7
