@@ -98,3 +98,9 @@ changed under vocabulary shift. [Centering decision scores](experiments/29)
 helped on exposed data, but on [number-word keys](experiments/30) the
 adjusted router tied fixed corrected mean at 67/1024. This setting
 simultaneously changed the keys and both answer words.
+
+The [lexical transfer research note](docs/papers/lexical_transfer.md)
+summarizes matched comparisons, permutation controls and limitations.
+[Phase 31](experiments/31) separated changes to keys and values on
+identical tables. With fixed corrected mean, replacing letter keys
+by number words alone reduced paired retrieval from 53/128 to 3/128.

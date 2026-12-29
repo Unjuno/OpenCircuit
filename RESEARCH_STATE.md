@@ -42,3 +42,10 @@ learned comparator. No general winner. Seed 20 bias, seed 23 training
 and validation, seeds 23 and 25 tests are exposed. Phase 23 local
 states.npz can be regenerated from the phase 11 models on four CPU
 threads with 16 GiB available. Run bash scripts/check_research.sh.
+
+Phases 26–31. Frozen override lost to format-only selection on a third
+vocabulary. Per-format centering tied fixed corrected mean on the fourth.
+Matched substitutions implicated number-word keys more strongly than
+answer replacement. See docs/papers/lexical_transfer.md. Retire all
+seed 26, 27, 30 and 31 evaluation tables. Source-family comparisons
+must control for shared ancestry and prompt conventions.
