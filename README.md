@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 54 without downloading model weights.
+phase 55 without downloading model weights.
 
 ## Paired retrieval
 
@@ -182,3 +182,9 @@ With equals/newline transfer solved 218 vs 110 for amplification and
 152 for mean. Twenty-eight transfer successes exceeded the expanded
 interpolation oracle on that format. The preferred recipient depends
 on punctuation in this task.
+
+[Format-specific validation](experiments/55) chose the colon-trained
+selector on colon/comma and fixed transfer on equals/newline. It
+solved 402/1024 vs 350 for fixed format actions. Its advantage over
+the mixed selector at 386 was inconclusive. This comparison omitted
+the self amplification action.
