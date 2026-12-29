@@ -2,7 +2,7 @@ import numpy as np
 from tokenizers import Tokenizer
 
 
-def data(seed=21):
+def data(seed=22):
     tok = Tokenizer.from_file("/tmp/14/tokenizer.json")
 
     def ids(words):
@@ -18,6 +18,16 @@ def data(seed=21):
         "dog cat bird fish car tree house book sun moon star road rock ball boat chair"
     )
     assert len(set(keys + colors + nouns)) == 48
+    if seed != 20:
+        old = set(keys + colors + nouns)
+        keys = ids("a b c d e f g h i j k l m n o p")
+        colors = ids(
+            "large small long short tall high low deep soft hard warm cold fast slow old young"
+        )
+        nouns = ids(
+            "bear lion tiger horse sheep mouse lake ocean river sky mountain city village wall door window"
+        )
+        assert len(set(keys + colors + nouns) - old) == 48
     rng = np.random.default_rng(seed)
     rows = []
     seen = set()
