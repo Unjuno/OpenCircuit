@@ -61,3 +61,4 @@ done
 (cd experiments/37 && python verify.py)
 (cd experiments/38 && python verify.py)
 (cd experiments/39 && python verify.py)
+(cd experiments/40 && python verify.py)
