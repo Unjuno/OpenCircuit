@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 66 without downloading model weights.
+phase 68 without downloading model weights.
 
 ## Paired retrieval
 
@@ -219,3 +219,9 @@ rank correlations across three head pairs and two books (0.283–0.431).
 [Inspecting only the top quarter](experiments/66) captured 31.8–65.5%
 of absolute interaction, with five of six adjusted bounds above
 uniform inspection. Neither result predicts a beneficial direction.
+
+[Stronger scale controls](experiments/67) outperformed the partition
+forecast in all six cells. The average rank correlations were 0.483
+for weighted response size vs 0.355 for the partition forecast.
+[Large response](experiments/68) identified larger absolute changes
+but worse average first-token log probability changes.

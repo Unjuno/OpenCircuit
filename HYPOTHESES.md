@@ -53,3 +53,4 @@ H4 is unresolved against a simple two-path confidence control. Phase 58 limits t
 H1 needs task-aware selection. Phase 61 screens all 24 query heads in prose directly against temperature-scaled interpolation.
 H3 signed and absolute interaction predictions are distinct. Phase 62 failed on signed MSE. Phase 63 was an exposed-book diagnostic only.
 H3 rank ordering has evidence across three unseen pairs within two layers of 14m. Test whether single-response scale explains it in phase 67. Positive utility remains unestablished.
+H3 scale control supersedes partition shift for ranking. H4 remains open. Larger impact has not established benefit. Phase 69 measures both directions.

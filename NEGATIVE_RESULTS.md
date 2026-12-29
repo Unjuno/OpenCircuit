@@ -52,3 +52,4 @@ Phase 61 improved on equal logits but added one hit to the fitted blend and fail
 Phase 62 signed partition predictions had near-zero correlation with observed joint effects. MSE rose on both books and joint EM fell below the calibrated anchor.
 Phase 64 did not confirm magnitude improvement on both titles. Signed forecast MSE remained above the zero forecast.
 Phase 66 top-quarter inspection passed only five of six adjusted comparisons. Reducing joint calls by 75% saves only 15% of the logical passes including singleton work.
+Phase 67 absolute partition shift lost to both response norm products. Phase 68 targeting the highest weighted quartile increased absolute changes but did not rescue any exact hits.
