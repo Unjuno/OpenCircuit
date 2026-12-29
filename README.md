@@ -50,3 +50,15 @@ See [research state](RESEARCH_STATE.md) for open questions.
 attenuation and unrelated updates on Moby Dick. Fixed transfer rescued
 zero mean errors and lost two correct answers. Even perfect selection
 between these two paths would tie mean on this sample.
+
+## Candidate availability and routing
+
+[Phases 13](experiments/13/analysis.md) and [14](experiments/14/analysis.md)
+examined early and late translated branches, with a second source size.
+They failed the two-book control criterion. In [phase 15](experiments/15)
+we instead removed final branches to measure their native logit effects.
+Adding a fraction of these effects to mean logits produced a candidate
+set with eight exclusive hits on each development book. This counts
+opportunities under hindsight selection. [Phase 16](experiments/16)
+found that an equal-size control set often covered more on one book.
+[Phase 17](experiments/17) evaluates selection on a third book.

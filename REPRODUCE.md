@@ -23,3 +23,11 @@ No external model downloads needed for phases 01–10. The phase 10 summary is i
 
 For phase 11 use the [separate public model instructions](experiments/11/reproduction.md).
 For phase 12 follow [these steps](experiments/12/reproduction.md).
+
+For phases [13](experiments/13/reproduction.md), [14](experiments/14/reproduction.md)
+and [15](experiments/15/reproduction.md), follow each guide.
+Without model downloads, run `python scripts/verify_screens.py` from
+root and `python run.py` from experiments/16.
+
+For [phase 17](experiments/17/reproduction.md) use the phase-specific
+guide. Run `python run.py` from experiments/18 to recount step attribution.

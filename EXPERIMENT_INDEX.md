@@ -4,3 +4,7 @@
 
 [11 cross-width Pythia](experiments/11/README.md) · [Alice](experiments/11/results.csv) · [Frankenstein](experiments/11/fresh.json)
 [12 attenuation controls](experiments/12/README.md) · [results](experiments/12/results.csv)
+
+[13 intermediate circuits](experiments/13) · [14 larger source](experiments/14) · [15 output effects](experiments/15) · [16 matched budgets](experiments/16)
+
+[17 held-out routing](experiments/17) · [18 step attribution](experiments/18)

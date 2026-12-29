@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Run from repository root. No model files needed.
+set -euo pipefail
+export OPENBLAS_NUM_THREADS=1
+python verify.py
+(cd experiments/12 && python verify.py)
+(cd experiments/13 && python -m unittest)
+python scripts/verify_screens.py
+(cd experiments/17 && python -m unittest && python verify.py)
+(cd experiments/18 && python -m unittest)
+# Recount the diagnostics in a clean temporary tree to preserve snapshots.
+d=$(mktemp -d)
+trap 'rm -rf "$d"' EXIT
+mkdir -p "$d"/{13,14,15,16,17,18}
+for phase in 13 14 15; do
+    cp experiments/$phase/{audit.csv,summary.json} "$d/$phase/"
+done
+cp experiments/16/run.py "$d/16/"
+cp experiments/17/audit.csv "$d/17/"
+cp experiments/18/{run.py,agreement.csv} "$d/18/"
+for phase in 16 18; do
+    (cd "$d/$phase" && python run.py)
+    cmp "$d/$phase/results.csv" "experiments/$phase/results.csv"
+done

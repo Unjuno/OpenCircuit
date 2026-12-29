@@ -11,3 +11,8 @@
 | H7 | Fewer generated tokens suffice at matched accuracy and reported FLOPs. |
 | H8 | Adding a donor with frozen prior connectors improves held-out EM. |
 H1 update — phase 12 fixed transfer vs attenuation was inconclusive. H4 gated transfer tied mean.
+
+Phase 13–16 update. H1 remains unresolved. Different perturbations can
+recover the same reference. H4 requires a held-out test of selection
+using only prompt-derived features. H5 requires a joint-path comparison,
+which branch reweighting alone cannot establish.
