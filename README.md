@@ -2,7 +2,7 @@
 
 Can we assemble useful computation from frozen Transformer blocks while preserving answers the original models already get right?
 
-OpenCircuit studies how to identify **when a block should intervene**. We measure gains over both the best individual donor and a simple ensemble, and count correct answers lost along the way. The long-term question is whether reusable computations from public models can accumulate at very large scale with limited additional training. The experiments here use small CPU models. No frontier or trillion-parameter performance has been demonstrated.
+OpenCircuit studies how to identify **when a block should intervene**. We measure gains over both the best individual donor and a simple ensemble, and count correct answers lost along the way. The long-term question is whether reusable computations from public models can accumulate at very large scale with limited additional training. The experiments run on CPU, including two public Pythia checkpoints. No frontier or trillion-parameter performance has been demonstrated.
 
 [日本語の研究概要](RESEARCH.ja.md) · [Run the experiments](REPRODUCE.md) · [Phase 10 design](experiments/10/README.md)
 
@@ -34,5 +34,14 @@ The net-gain gate beat mean logits on all ten addition banks. Compared with the 
 | [08](experiments/08/README.txt) | Do parallel paths protect existing answers? | Mean logits won 13/16 at 32 donors on product comparison. |
 | [09](experiments/09/README.txt) | Can cross-circuit interaction repair unanimous errors? | Guarded residual routing recovered 8 with zero unanimous losses in that sample. |
 | [10](experiments/10) | Can native activations guide interventions? | Task-dependent gains and limited transfer. |
+| [11](experiments/11) | Can cross-width Pythia patches beat mean logits? | Both learned policies abstained on every test window. |
 
 The binary tasks in phases 7–9 were probes. Output format is unrestricted. Within-bank common ancestry makes transfer to independently trained public language models an open question. A next experiment should compare independently trained public models, record actual inference and calibration costs, and hold out entire tasks and model families.
+
+## Public models
+
+[Phase 11](experiments/11/analysis.md) tested Pythia 14m and 31m.
+On Alice, fixed attention translation scored 55/1024, matching native-only
+routing. Learned patch selection scored 52, identical to mean logits.
+A separate post-decode selector tied mean at 41/1024 on Frankenstein.
+See [research state](RESEARCH_STATE.md) for open questions.

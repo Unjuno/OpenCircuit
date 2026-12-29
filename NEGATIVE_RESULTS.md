@@ -1,0 +1,7 @@
+# Negative results
+
+Phase 10 local combined gating lost three net digit answers and damaged
+102 correct sum answers despite a net sum gain.
+[Phase 11](experiments/11/analysis.md) found no learned EM gain in either
+book. Predicted synergy had greater squared error than constant zero.
+Fixed attention gains on Alice did not recur on Frankenstein.

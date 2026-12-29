@@ -19,4 +19,6 @@ Run commands from the indicated experiment directory. Historical snapshots inten
 | 09 | python experiment.py then python control.py then python report.py and python controlreport.py |
 | 10 | Follow the full training sequence in README.md starting with python run.py. The compact NPZ instructions refer to the original standalone archive. This Git checkout regenerates NPZ files locally. |
 
-No external model downloads needed for these tasks. The phase 10 summary is independently checked below by verify.py using published counts. Training and selection splits, branch definitions and limitations are documented in the individual folders.
+No external model downloads needed for phases 01–10. The phase 10 summary is independently checked below by verify.py using published counts. Training and selection splits, branch definitions and limitations are documented in the individual folders.
+
+For phase 11 use the [separate public model instructions](experiments/11/reproduction.md).
