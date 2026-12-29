@@ -1,0 +1,11 @@
+format,policy,paired,rescues,harms,exclusive,interventions,transfer
+colon,14m,147,0,0,0,0,0
+colon,31m,21,13,139,0,1024,0
+colon,mean,111,31,67,0,1024,0
+colon,old,185,43,5,23,208,178
+colon,new,189,45,3,22,181,162
+equals,14m,89,0,0,0,0,0
+equals,31m,174,131,46,0,1024,0
+equals,mean,171,91,9,0,1024,0
+equals,old,138,54,5,10,153,100
+equals,new,146,61,4,10,187,119
