@@ -239,3 +239,9 @@ without access to answers.
 selected the 70m response twice, reducing paired hits from 364 to
 363/1024. The [two-action ceiling](experiments/72) was 464 with
 answer access. The learned gate missed the additional opportunities.
+
+[Free three-token generation](experiments/73) solved 17/512 pairs.
+[Error attribution](experiments/75) found 686 of 854 failures began
+outside the candidate column. On a separate two-token test,
+[shared-prefix switching](experiments/74) gained seven net pairs
+over the incumbent with an inconclusive simultaneous interval.

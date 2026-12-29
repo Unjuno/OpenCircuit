@@ -45,3 +45,10 @@
 [69 sign reversal](experiments/69)
 [70 third recipient](experiments/70)
 [71 incremental override](experiments/71) · [72 opportunity diagnostics](experiments/72)
+
+- [73](experiments/73) Three-token free rollout
+- [74](experiments/74) Shared-prefix switching
+- [75](experiments/75) Row attribution of rollout errors
+- [76](experiments/76) Matched modifier position
+- [77](experiments/77) Constrained whole-value ranking
+- [78](experiments/78) Agreement-stratified switch randomization

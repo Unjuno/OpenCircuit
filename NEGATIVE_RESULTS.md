@@ -56,3 +56,7 @@ Phase 67 absolute partition shift lost to both response norm products. Phase 68 
 Phase 69 showed no reversal benefit. A large response marks a higher symmetric penalty and cannot justify intervention by itself.
 Phase 70 wider recipient trailed both self and to31 despite extra oracle opportunities.
 Phase 71 lost one pair without rescuing any. Phase 72 found 100 potential additions with label-aware query choice, and no improvement over matched switching.
+
+Phases 73–75 failed the free rollout superiority, shared-prefix
+superiority and majority wrong-row hypotheses. More than four fifths
+of rollout failures used at least one out-of-column word.

@@ -70,3 +70,8 @@ See [phase 39](experiments/39/reproduction.md) and [phase 40](experiments/40/rep
 [69 sign reversal](experiments/69/reproduction.md)
 [70 third recipient](experiments/70/reproduction.md)
 [71 incremental override](experiments/71/reproduction.md) · [72 gate diagnostics](experiments/72/reproduction.md)
+
+For phases 73–78 run python evaluate.py within each directory to
+recount tracked outputs once available. Phases 75 and 78 use earlier
+audits. The other four require local donors for fresh inference.
+Follow the phase README, using one writer per run.
