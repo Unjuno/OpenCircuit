@@ -1,0 +1,22 @@
+# Reproduce
+
+Use a clean copy because several scripts overwrite recorded results. From repository root, Python 3.12 on CPU:
+
+    python -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
+    python verify.py
+
+Run commands from the indicated experiment directory. Historical snapshots intentionally retain their own dependencies. Timing and floating point results can vary. The phase folders contain source and tabular evidence. Large generated NumPy arrays, model checkpoints, and private environment logs are excluded. Regenerate arrays before running any analysis that reads them.
+
+| Folder under experiments | Commands in order |
+|---|---|
+| 01 | Install torch and pandas separately. Run python layer_test.py then python layer_next.py. Restored original code with local paths and CSV exports with the preview index removed. Historical results, no fresh PyTorch run. |
+| 02-05 | python phase2_composition.py then python phase3_auto_descriptor.py then python phase4_synergy.py. Included phase 2–4 data are new default reruns. For 05 use README_phase5.md. |
+| 06 | Follow README.md for both conditions, then run summarize.py and verify.py. |
+| 07 | In s7 and hard separately run python experiment.py then python analyze.py. See stage7_readme.txt. Undefined rescue rates mean there were no eligible errors. |
+| 08 | python run.py then python internal.py then python allreport.py |
+| 09 | python experiment.py then python control.py then python report.py and python controlreport.py |
+| 10 | Follow the full training sequence in README.md starting with python run.py. The compact NPZ instructions refer to the original standalone archive. This Git checkout regenerates NPZ files locally. |
+
+No external model downloads needed for these tasks. The phase 10 summary is independently checked below by verify.py using published counts. Training and selection splits, branch definitions and limitations are documented in the individual folders.

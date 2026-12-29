@@ -1,0 +1,50 @@
+{
+  "early_output": {
+    "zero": {
+      "cut": 0.25,
+      "risk": 0.02,
+      "validation_rescue": 1,
+      "validation_harm": 0,
+      "validation_adopt": 4
+    },
+    "net": {
+      "cut": 0.01,
+      "risk": 0.02,
+      "validation_rescue": 6,
+      "validation_harm": 5,
+      "validation_adopt": 54
+    }
+  },
+  "early_native": {
+    "zero": {
+      "cut": 1.0,
+      "risk": 1.0,
+      "validation_rescue": 0,
+      "validation_harm": 0,
+      "validation_adopt": 0
+    },
+    "net": {
+      "cut": 0.035,
+      "risk": 0.08,
+      "validation_rescue": 11,
+      "validation_harm": 11,
+      "validation_adopt": 76
+    }
+  },
+  "early_response": {
+    "zero": {
+      "cut": 1.0,
+      "risk": 1.0,
+      "validation_rescue": 0,
+      "validation_harm": 0,
+      "validation_adopt": 0
+    },
+    "net": {
+      "cut": 0.01,
+      "risk": 0.04,
+      "validation_rescue": 9,
+      "validation_harm": 6,
+      "validation_adopt": 59
+    }
+  }
+}

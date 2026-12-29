@@ -1,0 +1,114 @@
+{
+  "output": {
+    "zero": {
+      "cut": 1.0,
+      "risk": 1.0,
+      "validation_rescue": 0,
+      "validation_harm": 0,
+      "validation_adopt": 0
+    },
+    "net": {
+      "cut": 0.4,
+      "risk": 0.08,
+      "validation_rescue": 1,
+      "validation_harm": 1,
+      "validation_adopt": 6
+    }
+  },
+  "internal": {
+    "zero": {
+      "cut": 0.12,
+      "risk": 0.02,
+      "validation_rescue": 1,
+      "validation_harm": 0,
+      "validation_adopt": 9
+    },
+    "net": {
+      "cut": 0.12,
+      "risk": 0.04,
+      "validation_rescue": 2,
+      "validation_harm": 1,
+      "validation_adopt": 14
+    }
+  },
+  "both": {
+    "zero": {
+      "cut": 0.08,
+      "risk": 0.01,
+      "validation_rescue": 1,
+      "validation_harm": 0,
+      "validation_adopt": 3
+    },
+    "net": {
+      "cut": 0.08,
+      "risk": 1.0,
+      "validation_rescue": 11,
+      "validation_harm": 10,
+      "validation_adopt": 58
+    }
+  },
+  "shuffle": {
+    "zero": {
+      "cut": 0.035,
+      "risk": 0.005,
+      "validation_rescue": 1,
+      "validation_harm": 0,
+      "validation_adopt": 4
+    },
+    "net": {
+      "cut": 0.12,
+      "risk": 0.08,
+      "validation_rescue": 6,
+      "validation_harm": 4,
+      "validation_adopt": 32
+    }
+  },
+  "local_output": {
+    "zero": {
+      "cut": 0.25,
+      "risk": 0.02,
+      "validation_rescue": 2,
+      "validation_harm": 0,
+      "validation_adopt": 7
+    },
+    "net": {
+      "cut": 0.25,
+      "risk": 0.08,
+      "validation_rescue": 4,
+      "validation_harm": 2,
+      "validation_adopt": 18
+    }
+  },
+  "local_internal": {
+    "zero": {
+      "cut": 0.12,
+      "risk": 0.002,
+      "validation_rescue": 1,
+      "validation_harm": 0,
+      "validation_adopt": 13
+    },
+    "net": {
+      "cut": 0.0,
+      "risk": 0.002,
+      "validation_rescue": 4,
+      "validation_harm": 2,
+      "validation_adopt": 134
+    }
+  },
+  "local_both": {
+    "zero": {
+      "cut": 0.18,
+      "risk": 0.002,
+      "validation_rescue": 1,
+      "validation_harm": 0,
+      "validation_adopt": 13
+    },
+    "net": {
+      "cut": 0.08,
+      "risk": 0.04,
+      "validation_rescue": 10,
+      "validation_harm": 8,
+      "validation_adopt": 73
+    }
+  }
+}

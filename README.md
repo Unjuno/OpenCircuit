@@ -1,0 +1,38 @@
+# OpenCircuit
+
+Can we assemble useful computation from frozen Transformer blocks while preserving answers the original models already get right?
+
+OpenCircuit studies how to identify **when a block should intervene**. We measure gains over both the best individual donor and a simple ensemble, and count correct answers lost along the way. The long-term question is whether reusable computations from public models can accumulate at very large scale with limited additional training. The experiments here use small CPU models. No frontier or trillion-parameter performance has been demonstrated.
+
+[日本語の研究概要](RESEARCH.ja.md) · [Run the experiments](REPRODUCE.md) · [Phase 10 design](experiments/10/README.md)
+
+## Pilot results
+
+On four-integer addition, the model must return both decimal digits correctly. The gate can leave the ensemble unchanged or select a one- or two-block substitution. Transformer weights stay fixed after donor training. Each local gate needs **750 labeled calibration examples** and evaluated interventions.
+
+| Phase 10, ten held-out banks | Exact match | Fixed errors vs ensemble | Broke correct answers | New beyond all donors and ensemble |
+|---|---:|---:|---:|---:|
+| Best individual donor per bank (test hindsight) | 71.76% | — | — | — |
+| Mean logits | 78.27% | 0 | 0 | 0 |
+| Output-only local gate | 81.13% | 261 | 46 | 37 |
+| Internal + output, conservative | 80.56% | 185 | 13 | 27 |
+| Internal + output, net gain | 83.04% | 460 | 102 | 65 |
+
+[Per-bank counts](experiments/10/sum_policies.csv) · [Exclusive gains](experiments/10/verified_summary.json) · [Digits control](experiments/10/digits_policies.csv)
+
+The net-gain gate beat mean logits on all ten addition banks. Compared with the output-only gate, it won nine times. On noisy handwritten digits it fell from 79.33% to 79.22%. A conservative threshold with zero validation damage still lost 13 correct addition answers on test. A predictor trained on other banks transferred poorly. The same test items recur across banks, so 7,500 evaluations represent 750 unique test inputs. The two digits are predicted in parallel. These are not free-form text generation results.
+
+## Research record
+
+| Phase | Question | Evidence |
+|---|---|---|
+| [01](experiments/01) | How do raw and aligned substitutions behave? | Two 144-row tables. Historical similarity diagnostics only. |
+| [02–04](experiments/02-05) | Can functional proxies predict composition and synergy? | Composition, automatic descriptors and intervention scripts with fresh default-run results. |
+| [05](experiments/02-05/README_phase5.md) | Can separate rescue and harm models rank candidates? | 4/30 top-one wins despite 26/30 hindsight opportunities. |
+| [06](experiments/06/README.md) | Does learned search beat random selection? | Best observed strict win rate 7/20, hindsight opportunities 18/20. |
+| [07](experiments/07) | Does depth alone help? | Up to 32 donors and 96 block calls. Serial composition sometimes collapsed. |
+| [08](experiments/08/README.txt) | Do parallel paths protect existing answers? | Mean logits won 13/16 at 32 donors on product comparison. |
+| [09](experiments/09/README.txt) | Can cross-circuit interaction repair unanimous errors? | Guarded residual routing recovered 8 with zero unanimous losses in that sample. |
+| [10](experiments/10) | Can native activations guide interventions? | Task-dependent gains and limited transfer. |
+
+The binary tasks in phases 7–9 were probes. Output format is unrestricted. Within-bank common ancestry makes transfer to independently trained public language models an open question. A next experiment should compare independently trained public models, record actual inference and calibration costs, and hold out entire tasks and model families.

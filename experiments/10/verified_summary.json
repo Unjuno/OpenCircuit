@@ -1,0 +1,278 @@
+{
+  "digits": {
+    "n": 2700,
+    "sha_checks": 10,
+    "policies": {
+      "output_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "output_net": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 1
+      },
+      "internal_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "internal_net": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 1
+      },
+      "both_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 1
+      },
+      "both_net": {
+        "new_exclusive": 1,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 1,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "shuffle_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 2
+      },
+      "shuffle_net": {
+        "new_exclusive": 2,
+        "lost_old_rescues": 0,
+        "new_single": 1,
+        "new_pair": 1,
+        "positive_and_zero_harm_seeds": 1
+      },
+      "local_output_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "local_output_net": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "local_internal_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 1
+      },
+      "local_internal_net": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 1
+      },
+      "local_both_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 2
+      },
+      "local_both_net": {
+        "new_exclusive": 3,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 3,
+        "positive_and_zero_harm_seeds": 1
+      }
+    },
+    "oracles": {
+      "all": {
+        "available": 39,
+        "opportunities": 351
+      },
+      "single": {
+        "available": 28,
+        "opportunities": 351
+      }
+    },
+    "local_both_minus_output_zero": {
+      "mean": 0.11111111111111112,
+      "wins": 3,
+      "seed_bootstrap_ci": [
+        0.0,
+        0.22222222222222224
+      ],
+      "range": [
+        0.0,
+        0.3703703703703704
+      ]
+    },
+    "local_both_minus_output_net": {
+      "mean": 5.551115123125783e-18,
+      "wins": 2,
+      "seed_bootstrap_ci": [
+        -0.4444444444444445,
+        0.4814814814814815
+      ],
+      "range": [
+        -1.1111111111111112,
+        1.4814814814814816
+      ]
+    }
+  },
+  "sum": {
+    "n": 7500,
+    "sha_checks": 10,
+    "policies": {
+      "output_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "output_net": {
+        "new_exclusive": 16,
+        "lost_old_rescues": 0,
+        "new_single": 16,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 1
+      },
+      "internal_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "internal_net": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "both_zero": {
+        "new_exclusive": 5,
+        "lost_old_rescues": 1,
+        "new_single": 5,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 2
+      },
+      "both_net": {
+        "new_exclusive": 11,
+        "lost_old_rescues": 1,
+        "new_single": 11,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 3
+      },
+      "shuffle_zero": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "shuffle_net": {
+        "new_exclusive": 0,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "local_output_zero": {
+        "new_exclusive": 8,
+        "lost_old_rescues": 0,
+        "new_single": 8,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 7
+      },
+      "local_output_net": {
+        "new_exclusive": 37,
+        "lost_old_rescues": 0,
+        "new_single": 37,
+        "new_pair": 0,
+        "positive_and_zero_harm_seeds": 2
+      },
+      "local_internal_zero": {
+        "new_exclusive": 9,
+        "lost_old_rescues": 0,
+        "new_single": 0,
+        "new_pair": 9,
+        "positive_and_zero_harm_seeds": 2
+      },
+      "local_internal_net": {
+        "new_exclusive": 46,
+        "lost_old_rescues": 1,
+        "new_single": 9,
+        "new_pair": 37,
+        "positive_and_zero_harm_seeds": 0
+      },
+      "local_both_zero": {
+        "new_exclusive": 27,
+        "lost_old_rescues": 0,
+        "new_single": 16,
+        "new_pair": 11,
+        "positive_and_zero_harm_seeds": 3
+      },
+      "local_both_net": {
+        "new_exclusive": 65,
+        "lost_old_rescues": 7,
+        "new_single": 38,
+        "new_pair": 27,
+        "positive_and_zero_harm_seeds": 1
+      }
+    },
+    "oracles": {
+      "all": {
+        "available": 247,
+        "opportunities": 767
+      },
+      "single": {
+        "available": 188,
+        "opportunities": 767
+      }
+    },
+    "local_both_minus_output_zero": {
+      "mean": 1.7866666666666666,
+      "wins": 9,
+      "seed_bootstrap_ci": [
+        0.7066666666666668,
+        3.0933333333333337
+      ],
+      "range": [
+        0.0,
+        6.4
+      ]
+    },
+    "local_both_minus_output_net": {
+      "mean": 1.9066666666666667,
+      "wins": 9,
+      "seed_bootstrap_ci": [
+        0.6133333333333333,
+        3.3200000000000003
+      ],
+      "range": [
+        -1.866666666666667,
+        7.066666666666667
+      ]
+    }
+  }
+}
