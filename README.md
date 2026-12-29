@@ -62,3 +62,10 @@ set with eight exclusive hits on each development book. This counts
 opportunities under hindsight selection. [Phase 16](experiments/16)
 found that an equal-size control set often covered more on one book.
 [Phase 17](experiments/17) evaluates selection on a third book.
+
+On Huckleberry Finn the branch gate abstained, scoring 42/1024 vs 51
+for the strongest donor. A hindsight ceiling of 63 included 21 potential
+rescues, 13 requiring a different first token. See [phase 18](experiments/18)
+and [phase 19](experiments/19) for step attribution and common-effect controls.
+Run `bash scripts/check_research.sh` to verify the tracked counts through
+phase 18 without downloading model weights.

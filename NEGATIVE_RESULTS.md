@@ -10,3 +10,7 @@ Phase 12 guided routing tied mean. Fixed attention lost two without rescue.
 Neither translation screen cleared its two-book control condition.
 The phase 15 opportunity result was sensitive to control choice.
 No phase beat a majority of size-matched control sets on both books.
+
+Phase 17 branch routing realized none of 21 available rescues. Native
+routing fell one short of the stronger donor. Only one book in phase 18
+had a majority of second-step rescues.

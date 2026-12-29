@@ -8,3 +8,4 @@
 [13 intermediate circuits](experiments/13) · [14 larger source](experiments/14) · [15 output effects](experiments/15) · [16 matched budgets](experiments/16)
 
 [17 held-out routing](experiments/17) · [18 step attribution](experiments/18)
+[19 decomposition of native logit effects](experiments/19)

@@ -16,3 +16,6 @@ Phase 13–16 update. H1 remains unresolved. Different perturbations can
 recover the same reference. H4 requires a held-out test of selection
 using only prompt-derived features. H5 requires a joint-path comparison,
 which branch reweighting alone cannot establish.
+
+H4 update. The phase 17 matched branch router abstained on every held-out
+item. H2 remains open because shared directions can confound descriptors.

@@ -31,3 +31,4 @@ root and `python run.py` from experiments/16.
 
 For [phase 17](experiments/17/reproduction.md) use the phase-specific
 guide. Run `python run.py` from experiments/18 to recount step attribution.
+For phase 19 see [the decomposition guide](experiments/19/reproduction.md).

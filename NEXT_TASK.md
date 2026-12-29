@@ -1,10 +1,11 @@
-# Phase 13 · Screen candidate availability before fitting another gate
+# Phase 20 · Controlled two-token retrieval
 
-    python verify.py && (cd experiments/12 && python verify.py) && mkdir -p experiments/13
+    bash scripts/check_research.sh
+    mkdir -p experiments/20
 
-Reserve fresh development documents. Compare earlier attention and MLP
-patches with final attention, attenuation and unrelated-update controls.
-Register equal search budgets and a minimum exclusive rescue count before
-scoring. Report per-path harm, duplicate rescues, and the hindsight union
-upper bound separately from deployable EM. Advance to new-book routing only
-if independent development documents show repeatable exclusive opportunities.
+Register unique synthetic key-value prompts with two-token values and
+counterbalanced query positions. Use frozen public models and the same
+four banks as phase 19. Check collisions, answer leakage, hits by position,
+harm, repeated responses and matched controls. Record results and costs.
+If donors fail to retrieve above chance, vary contextual format before
+drawing conclusions about reusable circuits.

@@ -1,24 +1,26 @@
-# Phase 12 complete
+# Active autonomous research
 
-Phase 10 seed 1201 reproduced all published local_both/net counts.
-Phase 11 found exclusive exact hits but rejected the operational prediction
-that these learned selectors beat both donors and mean logits. No general
-hypothesis is settled. Best observed Alice policies tied at 55/1024
-(fixed attention and native routing). The best Frankenstein method was
-31m alone at 47/1024. No proven deployable winner.
+The standing goal remains open. Preserve the phase-specific decision
+rules, continue after negative results and keep a new book for each
+policy change. The phase 10 seed 1201 check reproduced local_both/net.
+Phases 11–14 gave no repeatable evidence for conditional cross-width
+translation. Phase 15 produced eight exclusive opportunities per book,
+though phase 16 showed sensitivity to control choice. Phase 17 achieved
+42/1024 by abstaining, against 51 for Pythia 31m, 50 for native routing
+and 42 for mean. Phase 18 attributed 13 of 21 oracle rescues to step one.
+No general winner or established scaling law.
 
-One frozen cross-width Pythia pair, shared tokenizer. Pride and Prejudice
-1024 translation / 1024 calibration / 512 validation. Alice and Frankenstein
-1024 each are retired for optimization. Two generated tokens, exact match.
-Four CPU threads, observed process RSS under 1 GiB, allow 16 GiB RAM and
-several GB disk for dependencies. See [setup](experiments/11/reproduction.md).
+Use four CPU threads and 16 GiB RAM. See phase 11 for software and
+phase 13 for base inputs. Frozen 14m and 31m, also 70m in phase 14.
+Greedy two-token exact match from 16 tokens. Treat all books used in
+phases 11–19 as exposed. Calibration seeds are not donor replications.
+Keep the distinction between actual held-out wins and oracle coverage.
 
-Phase 12 rejected the specified gain criterion. New Pride windows
-1024/1024/512 and Moby Dick 1024, same resources and decoding. Retire
-Moby Dick. Mean and 31m tied at 35. No mean error was rescued by final
-attention transfer. Earlier-layer complementarity remains open.
+    bash scripts/check_research.sh
+    (cd experiments/19 && python -m unittest && python evaluate.py)
 
-    python verify.py && (cd experiments/12 && python verify.py)
+See NEXT_TASK.md for next protocol and experiment-level completion criteria.
 
-[Next](NEXT_TASK.md). Complete the next screen when development rescue
-and harm tables, controls, hashes and cost estimates are committed.
+Phase 19 failed on both books. Centered effects offered 4 and 1
+exclusive hits vs 4 and 3 for constant effects. Move to controlled
+context retrieval to reduce single-reference ambiguity.
