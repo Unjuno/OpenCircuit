@@ -26,3 +26,7 @@ before describing these as conditional functions.
 
 H4 next test. Does a frozen conditional choice between corrected paths
 outperform static choices on paired format changes and unseen separators?
+
+H4 update. In phase 23 learned choice beat mean on crossed synthetic
+retrieval but failed the separator control. Whole-table reassignment
+reduced hits in phase 24. This does not establish cross-family routing.

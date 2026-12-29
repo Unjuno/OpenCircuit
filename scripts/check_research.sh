@@ -31,3 +31,10 @@ for phase in 19 20 21 22; do
     done
 done
 python scripts/verify_retrieval.py
+(cd experiments/23 && python verify.py)
+mkdir "$d/23" "$d/24"
+cp experiments/23/{audit.csv,choices.csv} "$d/23/"
+cp experiments/24/run.py "$d/24/"
+(cd "$d/24" && python run.py)
+for f in router single; do cmp "$d/24/$f.csv" "experiments/24/$f.csv"; done
+(cd experiments/25 && python verify.py)

@@ -35,3 +35,5 @@ For phase 19 see [the decomposition guide](experiments/19/reproduction.md).
 Phase 20 uses [synthetic paired retrieval](experiments/20/reproduction.md).
 See [phase 21](experiments/21/reproduction.md) for fresh table replication.
 For transfer across vocabularies see [phase 22](experiments/22/reproduction.md).
+For [23](experiments/23/reproduction.md) and [24](experiments/24) use the linked instructions.
+Keep phase 23 states locally for [phase 25](experiments/25/reproduction.md).

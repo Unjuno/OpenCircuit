@@ -33,3 +33,12 @@ won newline with 113/256. Format effects and sample differences remain
 confounded. No unconditional winner. Treat seeds 20–22 as exposed.
 The research objective is active. Run the offline check above then
 follow NEXT_TASK. For new experiments use the phase 21 environment.
+
+Phases 23–25 crossed two punctuation choices and two separators on
+identical synthetic tables with the 14m/31m pair. Phase 25 best observed
+policy uses the separator default plus 0.05 override margin (393/1024).
+It beat mean and separator but did not establish superiority to either
+learned comparator. No general winner. Seed 20 bias, seed 23 training
+and validation, seeds 23 and 25 tests are exposed. Phase 23 local
+states.npz can be regenerated from the phase 11 models on four CPU
+threads with 16 GiB available. Run bash scripts/check_research.sh.

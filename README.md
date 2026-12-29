@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 22 without downloading model weights.
+phase 25 without downloading model weights.
 
 ## Paired retrieval
 
@@ -79,3 +79,12 @@ scaled mean output. In [phase 22](experiments/22), that correction
 improved comma-format mean logits from 67 to 92 of 256 paired successes
 on disjoint vocabulary. On newline tables corrected mean reached 78
 vs 113 for corrected 31m alone. No general integration win.
+
+## Crossed formatting
+
+[Phase 23](experiments/23) held tables fixed across four formats.
+The learned router scored 367/1024 vs 377 for the separator rule.
+[Reassigning decisions across tables](experiments/24) reduced hits.
+On fresh tables [phase 25](experiments/25) learned overrides of the
+separator rule scored 393 vs 372 for the rule and 388 for the original
+router. The adjusted difference from the original router included zero.

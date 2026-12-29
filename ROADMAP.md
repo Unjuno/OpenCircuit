@@ -10,3 +10,4 @@ selection. Phase 20 introduces controlled retrieval before further scaling.
 
 Phases 20–22 linked performance to format. Cross formatting within
 table before adding donors or claiming circuit-specific transfer.
+Phase 26 tests disjoint vocabulary transfer before family replication.

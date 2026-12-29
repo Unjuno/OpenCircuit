@@ -24,3 +24,9 @@ vs mean on comma tables. Newline accuracy remained below the best donor.
 
 Phase 22 corrected mean lost 35 paired hits relative to corrected 31m
 on newline tables. Neither format cleared every control.
+
+Phase 23 learned routing scored 367 vs 377 for a separator heuristic.
+The primary criterion failed even though mean logits were beaten.
+
+Phase 25 passed the separator comparison narrowly but failed comparisons
+against original and restricted learned routers after multiplicity adjustment.

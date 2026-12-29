@@ -13,3 +13,5 @@
 [20 paired two-query retrieval](experiments/20)
 [21 independent table replication](experiments/21)
 [22 vocabulary transfer](experiments/22)
+[23 crossed formats](experiments/23) · [24 decision permutation](experiments/24)
+[25 separator fallback](experiments/25)
