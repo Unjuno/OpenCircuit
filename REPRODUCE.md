@@ -43,3 +43,5 @@ For [28](experiments/28) use only the published decisions. For
 [29](experiments/29) retain the local states of phases 23, 25 and 26.
 Use the [phase 30 guide](experiments/30) for fourth vocabulary testing.
 For [phase 31](experiments/31), use the same donor files as phase 23.
+For [phase 27](experiments/27/reproduction.md) fetch both SmolLM2 checkpoints separately.
+For [phase 32](experiments/32) use phase 23 inputs.

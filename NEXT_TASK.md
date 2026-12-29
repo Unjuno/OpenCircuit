@@ -1,13 +1,15 @@
-# Phase 26 · Lexical transfer of frozen decisions
+# Phase 33 · Discover which attention heads affect retrieval
 
-    bash scripts/check_research.sh && mkdir -p experiments/26
+    bash scripts/check_research.sh && mkdir -p experiments/33
 
-Freeze the phase 23 heads, phase 20 prior and phase 25 margin 0.05.
-Use a new seed and a third set of 48 disjoint single-token keys and
-values. Preserve the same four crossed formats. Compare to the original
-router, restricted router, both raw and corrected donors, both means,
-separator and a format-only selector trained on the phase 23 fit rows.
-Hold tables intact for adjusted paired intervals. Require exclusive hits
-and positive lower bounds across controls. Report per-format gains,
-harm, changed queries and costs. Recount, publish and select the next
-falsification. Avoid further tuning on the used vocabulary.
+Use phase 23 Pythia files, fresh matched noun and number-word tables
+and disjoint development, selection and evaluation templates. Register
+a budgeted head intervention screen and failure conditions. Measure
+the change in target log probability when removing each selected head
+before the attention output projection, and record conditional effects
+by input type. Choose heads from development effects only. Compare to
+random heads, unchanged models and a matched magnitude control. Evaluate
+paired exact retrieval on unused tables with simultaneous intervals,
+rescue and harm. A head helping within its own model is insufficient
+evidence for cross-model reuse. Test transfer separately if warranted.
+Archive code and decisions and update the next falsification.

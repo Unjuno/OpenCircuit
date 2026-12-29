@@ -2,7 +2,7 @@
 
 Can we assemble useful computation from frozen Transformer blocks while preserving answers the original models already get right?
 
-OpenCircuit studies how to identify **when a block should intervene**. We measure gains over both the best individual donor and a simple ensemble, and count correct answers lost along the way. The long-term question is whether reusable computations from public models can accumulate at very large scale with limited additional training. The experiments run on CPU, including two public Pythia checkpoints. No frontier or trillion-parameter performance has been demonstrated.
+OpenCircuit studies how to identify **when a block should intervene**. We measure gains over both the best individual donor and a simple ensemble, and count correct answers lost along the way. The long-term question is whether reusable computations from public models can accumulate at very large scale with limited additional training. The experiments run on CPU, including public Pythia and SmolLM2 checkpoints. No frontier or trillion-parameter performance has been demonstrated.
 
 [日本語の研究概要](RESEARCH.ja.md) · [Run the experiments](REPRODUCE.md) · [Phase 10 design](experiments/10/README.md)
 
@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 25 without downloading model weights.
+phase 32 without downloading model weights.
 
 ## Paired retrieval
 
@@ -104,3 +104,12 @@ summarizes matched comparisons, permutation controls and limitations.
 [Phase 31](experiments/31) separated changes to keys and values on
 identical tables. With fixed corrected mean, replacing letter keys
 by number words alone reduced paired retrieval from 53/128 to 3/128.
+
+[SmolLM2 branch exchange](experiments/27) compared base and instruction
+checkpoints from one lineage. A validation-selected half replacement of
+the final MLP update reached 35/512 vs 38 for mean logits. Both donors
+used raw text. This is a separate family test, not a size comparison.
+
+[Matched key lists](experiments/32) yielded 39, 21, 1 and 34 paired
+hits out of 128 for lowercase letters, uppercase letters, number words
+and nouns respectively. These are effects of the particular lists.

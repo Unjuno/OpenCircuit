@@ -40,3 +40,12 @@ for f in router single; do cmp "$d/24/$f.csv" "experiments/24/$f.csv"; done
 (cd experiments/25 && python verify.py)
 (cd experiments/26 && python verify.py)
 python scripts/verify_shift.py
+for phase in 31 32; do
+    mkdir "$d/$phase"
+    cp experiments/$phase/{evaluate.py,audit.csv} "$d/$phase/"
+    (cd "$d/$phase" && python evaluate.py)
+    for file in results.csv summary.json; do
+        cmp "$d/$phase/$file" "experiments/$phase/$file"
+    done
+done
+(cd experiments/27 && python verify.py)

@@ -11,3 +11,6 @@ selection. Phase 20 introduces controlled retrieval before further scaling.
 Phases 20–22 linked performance to format. Cross formatting within
 table before adding donors or claiming circuit-specific transfer.
 Phase 26 tests disjoint vocabulary transfer before family replication.
+
+Phases 26–32 found strong key-dependent failures. Return to causal
+head-level screening before larger banks or more post-logit tuning.

@@ -32,3 +32,4 @@ Phase 25 passed the separator comparison narrowly but failed comparisons
 against original and restricted learned routers after multiplicity adjustment.
 Phase 26 hybrid lost 13 net paired hits relative to formatting alone.
 Phase 30 local correction tied fixed corrected mean, failing the prospective criterion.
+Phase 27 SmolLM2 half-swap failed against mean in both directions.

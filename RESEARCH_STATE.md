@@ -49,3 +49,14 @@ Matched substitutions implicated number-word keys more strongly than
 answer replacement. See docs/papers/lexical_transfer.md. Retire all
 seed 26, 27, 30 and 31 evaluation tables. Source-family comparisons
 must control for shared ancestry and prompt conventions.
+
+SmolLM2 (phase 27) shared-base exchange gave 35/512 vs 38 mean with one
+exclusive rescue. For that family use experiments/27/reproduction.md.
+The same 4-thread CPU host and 16 GiB limit sufficed. Prefer sequential
+execution to reduce CPU contention. Raw completion protocol may favor
+the base checkpoint. No family-wide scaling conclusion is warranted.
+
+Phase 32 replicated the number-word deficit (1/128 vs 34/128 nouns).
+Retire seed 32. The next goal is a causal head test on Pythia using new
+tables. Current evidence identifies a task condition, not a reusable head.
+Check the complete tracked record via bash scripts/check_research.sh.

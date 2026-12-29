@@ -20,3 +20,5 @@
 [28 whole-table reassignment](experiments/28) · [29 unlabelled adjustment](experiments/29)
 [30 fourth vocabulary confirmation](experiments/30)
 [31 key vs value substitution](experiments/31)
+[27 SmolLM2 direct exchange](experiments/27)
+[32 matched key types](experiments/32)

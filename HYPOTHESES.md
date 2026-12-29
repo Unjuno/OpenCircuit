@@ -34,3 +34,7 @@ reduced hits in phase 24. This does not establish cross-family routing.
 H4. Phase 26 did not retain a significant association with table
 identity in phase 28. Separate changes in the frequency of a decision
 from its relationship to correctness before changing features.
+
+H1. Shared ancestry did not suffice for a reliable gain from direct
+exchange in the SmolLM2 final MLP test. The label-aware ceiling over
+two directions and mean was only three hits above mean.
