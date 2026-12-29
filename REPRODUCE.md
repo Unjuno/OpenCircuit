@@ -37,3 +37,4 @@ See [phase 21](experiments/21/reproduction.md) for fresh table replication.
 For transfer across vocabularies see [phase 22](experiments/22/reproduction.md).
 For [23](experiments/23/reproduction.md) and [24](experiments/24) use the linked instructions.
 Keep phase 23 states locally for [phase 25](experiments/25/reproduction.md).
+See [phase 26](experiments/26/reproduction.md) for disjoint vocabulary testing.

@@ -88,3 +88,7 @@ The learned router scored 367/1024 vs 377 for the separator rule.
 On fresh tables [phase 25](experiments/25) learned overrides of the
 separator rule scored 393 vs 372 for the rule and 388 for the original
 router. The adjusted difference from the original router included zero.
+
+[Phase 26](experiments/26) changed all 48 task vocabulary IDs. The
+frozen hybrid reached 430/1024, above raw mean (332) and below a
+format-only selector (443). The phase 25 advantage did not replicate.
