@@ -128,3 +128,26 @@ all phase 65–69 texts. Phase 71 is running on fresh 7101. Four CPU
 threads and 16 GiB RAM available. Three donor files in /tmp/14,
 /tmp/31, /tmp/70. The locked phase 56 gate is checked against all
 2,048 original decisions. No established scaling gain. See NEXT_TASK.md.
+
+## Active checkpoint through phase 82 protocols
+
+Supersedes earlier running statuses. Phases 71–78, 80 and 81 are
+complete. Retire seeds 7101, 7301–02, 7401, 7601–02, 7701–02.
+Reserve 7901, 8101–02 and 8201–02 permanently as well. The incumbent
+phase 56 selector remains the reference on two-token lookup. The
+phase 71 learned override lost one pair. Shared-first-token switching
+gained seven pairs in 74, inconclusive vs incumbent despite beating
+matched random switches retrospectively in 78. Longer generation
+failed in 73 and 76. Suppressing the final separator recovered 23
+of 279 early endings (81). In prompt-constrained ranking (77), fixed
+self scored 170/512 vs gate 158, best donor 155 and mean 122.
+There is no confirmed multi-family gain.
+
+Phases 79 and 82 are running on CPU (four cores, 16 GiB RAM,
+local /tmp/14, /tmp/31 and /tmp/70). Each uses 256 fresh tables,
+four renderings and two queries. 79 tests the shared-prefix rule
+against incumbent and stratified random expectation. 82 tests
+specificity against six controls including scale and neighbor head.
+Completion requires locked tests, raw audit, interval recount,
+analysis of either sign and PR sync. Continue with new hypotheses.
+Run tail /tmp/log79 and tail /tmp/log82 then follow NEXT_TASK.md.

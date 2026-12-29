@@ -1,22 +1,26 @@
-# Phase 71 · Incremental capability
+# Continue the active goal
 
-    tail /tmp/log71
-    tail /tmp/gate71
-    ps -eo pid,etime,cmd | grep -E 'python (run|policy|evaluate).py|kill -0 18957'
+    tail /tmp/log79
+    tail /tmp/log82
+    ps -eo pid,etime,cmd | grep -E 'python (run|evaluate).py|kill -0 21503'
     git status -sb
 
-Inference PID 18957 runs 112 batches numbered 0–111 with per-batch
-cache. A waiting shell starts policy.py and evaluate.py --save after
-inference exits. Avoid duplicate writers. Check existing outputs first.
-If interrupted, in experiments/71 with no live writer
+79 PID 21359 and 82 PID 21503 each run batches 0–63. Each has
+an automatic evaluate.py --save step. Never start a second writer.
+If interrupted with no live process and incomplete inference, from
+the corresponding experiment directory resume via
 
-    export OPENBLAS_NUM_THREADS=1
-    python run.py && python policy.py && python evaluate.py --save
+    python run.py && python evaluate.py --save
 
-Skip existing completed stages. Keep incumbent.json frozen. Verify
-all eight simultaneous comparisons and the required extra success.
-Report interventions, base harm, oracle and held-out performance.
-If few overrides, quantify the per-query opportunity under incumbent
-plus to70 separately from the full bank. Document both signs, extend
-scripts/check_research.sh, commit and update PR 1. Continue across
-phase boundaries. There is no established multi-family scaling gain.
+If environment.json exists and only summary.json is missing, just run
+python evaluate.py --save. Verify each with python -m unittest and
+python evaluate.py. Read hypothesis.md before interpreting results.
+Report all wins, losses, simultaneous bounds, costs and limitations.
+Append both recounts to scripts/check_research.sh and update English
+and Japanese records, commit separately and sync PR 1 without force.
+
+If fixed amplification fails specificity, test whether observed
+ranking changes are explained by unconditional row-position priors
+using matched permutations on fresh tables. If supported, replicate
+across a different public family before scaling. Keep independent
+model selection and test splits. The standing objective stays active.
