@@ -24,3 +24,4 @@ Phase 59 checks four new titles for self amplification beyond neighboring head e
 Test H3 with a label-free interaction forecast in phase 62. Separate the forecast cost from the joint evaluation.
 Phase 65 tests interaction magnitude rank on three disjoint pairs. Predicting magnitude alone is insufficient for signed utility.
 Use phase 67 to compare absolute interaction forecasts against marginal response size. Separate direction prediction from uncertainty detection.
+Phase 70 returns to lookup with a third donor width. Distinguish extra candidate opportunities from realized EM.

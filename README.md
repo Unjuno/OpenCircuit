@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 68 without downloading model weights.
+phase 69 without downloading model weights.
 
 ## Paired retrieval
 
@@ -225,3 +225,7 @@ forecast in all six cells. The average rank correlations were 0.483
 for weighted response size vs 0.355 for the partition forecast.
 [Large response](experiments/68) identified larger absolute changes
 but worse average first-token log probability changes.
+
+[Sign reversal](experiments/69) did not recover the loss in the
+highest-response quartile. Its average symmetric normalization
+penalty exceeded that for smaller responses by 0.011 nats.

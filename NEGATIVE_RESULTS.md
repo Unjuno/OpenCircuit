@@ -53,3 +53,4 @@ Phase 62 signed partition predictions had near-zero correlation with observed jo
 Phase 64 did not confirm magnitude improvement on both titles. Signed forecast MSE remained above the zero forecast.
 Phase 66 top-quarter inspection passed only five of six adjusted comparisons. Reducing joint calls by 75% saves only 15% of the logical passes including singleton work.
 Phase 67 absolute partition shift lost to both response norm products. Phase 68 targeting the highest weighted quartile increased absolute changes but did not rescue any exact hits.
+Phase 69 showed no reversal benefit. A large response marks a higher symmetric penalty and cannot justify intervention by itself.
