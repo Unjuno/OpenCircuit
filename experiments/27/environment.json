@@ -1,0 +1,15 @@
+{
+  "frozen": [
+    "f46c4f8b2659b74c777fcb887c2bc4b99e5d60b0f63472c1049c2cf859c8c4a4",
+    "a55ab25a2a51fbd4ca0bc87c0dc9665d65e4fe7db24f5d9ed1a7775664f9d0c2"
+  ],
+  "cache": "87ebf27747a021dc6816984f29718878aa1bd321cc3edafb961255538170b5e2",
+  "seconds": 866.5128513259997,
+  "parameters": [
+    134515008,
+    134515008
+  ],
+  "peak_kib": 1714740,
+  "torch": "2.16.0+cpu",
+  "transformers": "4.49.0"
+}

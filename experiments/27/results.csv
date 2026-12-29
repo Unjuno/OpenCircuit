@@ -1,0 +1,12 @@
+path,colon_comma,colon_newline,equals_comma,equals_newline,total,first,last,rescue,harm,exclusive
+base,2,11,2,11,26,62,199,5,17,0
+instruct,1,2,5,13,21,50,214,8,25,0
+mean,2,12,7,17,38,71,228,0,0,0
+base_swap,2,11,7,15,35,66,225,1,4,1
+base_attenuation,1,10,2,12,25,53,178,0,13,0
+base_constant,1,9,6,15,31,62,211,0,7,0
+base_unrelated,2,10,6,14,32,60,216,2,8,1
+instruct_swap,2,11,6,18,37,72,226,2,3,1
+instruct_attenuation,0,7,1,10,18,43,171,2,22,1
+instruct_constant,1,9,4,15,29,61,202,0,9,0
+instruct_unrelated,0,10,3,14,27,58,203,0,11,0
