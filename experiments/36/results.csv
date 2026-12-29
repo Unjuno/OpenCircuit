@@ -1,0 +1,15 @@
+kind,path,hits,rescue_vs_mean,harm_vs_mean,exclusive
+number,14m,0,0,0,0
+number,31m,0,0,0,0
+number,mean,0,0,0,0
+number,weighted,0,0,0,0
+number,unrelated,0,0,0,0
+number,random,0,0,0,0
+number,transfer,1,1,0,1
+noun,14m,35,17,4,0
+noun,31m,5,1,18,0
+noun,mean,22,0,0,0
+noun,weighted,11,1,12,0
+noun,unrelated,4,2,20,1
+noun,random,8,2,16,2
+noun,transfer,29,15,8,14

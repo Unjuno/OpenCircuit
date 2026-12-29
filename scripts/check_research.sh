@@ -49,3 +49,12 @@ for phase in 31 32; do
     done
 done
 (cd experiments/27 && python verify.py)
+(cd experiments/33 && python verify.py)
+for phase in 33 34 35 36; do
+    mkdir "$d/$phase"
+    cp experiments/$phase/{audit.csv,config.yaml,evaluate.py} "$d/$phase/"
+    (cd "$d/$phase" && python evaluate.py)
+    for file in results.csv summary.json; do
+        cmp "$d/$phase/$file" "experiments/$phase/$file"
+    done
+done
