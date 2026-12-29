@@ -20,7 +20,7 @@ def rules(h):
 
 def main():
     start = time.monotonic()
-    c = json.loads(Path("config.yaml").read_text())
+    c = json.loads(Path("../56/config.yaml").read_text())
     h = np.loadtxt(
         "../56/audit.csv",
         delimiter=",",
