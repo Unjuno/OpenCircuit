@@ -1,0 +1,7 @@
+method,first_correct,last_correct,same_first,same_middle,same_last
+14m,238,364,69,62,135
+31m,139,370,42,89,213
+mean,186,374,55,74,174
+self,251,379,70,49,133
+transfer,181,385,40,79,178
+gate,223,382,49,56,145
