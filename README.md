@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 38 without downloading model weights.
+phase 40 without downloading model weights.
 
 ## Paired retrieval
 
@@ -128,3 +128,10 @@ raw donor. In the [held-out feature and action ablation](experiments/38)
 the full policy solved 80/256 vs 72 for that donor. Seven solved pairs
 required the transferred effect among the tested paths. The adjusted
 interval vs the strongest raw donor still included zero.
+
+On [1,024 new tables](experiments/39), routing solved 321 vs 269 for
+the best donor and 182 for mean logits. The simultaneous interval
+for improvement over the best donor was +2.73 to +7.42 percentage
+points. The comparison against routing with head scores alone remained
+inconclusive. [Ten successes](experiments/40) were beyond even
+token-specific convex interpolation of the two donors' logits.

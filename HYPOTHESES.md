@@ -43,3 +43,4 @@ Phases 33–38. A controlled head deletion impaired retrieval on held-out
 noun keys. Seven paired hits in phase 38 needed the transferred logit
 response among the tested actions. Neither a general routing advantage
 nor cross-family portability follows. Test a compute-matched head control.
+H4 gained support on fixed noun keys in phase 39. H5 has ten retrospective witnesses relative to tokenwise convex logit mixing in phase 40. The model family and vocabulary remain fixed.

@@ -15,3 +15,4 @@ Phase 26 tests disjoint vocabulary transfer before family replication.
 Phases 26–32 found strong key-dependent failures. Return to causal
 head-level screening before larger banks or more post-logit tuning.
 Phase 39 tests whether head-specific gains survive larger matched controls.
+Phase 41 tests out-of-envelope successes prospectively before changing the vocabulary or model family.

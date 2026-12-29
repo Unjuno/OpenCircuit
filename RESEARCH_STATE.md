@@ -69,3 +69,8 @@ Seven pairs required transfer within this action set. No statistically
 established overall advantage over the strongest donor. Reuse the
 phase 37 fit features and frozen thresholds. Seeds 33–38 exposed.
 Run bash scripts/check_research.sh before the next experiment.
+
+Phase 39 full head 13 gate leads on noun retrieval (321/1024 vs 269
+and 182). Its advantage over score-only access is unresolved. Ten
+tables survived the phase 40 retrospective oracle. Retire 3901,3902.
+Phase 41 preregistered with fresh 4101,4102. Same CPU and donor files.
