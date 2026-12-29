@@ -38,3 +38,4 @@
 [56 crossed recipient choice](experiments/56) · [57 confidence](experiments/57) · [58 prose](experiments/58)
 [59 prose replication](experiments/59) · [60 recurring suffixes](experiments/60)
 [61 calibrated prose search](experiments/61)
+[62 interaction forecast](experiments/62) · [63 magnitude diagnostic](experiments/63)

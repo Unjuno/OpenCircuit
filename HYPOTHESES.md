@@ -51,3 +51,4 @@ H4 remains unresolved in SmolLM2. On Pythia the response can matter for the answ
 H1 evidence depends on which recipient gets the downstream response. Phase 52 strongly favors transfer on equals/newline and self amplification on colon/comma. Phase 56 tests receiver selection on unseen delimiter combinations for the fit.
 H4 is unresolved against a simple two-path confidence control. Phase 58 limits the out-of-task claim. Separate the self effect in prose before scaling.
 H1 needs task-aware selection. Phase 61 screens all 24 query heads in prose directly against temperature-scaled interpolation.
+H3 signed and absolute interaction predictions are distinct. Phase 62 failed on signed MSE. Phase 63 was an exposed-book diagnostic only.

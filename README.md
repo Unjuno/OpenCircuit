@@ -203,3 +203,8 @@ did not restore the gain. These results limit the lookup interpretation.
 38/1024 vs 34 for the best individual donor, 33 for equal logits and
 37 for calibrated interpolation. The incremental effect over calibrated
 interpolation remains unresolved.
+
+[Predicting joint effects](experiments/62) from individual responses
+failed to beat a zero interaction forecast in two books. [An exploratory
+magnitude fit](experiments/63) reduced MSE on one exposed title. It
+cannot determine whether an intervention improves the answer.

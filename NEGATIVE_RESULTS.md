@@ -49,3 +49,4 @@ Phase 55 exactly reproduced the simple gate-on-colon and transfer-on-equals rule
 Phases 56–57 did not establish learned superiority over self or simple confidence on crossed delimiters. Phase 58 transferred the gate to prose and worsened NLL vs mean.
 Phase 59 self amplification tied 14m on all four titles. Phase 60 did not establish an NLL benefit for recurring suffixes. Retire lookup-based head choice on prose.
 Phase 61 improved on equal logits but added one hit to the fitted blend and failed to establish lower NLL vs that anchor.
+Phase 62 signed partition predictions had near-zero correlation with observed joint effects. MSE rose on both books and joint EM fell below the calibrated anchor.
