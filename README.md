@@ -161,3 +161,10 @@ and substantial missed rescue opportunities.
 [Reversing transfer](experiments/47) gave 15/128 vs 14 for base and
 five for mean. The NLL improvement was clear, but three rescues and
 two losses leave the exact-match difference uncertain.
+
+[Changing delimiters](experiments/48) reversed the strongest donor.
+A separate rescue and harm policy solved 146/512 on equals/newline
+vs 174 for 31m. In [exploratory cross-fitting](experiments/50), mixed
+training improved this format to 241 for the zero-margin gate, still
+below 255 for unconditional transfer. A stronger comparator must allow
+format-specific selection of the transfer action.

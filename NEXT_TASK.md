@@ -1,20 +1,23 @@
-# Phase 47 · Reverse transfer in progress
+# Monitor phase 49 and phase 51
 
-Check the current writer before starting any inference.
-
-    tail /tmp/log47
-    ps -C python -o pid,etime,cmd
+    tail /tmp/log49
+    tail /tmp/log51
+    ps -eo pid,etime,cmd | grep -E 'python (run|policy|evaluate).py|kill -0 13095'
     git status -sb
 
-The current launch runs inference followed by python evaluate.py --save.
-If interrupted before audit.csv exists and no writer remains, use
+Phase 49 seed 4901, 56 batches numbered 0–55. A waiting shell runs
+policy.py and evaluate.py --save when inference PID 13095 exits.
+A second waiting shell launches the entire phase 51 pipeline then
+(seed 5101, 84 batches numbered 0–83). Check for completed files or
+existing jobs before restarting. Reuse caches and avoid a second writer.
+For interrupted stages without a live job, from the relevant folder
 
-    cd experiments/47
-    python run.py && python evaluate.py --save
+    export OPENBLAS_NUM_THREADS=1
+    python run.py && python policy.py && python evaluate.py --save
 
-Replay a missing summary from audit.csv with python evaluate.py --save.
-Read hypothesis.md, recount, analyze all four references, document
-and publish to PR 1. Retire seed 4701 once seen. If oracle pairs do
-not increase, choose a new task or intervention. If opportunities
-exist, preregister a conditional gate on separate fit, validation and
-test tables. Continue the standing objective across checkpoints.
+Skip steps already saved. Phase 51 depends on local phase 48 features.
+Read the respective hypotheses, recount both, document negative and
+positive evidence, extend scripts/check_research.sh, commit and update
+PR 1. Require all paired lower bounds positive for either primary rule
+and fewer harms for phase 49. If the phase 51 gate fails vs format
+selection, compare simpler within-format rules. Continue across PRs.

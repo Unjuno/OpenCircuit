@@ -86,3 +86,11 @@ while missing over half of transfer rescue opportunities. Read
 NEXT_TASK.md for phase 47 reverse transfer. Use four CPU threads and
 at least 3 GiB available RAM for the two SmolLM2 files. No independent
 family replication of the Pythia gain yet. The standing goal is active.
+
+Completed 47,48,50. Reverse SmolLM2 transfer reached 15/128 vs base
+14, a one-pair point gain with inconclusive EM. Phase 48 changed the
+strongest Pythia donor with punctuation. Phase 50 cross-fit mixed zero
+margin reached 414/1024 vs fixed transfer 350, though on equals alone
+transfer led 255 vs 241. These are exposed data. Retire 4701 and 4801.
+No single method is established across tasks. Phase 49 inference active
+and 51 queued sequentially on four CPU threads. See NEXT_TASK.md.

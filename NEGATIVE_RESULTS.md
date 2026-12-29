@@ -42,3 +42,4 @@ contrasts excluded zero.
 Phase 39 failed the full seven-comparison criterion. The action gain over feature_only was inconclusive. Phase 40 ruled out finite-grid necessity for five of 15 candidates under relaxed interpolation.
 Phase 42 showed lower absolute paired retrieval on a changed inventory (219 vs 340 on a different book). The original score does not generalize unchanged.
 Phase 44 rejected a fixed SmolLM2 base to Instruct transfer gain. Both solved one pair vs 11 for the stronger base. No extra oracle pairs. Phase 45 missed more than half of possible transfer rescues on all three Pythia books.
+Phase 48 explicit rescue and harm classifiers missed the strongest donor after formatting changed. Phase 50 mixed training did not surpass constant transfer on equals/newline.

@@ -18,3 +18,4 @@ Phase 39 tests whether head-specific gains survive larger matched controls.
 Phase 41 tests out-of-envelope successes prospectively before changing the vocabulary or model family.
 Screen SmolLM2 heads in phase 43 before committing to a new response bank.
 Test reverse SmolLM2 transfer before fitting a gate. If oracle gains remain absent, change the circuit or task. Test Pythia rescue and harm separately on fresh templates.
+Phase 49 tests abstention in SmolLM2. Phase 51 tests a full-menu format comparator on fresh paired tables. Then isolate whether conditional computation is needed within formats.
