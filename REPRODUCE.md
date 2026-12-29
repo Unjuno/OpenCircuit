@@ -22,3 +22,4 @@ Run commands from the indicated experiment directory. Historical snapshots inten
 No external model downloads needed for phases 01–10. The phase 10 summary is independently checked below by verify.py using published counts. Training and selection splits, branch definitions and limitations are documented in the individual folders.
 
 For phase 11 use the [separate public model instructions](experiments/11/reproduction.md).
+For phase 12 follow [these steps](experiments/12/reproduction.md).

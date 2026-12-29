@@ -1,12 +1,10 @@
-# Phase 12 · Is translation necessary?
+# Phase 13 · Screen candidate availability before fitting another gate
 
-    python verify.py && mkdir -p experiments/12
+    python verify.py && (cd experiments/12 && python verify.py) && mkdir -p experiments/13
 
-Use phase 11 paths as a starting point. Before scoring reserve a different
-book and disjoint calibration and validation windows. Compare translated
-updates to pure attenuation, shuffled donor updates and native-only routing
-at equal decoding budgets. Fit a continuous log-likelihood gain predictor
-on development items to address sparse rescues. No reference tokens at
-routing time. Keep greedy EM primary. Require positive simultaneous paired
-lower bounds over best donor, mean and attenuation plus exclusive hits.
-Record gate abstention, pretraining overlap risk and harm at every scale.
+Reserve fresh development documents. Compare earlier attention and MLP
+patches with final attention, attenuation and unrelated-update controls.
+Register equal search budgets and a minimum exclusive rescue count before
+scoring. Report per-path harm, duplicate rescues, and the hindsight union
+upper bound separately from deployable EM. Advance to new-book routing only
+if independent development documents show repeatable exclusive opportunities.

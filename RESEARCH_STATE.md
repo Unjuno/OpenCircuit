@@ -1,4 +1,4 @@
-# Phase 11 pilot complete
+# Phase 12 complete
 
 Phase 10 seed 1201 reproduced all published local_both/net counts.
 Phase 11 found exclusive exact hits but rejected the operational prediction
@@ -13,10 +13,12 @@ One frozen cross-width Pythia pair, shared tokenizer. Pride and Prejudice
 Four CPU threads, observed process RSS under 1 GiB, allow 16 GiB RAM and
 several GB disk for dependencies. See [setup](experiments/11/reproduction.md).
 
-Next from root after setup
+Phase 12 rejected the specified gain criterion. New Pride windows
+1024/1024/512 and Moby Dick 1024, same resources and decoding. Retire
+Moby Dick. Mean and 31m tied at 35. No mean error was rescued by final
+attention transfer. Earlier-layer complementarity remains open.
 
-    python verify.py && cd experiments/11 && python verify11.py
+    python verify.py && (cd experiments/12 && python verify.py)
 
-Then follow [NEXT_TASK](NEXT_TASK.md). Completion requires a new preregistered
-holdout, controls, paired intervals, immutable donors and a cost report.
-Cross-family replication, longer generation and causal attribution remain open.
+[Next](NEXT_TASK.md). Complete the next screen when development rescue
+and harm tables, controls, hashes and cost estimates are committed.

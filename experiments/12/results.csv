@@ -1,0 +1,11 @@
+method,correct,rescue,harm,exclusive,nonmean,first_nll
+small,27,2,10,0,1024,5.19298
+large,35,7,7,0,1024,4.9245005
+mean,35,0,0,0,0,4.9155436
+transfer,33,0,2,0,1024,4.9144726
+attenuation,32,2,5,0,1024,4.9237266
+unrelated,31,0,4,0,1024,4.9143553
+guided,35,0,0,0,0,4.9155436
+damped,35,0,0,0,273,4.9144597
+random_source,35,0,0,0,0,4.9155436
+native,34,1,2,0,562,4.9122634

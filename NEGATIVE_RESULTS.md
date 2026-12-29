@@ -5,3 +5,4 @@ Phase 10 local combined gating lost three net digit answers and damaged
 [Phase 11](experiments/11/analysis.md) found no learned EM gain in either
 book. Predicted synergy had greater squared error than constant zero.
 Fixed attention gains on Alice did not recur on Frankenstein.
+Phase 12 guided routing tied mean. Fixed attention lost two without rescue.

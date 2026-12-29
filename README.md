@@ -45,3 +45,8 @@ On Alice, fixed attention translation scored 55/1024, matching native-only
 routing. Learned patch selection scored 52, identical to mean logits.
 A separate post-decode selector tied mean at 41/1024 on Frankenstein.
 See [research state](RESEARCH_STATE.md) for open questions.
+
+[Phase 12](experiments/12/analysis.md) tested attention translation against
+attenuation and unrelated updates on Moby Dick. Fixed transfer rescued
+zero mean errors and lost two correct answers. Even perfect selection
+between these two paths would tie mean on this sample.
