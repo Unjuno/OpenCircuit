@@ -91,3 +91,4 @@ done
 (cd experiments/67 && python evaluate.py)
 (cd experiments/68 && python -m unittest && python evaluate.py)
 (cd experiments/69 && python -m unittest && python evaluate.py)
+(cd experiments/70 && python -m unittest && python evaluate.py)
