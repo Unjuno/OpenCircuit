@@ -1,0 +1,6 @@
+method,paired,gains,losses,switches,required
+old,364,0,0,0,0
+top,298,50,116,1122,14
+gap,308,49,105,936,12
+matched,364,0,0,2,0
+new,363,0,1,2,0
