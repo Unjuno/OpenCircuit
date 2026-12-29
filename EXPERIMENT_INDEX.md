@@ -28,3 +28,4 @@
 [39 large paired replication](experiments/39) · [40 continuous mixture oracle](experiments/40)
 [41 prospective interpolation test](experiments/41)
 [42 lexical shift and matched margins](experiments/42)
+[43 SmolLM2 query sensitivity](experiments/43)

@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 42 without downloading model weights.
+phase 43 without downloading model weights.
 
 ## Paired retrieval
 
@@ -145,3 +145,8 @@ These results concern synthetic lookup with the same Pythia pair.
 score to 219/1024. The strongest donor solved 187 and mean solved 94.
 Twelve successes exceeded per-token convex mixing. A matched-margin
 menu without the transferred response solved 203.
+
+[SmolLM2 head screening](experiments/43) selected head 168 from
+query sensitivity alone. Its deletion increased held-out NLL by
+0.372 nats/token vs intact and reduced paired hits from eight to four
+out of 128. This tests dependence on the head within its source.

@@ -53,3 +53,4 @@ Keep phase 37 features locally to [run phase 38](experiments/38).
 See [phase 39](experiments/39/reproduction.md) and [phase 40](experiments/40/reproduction.md) for independent CSV checks and model replay.
 [Phase 41 prospective replication](experiments/41/reproduction.md)
 [Phase 42 lexical shift](experiments/42/reproduction.md)
+[Phase 43 head selection](experiments/43/reproduction.md)
