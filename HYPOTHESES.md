@@ -47,3 +47,4 @@ H4 gained support on fixed noun keys in phase 39. H5 has ten retrospective witne
 H4 and H5 have within-family evidence on two lexical inventories in phases 41–42. A downstream logit response is a composite intervention. Test whether automatic head selection itself transfers to SmolLM2.
 H2 has a SmolLM2 query-sensitivity example in phase 43. The phase 44 fixed transfer failed on EM. H4 targeting gains survive a position-frequency control in Pythia only. H5 remains unconfirmed across families.
 H4 is sensitive to the fallback and training format. A full-menu format rule is a stronger comparator. Phase 47 exact-match evidence remains sparse despite the NLL gain.
+H4 remains unresolved in SmolLM2. On Pythia the response can matter for the answer while adaptive routing may add little beyond a simple format rule. Phase 54 failed to establish noninferiority of routing before deletion.

@@ -32,3 +32,4 @@
 [44 SmolLM2 response transfer](experiments/44) · [45 targeting](experiments/45) · [46 position control](experiments/46)
 [47 reverse transfer](experiments/47)
 [48 format shift](experiments/48) · [50 cross-fit analysis](experiments/50)
+[49 SmolLM2 abstention](experiments/49) · [51 format baseline](experiments/51) · [53 threshold ceiling](experiments/53) · [54 deferred intervention](experiments/54)

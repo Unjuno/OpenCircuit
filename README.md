@@ -168,3 +168,10 @@ vs 174 for 31m. In [exploratory cross-fitting](experiments/50), mixed
 training improved this format to 241 for the zero-margin gate, still
 below 255 for unconditional transfer. A stronger comparator must allow
 format-specific selection of the transfer action.
+
+[Selective SmolLM2 transfer](experiments/49) solved 29/256 vs 22
+for base, but selected transfer on every query. [Threshold analysis](experiments/53)
+found little headroom. On [fresh Pythia format pairs](experiments/51),
+mixed training reached 373/1024 vs 368 for a validation-selected
+format rule. The difference was inconclusive. [Deferring deletion](experiments/54)
+failed the prespecified accuracy tolerance.
