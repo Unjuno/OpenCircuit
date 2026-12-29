@@ -1,0 +1,7 @@
+path,colon_comma,equals_newline,colon_newline,equals_comma,pooled,rescued_by_gate,lost_by_gate
+14m,3,4,2,1,10,8,1
+31m,0,2,1,2,5,13,1
+mean,0,3,3,4,10,8,1
+self,3,4,4,2,13,6,2
+transfer,0,2,2,3,7,11,1
+gate,3,6,5,3,17,0,0
