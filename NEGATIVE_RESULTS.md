@@ -47,3 +47,4 @@ Phase 49 never abstained. Phase 53 threshold search reached only 30 vs 29/256. P
 Phase 52 showed cross-model transfer trailing self amplification by 140 pairs on colon/comma. Always compare both recipients on this lookup task.
 Phase 55 exactly reproduced the simple gate-on-colon and transfer-on-equals rule. Its advantage over the pooled mixed gate was unresolved.
 Phases 56–57 did not establish learned superiority over self or simple confidence on crossed delimiters. Phase 58 transferred the gate to prose and worsened NLL vs mean.
+Phase 59 self amplification tied 14m on all four titles. Phase 60 did not establish an NLL benefit for recurring suffixes. Retire lookup-based head choice on prose.
