@@ -77,3 +77,12 @@ Phase 41 preregistered with fresh 4101,4102. Same CPU and donor files.
 Phase 41 passed the prospective criterion on 13 out-of-envelope hits, with 340/1024 full vs 278 best donor. Seeds 4101 and 4102 retired. See phase 42 for the new inventory and matched margin.
 Phase 42 solved 219 vs 187 and 94, with 12 witnesses beyond convex mixing. Both prospective checks passed. Retire 4201,4202. Current best tested policy remains the phase 39 full gate for this task. No independent family replication yet.
 Phase 43 selected flat head 168 vs 169 on SmolLM2 base. Increased deletion NLL on held-out tables. Retire 4301. Run the phase 44 fixed transfer comparison on 4401.
+
+Phases 39–46 recorded. The full head 13 policy leads on both Pythia
+noun inventories. Phase 43 selected SmolLM2 base head 168, but fixed
+transfer to Instruct solved just 1/128 vs 11 for base. Even a query
+oracle stayed at 13. Phases 45–46 found targeting gains beyond position,
+while missing over half of transfer rescue opportunities. Read
+NEXT_TASK.md for phase 47 reverse transfer. Use four CPU threads and
+at least 3 GiB available RAM for the two SmolLM2 files. No independent
+family replication of the Pythia gain yet. The standing goal is active.

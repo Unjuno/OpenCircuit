@@ -1,6 +1,20 @@
-# Phase 43 · Query-sensitivity screen
+# Phase 47 · Reverse transfer in progress
 
-Run bash scripts/check_research.sh then follow experiments/43/reproduction.md.
-Use 64 paired prompts to select one SmolLM2 head without labels. Test
-the selected deletion vs intact and a KV-matched control on 128 tables.
-Register the next independent replication or revised screen before scoring.
+Check the current writer before starting any inference.
+
+    tail /tmp/log47
+    ps -C python -o pid,etime,cmd
+    git status -sb
+
+The current launch runs inference followed by python evaluate.py --save.
+If interrupted before audit.csv exists and no writer remains, use
+
+    cd experiments/47
+    python run.py && python evaluate.py --save
+
+Replay a missing summary from audit.csv with python evaluate.py --save.
+Read hypothesis.md, recount, analyze all four references, document
+and publish to PR 1. Retire seed 4701 once seen. If oracle pairs do
+not increase, choose a new task or intervention. If opportunities
+exist, preregister a conditional gate on separate fit, validation and
+test tables. Continue the standing objective across checkpoints.
