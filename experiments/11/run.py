@@ -24,13 +24,13 @@ def fingerprint(m):
     return h.hexdigest()
 
 
-def data():
+def data(follow=False):
     tokenizer = Tokenizer.from_file("/tmp/14/tokenizer.json")
     seen = set()
     rows = []
     for book, start, count in [
         (1342, 703, sum(C[k] for k in ("train", "calibration", "validation"))),
-        (11, 57, C["test"]),
+        (84, 104, C["test"]) if follow else (11, 57, C["test"]),
     ]:
         lines = (
             (root / f"{book}.txt")
@@ -133,18 +133,18 @@ def batch(rows):
 
 
 @t.no_grad()
-def main():
+def main(follow=False):
     global models, maps
     t.set_num_threads(4)
     start = time.monotonic()
-    files = [root / f"{i}.txt" for i in [11, 1342]] + [
+    files = [root / f"{i}.txt" for i in [84 if follow else 11, 1342]] + [
         root / m / f
         for m in ["14", "31"]
         for f in ["config.json", "tokenizer.json", "model.safetensors"]
     ]
     hashes = {str(p): digest(p.read_bytes()) for p in files}
     assert hashes["/tmp/14/tokenizer.json"] == hashes["/tmp/31/tokenizer.json"]
-    rows = data()
+    rows = data(follow)
     models = [
         GPTNeoXForCausalLM.from_pretrained(
             "/tmp/" + m, attn_implementation="eager", local_files_only=True
@@ -172,7 +172,7 @@ def main():
     cache = root / key
     cache.mkdir(exist_ok=True)
     chunks = []
-    for i, x in enumerate(rows[train:].split(B)):
+    for i, x in enumerate((rows[-C["test"] :] if follow else rows[train:]).split(B)):
         p = cache / f"{i}.npz"
         if not p.exists():
             tmp = cache / "tmp.npz"
@@ -185,7 +185,8 @@ def main():
             print(i, flush=True)
     assert before == list(map(fingerprint, models))
     np.savez(
-        "paths.npz", **{k: np.concatenate([d[k] for d in chunks]) for k in chunks[0]}
+        "fresh.npz" if follow else "paths.npz",
+        **{k: np.concatenate([d[k] for d in chunks]) for k in chunks[0]},
     )
     env = dict(
         files=hashes,
@@ -200,8 +201,12 @@ def main():
         cache=key,
         bytes=sum(p.stat().st_size for p in files),
     )
-    Path("environment.json").write_text(json.dumps(env, indent=2))
+    Path("fresh_environment.json" if follow else "environment.json").write_text(
+        json.dumps(env, indent=2)
+    )
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    main("--fresh" in sys.argv)
