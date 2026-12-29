@@ -1,0 +1,85 @@
+{
+  "comma": {
+    "eligible": 153,
+    "exclusive": [
+      29,
+      41,
+      9,
+      7
+    ],
+    "intersection": [
+      [
+        29,
+        27,
+        7,
+        2
+      ],
+      [
+        27,
+        41,
+        9,
+        4
+      ],
+      [
+        7,
+        9,
+        9,
+        3
+      ],
+      [
+        2,
+        4,
+        3,
+        7
+      ]
+    ],
+    "centered_only": 0,
+    "passes": false,
+    "native_paired": [
+      58,
+      39
+    ]
+  },
+  "newline": {
+    "eligible": 149,
+    "exclusive": [
+      12,
+      16,
+      1,
+      4
+    ],
+    "intersection": [
+      [
+        12,
+        11,
+        1,
+        1
+      ],
+      [
+        11,
+        16,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        1,
+        4
+      ]
+    ],
+    "centered_only": 0,
+    "passes": false,
+    "native_paired": [
+      19,
+      83
+    ]
+  },
+  "advance": false
+}
