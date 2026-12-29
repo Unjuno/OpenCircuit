@@ -40,3 +40,4 @@ Phase 36 transfer lost to the stronger donor. Phase 37 routing failed
 the native-action contrast. In phase 38 none of three adjusted factorial
 contrasts excluded zero.
 Phase 39 failed the full seven-comparison criterion. The action gain over feature_only was inconclusive. Phase 40 ruled out finite-grid necessity for five of 15 candidates under relaxed interpolation.
+Phase 42 showed lower absolute paired retrieval on a changed inventory (219 vs 340 on a different book). The original score does not generalize unchanged.

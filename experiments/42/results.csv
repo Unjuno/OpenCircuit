@@ -1,0 +1,9 @@
+method,paired,chunk1,chunk2,rescues,harms,exclusive,changed_queries,effect_queries,required_effect,required_vs_other_head
+14m,187,100,87,0,0,0,0,0,0,0
+31m,3,1,2,3,187,0,2048,0,0,0
+mean,94,49,45,22,115,0,2048,0,0,0
+native,189,99,90,12,10,4,353,0,0,0
+action_only,195,105,90,17,9,10,311,269,7,7
+feature_only,194,103,91,26,19,12,709,0,0,0
+full,219,113,106,44,12,33,435,391,19,19
+control,192,100,92,12,7,4,305,0,0,0

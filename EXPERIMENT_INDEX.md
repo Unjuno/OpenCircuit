@@ -27,3 +27,4 @@
 [38 feature and action controls](experiments/38)
 [39 large paired replication](experiments/39) · [40 continuous mixture oracle](experiments/40)
 [41 prospective interpolation test](experiments/41)
+[42 lexical shift and matched margins](experiments/42)

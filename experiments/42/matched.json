@@ -1,0 +1,13 @@
+{
+  "weighted_menu": 203,
+  "transfer_menu": 219,
+  "gains": 27,
+  "losses": 11,
+  "interval": [
+    0.00390625,
+    0.02734375
+  ],
+  "positive": true,
+  "iterations": 655,
+  "seconds": 9.07733447099963
+}

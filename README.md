@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 41 without downloading model weights.
+phase 42 without downloading model weights.
 
 ## Paired retrieval
 
@@ -140,3 +140,8 @@ token-specific convex interpolation of the two donors' logits.
 for the best donor and 213 for mean. All seven paired comparisons
 passed. Thirteen successes were outside per-token convex interpolation.
 These results concern synthetic lookup with the same Pythia pair.
+
+[Replacing all 48 lexical items](experiments/42) reduced the full
+score to 219/1024. The strongest donor solved 187 and mean solved 94.
+Twelve successes exceeded per-token convex mixing. A matched-margin
+menu without the transferred response solved 203.
