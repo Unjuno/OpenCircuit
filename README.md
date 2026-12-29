@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 32 without downloading model weights.
+phase 38 without downloading model weights.
 
 ## Paired retrieval
 
@@ -113,3 +113,18 @@ used raw text. This is a separate family test, not a size comparison.
 [Matched key lists](experiments/32) yielded 39, 21, 1 and 34 paired
 hits out of 128 for lowercase letters, uppercase letters, number words
 and nouns respectively. These are effects of the particular lists.
+
+## Attention head interventions
+
+[Screening 24 heads](experiments/33) identified a strong dependence on
+layer 3 head 1 of Pythia 14m. [Controlled replication](experiments/35)
+reduced paired noun retrieval from 31/128 to zero after removing that
+head. [Adding half the logit difference](experiments/36) to 31m on
+fresh tables improved it from 5 to 29, below the 14m source's 35.
+The difference includes downstream computation.
+
+[Conditional routing](experiments/37) reached 59/192 vs 47 for the best
+raw donor. In the [held-out feature and action ablation](experiments/38)
+the full policy solved 80/256 vs 72 for that donor. Seven solved pairs
+required the transferred effect among the tested paths. The adjusted
+interval vs the strongest raw donor still included zero.

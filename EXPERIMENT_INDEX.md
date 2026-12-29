@@ -22,3 +22,6 @@
 [31 key vs value substitution](experiments/31)
 [27 SmolLM2 direct exchange](experiments/27)
 [32 matched key types](experiments/32)
+
+[33 head screen](experiments/33) · [34 joint removal](experiments/34) · [35 position-specific replication](experiments/35) · [36 cross-model response](experiments/36) · [37 routing](experiments/37)
+[38 feature and action controls](experiments/38)

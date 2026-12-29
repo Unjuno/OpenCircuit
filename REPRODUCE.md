@@ -45,3 +45,8 @@ Use the [phase 30 guide](experiments/30) for fourth vocabulary testing.
 For [phase 31](experiments/31), use the same donor files as phase 23.
 For [phase 27](experiments/27/reproduction.md) fetch both SmolLM2 checkpoints separately.
 For [phase 32](experiments/32) use phase 23 inputs.
+
+For [33](experiments/33), [34](experiments/34), [35](experiments/35),
+[36](experiments/36) and [37](experiments/37), run from the numbered
+directory with the phase 11 Pythia files. No books required.
+Keep phase 37 features locally to [run phase 38](experiments/38).

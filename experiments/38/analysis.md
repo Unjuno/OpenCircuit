@@ -11,5 +11,5 @@ The simultaneous interval vs 14m was −0.78 to +7.42 percentage points.
 All three factorial contrasts included zero. The primary criterion
 failed. Threshold selection, finite paired data and a small native
 control set could explain the observed differences. Replicate with
-locked decisions on a larger sample and include a two-pass alternative
+locked decisions on a larger sample and include a compute-matched alternative
 that uses an unrelated head as the extra small-model pass.

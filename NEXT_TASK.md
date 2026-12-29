@@ -1,15 +1,15 @@
-# Phase 33 · Discover which attention heads affect retrieval
+# Phase 39 · Larger replication with an extra-pass control
 
-    bash scripts/check_research.sh && mkdir -p experiments/33
+    bash scripts/check_research.sh && mkdir -p experiments/39
 
-Use phase 23 Pythia files, fresh matched noun and number-word tables
-and disjoint development, selection and evaluation templates. Register
-a budgeted head intervention screen and failure conditions. Measure
-the change in target log probability when removing each selected head
-before the attention output projection, and record conditional effects
-by input type. Choose heads from development effects only. Compare to
-random heads, unchanged models and a matched magnitude control. Evaluate
-paired exact retrieval on unused tables with simultaneous intervals,
-rescue and harm. A head helping within its own model is insufficient
-evidence for cross-model reuse. Test transfer separately if warranted.
-Archive code and decisions and update the next falsification.
+Keep phase 37 heads, phase 38 thresholds and the original noun vocabulary.
+Reserve at least 1024 independent new noun tables with new generator
+seeds and check overlap by abstract triples against earlier phases.
+The phase 33 generator currently draws at most 512 templates per call.
+Use multiple disjoint chunks. Compare full policy to raw donors, mean,
+both native-action gates and an equal-pass intervention derived from
+another prespecified head. Give the extra-pass control its own matched
+fit and validation using only phase 37 development inputs. Record
+all costs, paired gains and damage, indispensable actions and simultaneous
+intervals. Freeze criteria before scoring. Publish both outcomes and the
+next falsification. This remains a synthetic single-family test.

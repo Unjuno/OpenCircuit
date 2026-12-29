@@ -60,3 +60,12 @@ Phase 32 replicated the number-word deficit (1/128 vs 34/128 nouns).
 Retire seed 32. The next goal is a causal head test on Pythia using new
 tables. Current evidence identifies a task condition, not a reusable head.
 Check the complete tracked record via bash scripts/check_research.sh.
+
+Phases 33–38 completed on Pythia 14m and 31m. Head 13 (zero-based
+layer 3 head 1) deletion removed all 31 intact paired noun hits on
+phase 35. Reusing its downstream logit effect helped 31m but did not
+beat 14m. The full phase 38 gate reached 80/256 vs 72 for best donor.
+Seven pairs required transfer within this action set. No statistically
+established overall advantage over the strongest donor. Reuse the
+phase 37 fit features and frozen thresholds. Seeds 33–38 exposed.
+Run bash scripts/check_research.sh before the next experiment.

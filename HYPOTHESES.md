@@ -38,3 +38,8 @@ from its relationship to correctness before changing features.
 H1. Shared ancestry did not suffice for a reliable gain from direct
 exchange in the SmolLM2 final MLP test. The label-aware ceiling over
 two directions and mean was only three hits above mean.
+
+Phases 33–38. A controlled head deletion impaired retrieval on held-out
+noun keys. Seven paired hits in phase 38 needed the transferred logit
+response among the tested actions. Neither a general routing advantage
+nor cross-family portability follows. Test a compute-matched head control.

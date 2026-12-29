@@ -33,3 +33,9 @@ against original and restricted learned routers after multiplicity adjustment.
 Phase 26 hybrid lost 13 net paired hits relative to formatting alone.
 Phase 30 local correction tied fixed corrected mean, failing the prospective criterion.
 Phase 27 SmolLM2 half-swap failed against mean in both directions.
+
+Phase 33 selected number-word EM effects failed against controls.
+Phase 34 joint deletion was subadditive in reference log probability.
+Phase 36 transfer lost to the stronger donor. Phase 37 routing failed
+the native-action contrast. In phase 38 none of three adjusted factorial
+contrasts excluded zero.

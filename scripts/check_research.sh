@@ -58,3 +58,5 @@ for phase in 33 34 35 36; do
         cmp "$d/$phase/$file" "experiments/$phase/$file"
     done
 done
+(cd experiments/37 && python verify.py)
+(cd experiments/38 && python verify.py)
