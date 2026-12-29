@@ -45,3 +45,4 @@ response among the tested actions. Neither a general routing advantage
 nor cross-family portability follows. Test a compute-matched head control.
 H4 gained support on fixed noun keys in phase 39. H5 has ten retrospective witnesses relative to tokenwise convex logit mixing in phase 40. The model family and vocabulary remain fixed.
 H4 and H5 have within-family evidence on two lexical inventories in phases 41–42. A downstream logit response is a composite intervention. Test whether automatic head selection itself transfers to SmolLM2.
+H2 has a SmolLM2 query-sensitivity example in phase 43. The phase 44 fixed transfer failed on EM. H4 targeting gains survive a position-frequency control in Pythia only. H5 remains unconfirmed across families.

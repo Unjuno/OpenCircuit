@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 43 without downloading model weights.
+phase 46 without downloading model weights.
 
 ## Paired retrieval
 
@@ -150,3 +150,10 @@ menu without the transferred response solved 203.
 query sensitivity alone. Its deletion increased held-out NLL by
 0.372 nats/token vs intact and reduced paired hits from eight to four
 out of 128. This tests dependence on the head within its source.
+
+[Transferring this response to Instruct](experiments/44) improved
+likelihood but left paired hits at 1/128 vs 11 for base. Even a
+label-aware query selector gained no additional paired solutions.
+[Targeting diagnostics](experiments/45) on the earlier Pythia data
+found positive gains over [position-matched selection](experiments/46)
+and substantial missed rescue opportunities.

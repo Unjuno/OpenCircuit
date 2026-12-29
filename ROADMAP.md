@@ -17,3 +17,4 @@ head-level screening before larger banks or more post-logit tuning.
 Phase 39 tests whether head-specific gains survive larger matched controls.
 Phase 41 tests out-of-envelope successes prospectively before changing the vocabulary or model family.
 Screen SmolLM2 heads in phase 43 before committing to a new response bank.
+Test reverse SmolLM2 transfer before fitting a gate. If oracle gains remain absent, change the circuit or task. Test Pythia rescue and harm separately on fresh templates.
