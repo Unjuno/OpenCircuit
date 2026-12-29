@@ -60,3 +60,4 @@ See [phase 39](experiments/39/reproduction.md) and [phase 40](experiments/40/rep
 [49 abstention](experiments/49/reproduction.md) · [51 paired replication](experiments/51/reproduction.md) · [53 margin sweep](experiments/53/reproduction.md) · [54 intervention timing](experiments/54/reproduction.md)
 [52 amplification controls](experiments/52/reproduction.md)
 [55 validation selection](experiments/55/reproduction.md)
+[56 crossed gate](experiments/56/reproduction.md) · [57 confidence](experiments/57/reproduction.md) · [58 prose](experiments/58/reproduction.md)

@@ -102,3 +102,10 @@ Phase 52 fixed self response leads on colon/comma at 231/512 while
 transfer leads on equals/newline at 218/512. These are task-specific
 controls. Retire 4901,5101,5201. Phase 55 active, 56 queued. Both
 use frozen Pythia 14m and 31m, CPU with four threads. No scaling claim.
+
+Through 58 complete. Phase 55 selected 402/1024 vs mixed 386, unresolved.
+On crossed delimiters the phase 56 gate reached 177/512 vs simple
+confidence 175. The same gate scored 42/1024 on natural prose and
+degraded NLL vs mean. Retire 5501,5601 and books 158,768. No general
+winner. Phase 59 running on titles 46,140,215,514 with four CPU threads.
+Use the same frozen 14m and 31m. No additional learned weights.

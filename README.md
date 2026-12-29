@@ -68,7 +68,7 @@ for the strongest donor. A hindsight ceiling of 63 included 21 potential
 rescues, 13 requiring a different first token. See [phase 18](experiments/18)
 and [phase 19](experiments/19) for step attribution and common-effect controls.
 Run `bash scripts/check_research.sh` to verify the tracked counts through
-phase 55 without downloading model weights.
+phase 58 without downloading model weights.
 
 ## Paired retrieval
 
@@ -188,3 +188,9 @@ selector on colon/comma and fixed transfer on equals/newline. It
 solved 402/1024 vs 350 for fixed format actions. Its advantage over
 the mixed selector at 386 was inconclusive. This comparison omitted
 the self amplification action.
+
+[Crossed delimiters](experiments/56) yielded 177/512 for learned
+receiver selection vs 130 for mean and 166 for self. [Simple confidence](experiments/57)
+between self and transfer reached 175. [Applying the lookup gate to prose](experiments/58)
+produced 42/1024 exact hits vs 40 for the best raw donor and 39 for
+mean, with worse NLL than mean. No general language gain established.

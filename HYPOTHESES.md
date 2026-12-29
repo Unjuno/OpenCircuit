@@ -49,3 +49,4 @@ H2 has a SmolLM2 query-sensitivity example in phase 43. The phase 44 fixed trans
 H4 is sensitive to the fallback and training format. A full-menu format rule is a stronger comparator. Phase 47 exact-match evidence remains sparse despite the NLL gain.
 H4 remains unresolved in SmolLM2. On Pythia the response can matter for the answer while adaptive routing may add little beyond a simple format rule. Phase 54 failed to establish noninferiority of routing before deletion.
 H1 evidence depends on which recipient gets the downstream response. Phase 52 strongly favors transfer on equals/newline and self amplification on colon/comma. Phase 56 tests receiver selection on unseen delimiter combinations for the fit.
+H4 is unresolved against a simple two-path confidence control. Phase 58 limits the out-of-task claim. Separate the self effect in prose before scaling.

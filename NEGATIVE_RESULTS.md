@@ -46,3 +46,4 @@ Phase 48 explicit rescue and harm classifiers missed the strongest donor after f
 Phase 49 never abstained. Phase 53 threshold search reached only 30 vs 29/256. Phase 51 did not establish superiority over five-path format choice. Phase 54 delayed deletion failed the accuracy tolerance.
 Phase 52 showed cross-model transfer trailing self amplification by 140 pairs on colon/comma. Always compare both recipients on this lookup task.
 Phase 55 exactly reproduced the simple gate-on-colon and transfer-on-equals rule. Its advantage over the pooled mixed gate was unresolved.
+Phases 56–57 did not establish learned superiority over self or simple confidence on crossed delimiters. Phase 58 transferred the gate to prose and worsened NLL vs mean.

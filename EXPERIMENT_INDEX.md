@@ -35,3 +35,4 @@
 [49 SmolLM2 abstention](experiments/49) · [51 format baseline](experiments/51) · [53 threshold ceiling](experiments/53) · [54 deferred intervention](experiments/54)
 [52 amplification controls](experiments/52)
 [55 validation selection](experiments/55)
+[56 crossed recipient choice](experiments/56) · [57 confidence](experiments/57) · [58 prose](experiments/58)
