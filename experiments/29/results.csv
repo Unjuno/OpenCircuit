@@ -1,0 +1,9 @@
+phase,method,colon_comma,colon_newline,equals_comma,equals_newline,total,overrides,rescued_vs_original,lost_vs_original
+25,separator,68,28,87,93,276,0,10,27
+25,original,77,36,87,93,293,275,0,0
+25,global_shift,79,35,88,92,294,340,5,4
+25,local_shift,79,35,89,93,296,338,7,4
+26,separator,118,30,95,82,325,0,38,32
+26,original,119,44,94,62,319,518,0,0
+26,global_shift,117,44,93,66,320,400,19,18
+26,local_shift,121,36,95,74,326,227,37,30
