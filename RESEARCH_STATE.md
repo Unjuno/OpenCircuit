@@ -159,3 +159,18 @@ positions and middle-position gain per experiments/84/hypothesis.md.
 The existing queue starts 84 once 79 inference ends. Use tail
 /tmp/log84 and check for a writer before resuming. Cost budgets
 for all three active sweeps are in cost.json. No models updated.
+
+## Current checkpoint after 84
+
+Phases 79, 82 and 84 complete. Retire all their tables. Shared
+switching beat matched random but gained only 7/1024 over incumbent
+with an interval including zero. Fixed Pythia self is the strongest
+observed constrained method in 82 (355/1024 vs 290 donor, 273 mean,
+327 gate). Phase 84 confirmed a middle-query gain but all-position
+advantage over mean is unresolved. No multi-family conclusion.
+Phase 85 uses SmolLM2-135M base, previously selected head 168,
+64 fresh endpoint tables (reserve 8501/8502), both modifier orders
+and both familiar formats. Running on three CPU threads, local
+/tmp/SmolLM2-135M and /tmp/14/tokenizer.json. Run tail /tmp/log85.
+Completion requires 32 batches, hash check, three adjusted contrasts,
+analysis, recount and PR update. See NEXT_TASK.md. Goal remains active.

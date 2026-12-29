@@ -31,3 +31,8 @@ Assess three-token free rollout and shared-prefix decisions before larger model 
 Replicate agreement switches (79), isolate early separators (81),
 and test response specificity (82). Before scaling, require
 independent model families and open generation beyond lookup.
+
+After 85, separate the value of candidate restrictions from the
+ability to recover a target without schema knowledge. Track donor,
+mean and fixed response controls on the same prompts. Require fresh
+tables for each new intervention and a separate natural-text test.

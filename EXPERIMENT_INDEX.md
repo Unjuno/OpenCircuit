@@ -58,3 +58,4 @@
 - [82](experiments/82) Scale and neighboring head controls
 - [83](experiments/83) Position-specific repair and damage
 - [84](experiments/84) All keys across all cyclic positions
+- [85](experiments/85) Independent SmolLM2 constrained screen

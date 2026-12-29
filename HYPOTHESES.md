@@ -60,3 +60,8 @@ H8 missed all two-action headroom in phase 71. Test a later decision on a shared
 H4 remains unresolved for longer targets. Phase 76 showed a prefix
 gain alongside a complete-match loss. Phase 77 favored fixed self
 descriptively. Phase 78 supports a fresh conditional switch test.
+
+Phase 82 supports a local H1 response effect beyond a scale change
+or one neighboring head. Phase 84 reduces the likelihood of a pure
+middle-row avoidance explanation. H4 and H8 need stronger evidence
+against frozen incumbents. No inference about frontier scaling.

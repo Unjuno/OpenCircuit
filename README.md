@@ -252,3 +252,12 @@ explained 310 of 346 late errors. With [candidate ranking](experiments/77)
 the selector reached 158/512 vs 155 best donor and 170 fixed self.
 [Matched random switching](experiments/78) suggests a separate
 two-token routing signal that requires independent replication.
+
+[Shared-prefix confirmation](experiments/79) beat matched random
+switches but left benefit over the unchanged incumbent uncertain.
+[Fixed amplification](experiments/82) solved 355/1,024 constrained
+pairs vs 290 best donor and 273 mean logits. Its advantage over
+the selector remained uncertain. [Endpoint attribution](experiments/83)
+motivated [all-key rotations](experiments/84). Amplification improved
+middle-key accuracy but the robust contrast against mean logits
+included zero. These findings concern constrained Pythia retrieval.

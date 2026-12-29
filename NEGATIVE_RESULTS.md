@@ -67,3 +67,7 @@ Phase 81 recovered 23/279 premature separators and failed all four strict lower-
 
 Phase 83 failed the balanced-gain criterion. Endpoint-only tests
 leave middle-query harm unmeasured.
+
+The joint criteria failed in 79 (incumbent), 82 (frozen selector)
+and 84 (mean logits). Passing individual adjusted contrasts does
+not establish all-comparator superiority.
