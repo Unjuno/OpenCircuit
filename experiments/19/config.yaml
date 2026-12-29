@@ -1,0 +1,1 @@
+{"train":1024,"calibration":1024,"validation":512,"test":1024,"prompt":16,"batch":32,"ridge":10,"scale":0.5,"thresholds":[0,0.005,0.02,0.05,1],"seeds":10}
