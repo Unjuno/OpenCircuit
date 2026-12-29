@@ -105,3 +105,4 @@ done
 (cd experiments/83 && python -m unittest && python evaluate.py)
 python scripts/retrieval_cost.py
 (cd experiments/79 && python -m unittest && python evaluate.py)
+(cd experiments/82 && python -m unittest && python evaluate.py)
