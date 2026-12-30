@@ -200,3 +200,16 @@ base. Interaction +0.0748 nats/token. Repeated prompt contains the
 answer. Open question is harm from misleading repetition. Use four
 CPU cores, local /tmp/SmolLM2-135M, python verify.py and NEXT_TASK.md.
 Require adjusted intervals, harm counts, checksum and replay.
+
+## Current checkpoint after 98
+
+All writers finished. Retire positions from phases 94–98. Frozen
+SmolLM2 on 12 Gutenberg titles showed false-copy interference (96).
+An unlabeled median calibrated on four books (97) improved balanced
+likelihood on eight books even with selected distractors (98).
+Gate −2.8991 vs base −2.9257 and always amplified −2.9354. Zero
+of 56 misleading suffixes recovered. This is a likelihood result
+only. No demonstrated general generation gain. Next test prefix
+removal per NEXT_TASK.md. CPU four threads, /tmp/books94 and
+/tmp/SmolLM2-135M. Run python verify.py. Require new disjoint
+positions, matched intact comparisons, harm counts and recount.

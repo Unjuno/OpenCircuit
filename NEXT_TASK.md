@@ -1,13 +1,15 @@
-# Phase 96 · Misleading repetition
+# Phase 99 · Can removing misleading context recover true answers?
 
     python verify.py
-    cat experiments/95/{hypothesis.md,analysis.md,prompts.py}
+    cat experiments/98/{analysis.md,hypothesis.md,prompts.py}
     ls /tmp/books94
 
-Use unused gaps 8 through 14 between phase 94 starts. Register
-matched prefixes with true or unrelated three-token suffixes
-following identical seven-token cues. Test whether self vs intact
-hurts true continuation likelihood under false cues and increases
-copying of the distractor. Keep lengths, books, controls and
-book-cluster inference fixed. No previous test windows or refits.
-Record both signs and update PR 1. Continue the standing goal.
+Use fresh positions after phase 96 midpoint spans with explicit
+disjointness assertions. Keep the phase 97 threshold frozen and
+phase 98 test books. Register a comparison of retaining full input
+vs dropping the initial ten tokens for low-plausibility cues. Audit
+the unconditional short-context alternative as a control. Compare
+matched balanced and misleading-only target likelihood, exact
+matches and valid-cue losses. No answer labels in routing. If
+the apparent recovery is explained by shortening alone, report it.
+Preserve CPU budgets, checksums and book resampling. Continue PR 1.
