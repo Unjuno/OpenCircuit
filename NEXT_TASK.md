@@ -1,14 +1,10 @@
-# Phase 117 · Replicate gated free transfer on independent works
+# Phase 122
 
     python verify.py
-    cat experiments/116/{analysis.md,hypothesis.md,run.py}
-    cat experiments/97/summary.json
+    cat experiments/122/hypothesis.md
+    cat experiments/121/run.py
 
-Select new public-domain English works independent of earlier book
-sets. Check title and author overlap and pin checksums. Register
-the same head 168, transfer scale and phase 97 cutoff. Compare
-single distractors with more plausible alternatives, keeping true
-suffixes paired. Evaluate complete free output, false copying and
-actual original suffix recovery separately. Preserve book-level
-intervals, donor checksums, cache and controls. No tuning on 116.
-Keep the standing goal active and update PR 1.
+Use fresh three-quarter positions. Rank four mismatches using
+only visible scores. Reuse the 121 causal checks. Complete both
+order assessments, report new hits and compare to score-copy.
+Keep the research goal active after updating PR 1.

@@ -286,3 +286,23 @@ superiority over Instruct and mixture. No misleading recovery.
 Four CPU threads, phase 27 frozen SmolLM2 pair. Run python verify.py.
 Next require independent works, the same frozen gate, matched
 controls and explicit reporting of both benefits and harms.
+
+## Checkpoint 117–120
+
+The earlier valid gain disappeared on 12 independent works.
+Unit copy penalties changed rankings. Frozen SmolLM2-135M and
+Instruct switching plus head 168 lost one utility point against
+intact switching on 36 new targets. Probability mixture led valid
+accuracy (30/36). Neither self nor transfer expanded the union on
+84 targets across 117 and 119. Retire all starts and midpoints.
+These findings constrain this response and task only.
+
+## Phase 121
+
+Retire first-quarter positions. On 36 paired order reversals,
+score-copy led at 66/72 vs transfer 37, mixture 37 and Instruct
+38. No transfer-only recovery. No evidence for general capability
+growth. Use 4 CPU cores, 16 GiB and phase 27 files plus books117.
+Run python verify.py then cat experiments/122/hypothesis.md.
+Complete the harder replication with frozen hashes, intervals,
+both orders and an updated PR. No independent family claim.

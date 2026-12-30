@@ -111,3 +111,8 @@ Phase 114 matched list widths and still failed to demonstrate a union advantage 
 117–118. The phase 116 valid gain failed on independent authors
 (33/48 vs Instruct 34). No misleading original recovered. A unit
 false-copy penalty also gave no simultaneous superiority.
+
+119–120. Response utility 8 vs switch 9. No self or transfer
+hit outside both donors and mixture across 84 valid and 84
+selected misleading prompts. The two cohorts share works.
+121. Transfer 37/72 vs score-copy 66/72 and no novel hit.

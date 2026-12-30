@@ -93,3 +93,5 @@
 - [117](experiments/117) Independent authors and plausible distractors
 - [118](experiments/118) Cost sensitivity of false copies
 - [119](experiments/119) Head response against intact donor switching
+- [120](experiments/120) Whole-path opportunity on two cohorts
+- [121](experiments/121) Counterbalanced conflicting evidence
