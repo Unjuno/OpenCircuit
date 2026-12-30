@@ -1,0 +1,9 @@
+{
+  "seed": 9301,
+  "modifiers": 9302,
+  "heads": 9,
+  "head": 168, "neighbor": 169,
+  "scale": 0.5,
+  "batch": 16,
+  "words": "very quite really rather too so fairly extremely unusually incredibly surprisingly especially notably particularly exceptionally remarkably"
+}
