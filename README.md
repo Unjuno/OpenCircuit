@@ -374,3 +374,10 @@ on 288 items. It missed the three-token EM criterion. See the
 [neighbor](experiments/159), [attribution](experiments/161)
 and [isolated replication](experiments/162) before interpreting
 this effect as specific to a head.
+
+[Changing the response donor](experiments/165) from 14M to 31M
+did not establish a gain. [Pooling both](experiments/166) improved
+NLL over learned intact mixing in one cohort. On [another set of
+works](experiments/167) the interval included zero and both
+methods solved the same four continuations. See [source ablations](experiments/168)
+and the [temperature-only control](experiments/169).

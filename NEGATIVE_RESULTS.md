@@ -174,3 +174,10 @@ nomination failed isolated validation at fresh positions.
 
 163. Restoring all five heads on the isolation sample did not
 replicate phase 158 superiority over learned intact mixing.
+
+164–168. Wider donor and pooled response mixtures did not clear
+all single-bank comparisons. On separate works the joint NLL
+gain vs learned intact fell from 0.00533 to 0.00190 nats/token
+and its interval included zero. The 31M incremental contribution
+at fixed coefficients was unresolved in both cohorts.
+169. The joint advantage over equally parameterized temperature mixing was unresolved on 167.

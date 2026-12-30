@@ -142,3 +142,9 @@
 - [161](experiments/161) Fixed-mass Shapley attribution
 - [162](experiments/162) Isolated first-layer head validation
 - [163](experiments/163) Matched five-head replay
+- [164](experiments/164) 31M attention response fit
+- [165](experiments/165) Matched attention source widths
+- [166](experiments/166) Pooled probability mixture
+- [167](experiments/167) Free rollout and simple averaging control
+- [168](experiments/168) Source-specific fixed coefficient audit
+- [169](experiments/169) Intact temperature mixture control

@@ -400,3 +400,17 @@ and test hashes passed. All writers finished. Four CPU cores,
 16 GiB and phase 70 checkpoints. Run python verify.py and inspect
 experiments/156/fit.py. Complete a donor-width contrast with
 independent fit, locked evaluation and matched controls next.
+
+## Current checkpoint after 169
+
+Pythia 14M and 31M responses into 70M. The 31M bank did not beat
+the 14M bank. Pooled NLL led on 165 (4.58341, 288 prompts), while
+the 14M bank led on 167 (4.63862, 192 prompts). No reliable joint
+gain over either single bank. Pooled and intact EM tied at 4/192.
+Temperature control did not establish replicated superiority.
+Retire .85 on 134 works and .97 on 141 works. All writers finished.
+Use four CPU cores, 16 GiB and phase 70 models. Run python verify.py
+then cat experiments/168/analysis.md. Next test whether simultaneous
+internal head interventions add information beyond score mixing.
+Require held-out comparisons with additive effects and intact mixing,
+frozen checksums, resource accounting and a PR update.
