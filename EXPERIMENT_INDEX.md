@@ -75,3 +75,6 @@
 - [99](experiments/99) Prefix removal control
 - [100](experiments/100) Sensitivity to cue prevalence
 - [101](experiments/101) Conditional probability mixing
+- [102](experiments/102) Incremental response with shared context fallback
+- [103](experiments/103) Harm across false-cue plausibility extremes
+- [104](experiments/104) Matched cross-donor prose transfer
