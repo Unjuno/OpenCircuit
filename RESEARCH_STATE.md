@@ -189,3 +189,14 @@ cross-family ability gain, no new donor training. Tests and recounts
 85–93 passed. CPU four threads, RAM 16 GiB, local /tmp/SmolLM2-135M.
 Next run python verify.py then follow NEXT_TASK.md. Require fresh
 prose, matched multipliers, adjacent control and clustered intervals.
+
+## Current checkpoint after 95
+
+No running writers. Phases 94–95 completed on frozen SmolLM2 base
+using twelve Gutenberg books in /tmp/books94. Retire sampled windows.
+No reliable prose gain (10/192 hits each). Head 168 half amplification
+was strongest at unit scale among the repeated paths, 72/96 vs 70
+base. Interaction +0.0748 nats/token. Repeated prompt contains the
+answer. Open question is harm from misleading repetition. Use four
+CPU cores, local /tmp/SmolLM2-135M, python verify.py and NEXT_TASK.md.
+Require adjusted intervals, harm counts, checksum and replay.

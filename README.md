@@ -279,3 +279,8 @@ likelihood is evaluated independently in [92](experiments/92).
 [Matched scaling](experiments/93) improved SmolLM2 target likelihood
 at both fixed multipliers. Paired greedy hits remained 2/256 under
 amplification vs zero for base. This leaves generation gains unresolved.
+
+[Ordinary prose](experiments/94) showed no reliable benefit from
+head amplification. A [matched copy diagnostic](experiments/95)
+found a positive likelihood interaction when the answer was
+already present in context. Exact matches changed from 70 to 72/96.

@@ -1,0 +1,13 @@
+condition,method,mean_log_probability,perplexity,exact
+control,base,-3.868496323,47.870350371,3
+control,scale,-4.358849154,78.167124351,3
+control,self,-3.868533160,47.872113814,3
+control,scaled_self,-4.359029599,78.181230467,3
+control,neighbor,-3.868628244,47.876665926,3
+control,scaled_neighbor,-4.359118908,78.188213019,3
+repeat,base,-0.755584674,2.128855847,70
+repeat,scale,-0.505451791,1.657734301,70
+repeat,self,-0.680819998,1.975496972,72
+repeat,scaled_self,-0.470191868,1.600301210,72
+repeat,neighbor,-0.730024939,2.075132360,71
+repeat,scaled_neighbor,-0.486448804,1.626529825,71

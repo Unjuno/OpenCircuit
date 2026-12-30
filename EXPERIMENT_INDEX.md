@@ -67,3 +67,5 @@
 - [91](experiments/91) Confidence switching without order metadata
 - [92](experiments/92) SmolLM2 vocabulary likelihood
 - [93](experiments/93) Equal-scale vocabulary likelihood
+- [94](experiments/94) Natural prose continuation
+- [95](experiments/95) Matched repeated-value control
