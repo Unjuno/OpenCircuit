@@ -340,3 +340,10 @@ feasible winner on either split.
 new positions. [Functional effects](experiments/128/descriptors.csv)
 separate rescues from lost hits. The [reflection screen](experiments/129)
 uses cached scores and known labels to assess available opportunities.
+
+[Direct substitution](experiments/131) and [joint effects](experiments/133)
+did not establish synergy. The [Pythia gate](experiments/136)
+reached [128/192](experiments/137) vs 122 for the best donor on
+five-way ranking. Adjusted intervals included zero and [matched
+random actions](experiments/138) left the value of learned selection
+unresolved. All response paths execute before routing.

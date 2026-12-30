@@ -338,3 +338,14 @@ Frozen phase 27 SmolLM2 pair, 105 and 117 books, four CPU cores,
 16 GiB. All writers finished. Run python verify.py and inspect
 experiments/127/run.py. Complete direct recipient-state substitution,
 paired tests, reachability analysis and PR update next.
+
+## Current checkpoint 131–138
+Direct SmolLM2 MLP substitution and joint paths failed superiority.
+Frozen Pythia 14M to 31M response routing is the current descriptive
+leader on 137 (128/192 vs 122 best intact, 121 mixture). Five new
+hits, nine rescues and three losses. Matched random tail .315,
+no established selection advantage. Retire 131, 134, 136 and 137
+positions. No free generation or cross-task claim. All writers
+finished. Four CPU cores, 16 GiB, phase 11 donors and 137 books.
+Run python verify.py then cat experiments/138/analysis.md.
+Complete a fresh matched disagreement test and update PR 1.

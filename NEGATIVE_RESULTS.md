@@ -134,3 +134,9 @@ on development. Both had a single additional test opportunity.
 
 130. Both frozen MLP paths reached 46/72 with no novel hit on
 new positions. Base and mixture each reached 49.
+
+131–138. Direct substitution added no feasible single-path hits.
+Joint substitution lost one vs additive. Pythia offered genuine
+candidate opportunities but neither locked ranking evaluation
+established superiority. The replicated net gain of six also
+failed to separate from two matched random policies.

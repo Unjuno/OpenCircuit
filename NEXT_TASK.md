@@ -1,14 +1,15 @@
-# 131 · Direct MLP substitution
+# Phase 139 · Is learning needed on changed actions?
 
     python verify.py
-    cat experiments/127/{run.py,hypothesis.md}
-    mkdir -p experiments/131
+    cat experiments/13{6,7,8}/analysis.md
+    cat experiments/137/{run.py,router.py}
 
-Register a direct substitution test at previously unused 5/16
-positions between quarter and three-eighths. Run frozen base MLP
-on Instruct inputs, replacing the recipient MLP output at only
-the three prediction positions. Use layers 2, 8, 14, 20 and 26,
-a same-module identity test and intact abstention. Check whether
-new hits exist before learning a router. Preserve development lock,
-adjusted book intervals and novel hits. Record any zero-effect
-result and continue beyond PR sync.
+Register fresh phase 137 positions (i + .81)/12, checking all
+boundaries against prior .37 groups. Freeze the phase 136 gate.
+Compare with a uniform changed-action policy on every eligible
+question and an expected count-matched policy with a rate frozen
+from validation. Use exact expected accuracy and paired book
+intervals against these, both donors, mixture and layer 2.
+Separate gains from question choice and action choice. If no
+advantage, test changed-only training with independent validation.
+Keep the research objective active after sync.

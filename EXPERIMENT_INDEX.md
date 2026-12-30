@@ -104,3 +104,11 @@
 - [128](experiments/128) MLP functional descriptors and convex bound
 - [129](experiments/129) Reflected candidate scores
 - [130](experiments/130) Locked MLP score replication
+- [131](experiments/131) Direct SmolLM2 MLP replacement
+- [132](experiments/132) Single-path feasibility
+- [133](experiments/133) Joint replacement vs additive effects
+- [134](experiments/134) Pythia cross-width responses
+- [135](experiments/135) Pythia convex opportunity
+- [136](experiments/136) Pooled rescue and harm regression
+- [137](experiments/137) Locked gate replication
+- [138](experiments/138) Matched random intervention controls
