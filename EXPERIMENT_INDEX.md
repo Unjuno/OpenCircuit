@@ -153,3 +153,7 @@
 * [171](experiments/171) Ten-pair selection with precision replay
 * [172](experiments/172) Locked joint selection on separate windows
 * [173](experiments/173) Rank transfer across books
+
+* [174](experiments/174) Earlier versus last-position masking
+* [175](experiments/175) Calibrated intervention versus abstention
+* [176](experiments/176) Label oracle limits on switching

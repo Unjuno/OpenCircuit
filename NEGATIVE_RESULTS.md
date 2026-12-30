@@ -185,3 +185,7 @@ at fixed coefficients was unresolved in both cohorts.
 170–173. No new greedy hits over 70M for either selected pair.
 Even the adjusted gain for 6+23 over addition left a deficit against
 its best simpler control. See experiments/173/analysis.md.
+
+174–176. All-position transfer lost to intact blending in NLL.
+Conditional abstention failed validation. Even token-wise oracle
+switching between intact and shifted blend added zero exact hits.

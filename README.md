@@ -386,3 +386,8 @@ and the [temperature-only control](experiments/169).
 [training-selected pair](experiments/172) preserved the same exact
 hits as 70M. Across [ten pairs](experiments/173), interaction
 magnitude was reproducible across books but benefit was not.
+
+[Position ablations](experiments/174) and [conditional transfer](experiments/175)
+did not improve greedy exact match over learned intact mixing.
+[Even label-informed switching](experiments/176) between the two
+175 paths could recover only three of 288 continuations.

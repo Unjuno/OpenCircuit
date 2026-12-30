@@ -1,16 +1,15 @@
-# 174 · Can earlier positions change transfer?
+# 177 · Screen action diversity on SmolLM2
 
     python verify.py
-    cat experiments/173/analysis.md
-    cat experiments/171/run.py
+    cat experiments/176/analysis.md
+    cat experiments/105/README.md
+    cat /tmp/SmolLM2-135M/config.json
 
-Register a comparison of removing 14M heads on earlier positions
-only, last only and all positions. On phase 150 development data
-measure the additional signed benefit on 70M and compare to intact
-mixing. Test masking boundaries and invariance to earlier masking
-at sequence length one. Lock any selection before scoring at .04
-per twelfth on 134 books, checking all previous windows including
-170 and 172. Require paired adjusted book intervals, greedy EM,
-novel hits and hash verification. If earlier positions fail, move
-to conditional abstention with separate calibration and validation.
-Update PR 1 and continue past this checkpoint.
+Register a development-only action ceiling on phase 150 books
+retokenized for SmolLM2 base and instruct. Contrast intact, probability
+mean and residual effects of masked MLPs sampled across depth. Require
+novel three-token full hits over intact paths even with an oracle
+before fitting EM gates. Report NLL separately. Verify tokenizer and
+weight hashes and avoid test positions until selection is frozen.
+Base and instruct share ancestry. Keep independent donor replication
+open. Continue past PR updates.

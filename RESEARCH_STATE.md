@@ -423,3 +423,13 @@ produce new EM over 70M. Magnitude transferred but utility did
 not rank reliably. Next run python verify.py and cat NEXT_TASK.md.
 Use four CPU cores and 16 GiB. Require a locked context ablation
 with adjusted comparisons and no donor updates before scaling.
+
+## Checkpoint 176
+174 and 175 retire .04 and .43 on 134 books. On 175, 192 train,
+96 calibration, 96 validation and 288 test prompts. Frozen Pythias.
+Learned intact blend led test NLL 4.547004. Conditional routing
+failed validation and token oracle found zero extra full hits.
+The action set limits this sample. All batches saved. On four CPU
+cores and 16 GiB run python verify.py then cat NEXT_TASK.md.
+Next require a measured SmolLM2 action ceiling and recorded costs
+before fitting another gate. No independent capability gain established.
