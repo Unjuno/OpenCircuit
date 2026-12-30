@@ -233,3 +233,6 @@
 * [245](experiments/245) Nine-token list completion
 * [246](experiments/246) Independent-family list controls
 * [247](experiments/247) Digit multiset selector
+* [248](experiments/248) Held-out list selection
+* [249](experiments/249) Monotone input audit
+* [250](experiments/250) Demonstration repetition

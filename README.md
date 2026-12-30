@@ -490,3 +490,11 @@ training diagnostics on previously used inputs.
 [Separate K/V patches](experiments/243) reproduced six and seven
 of those fourteen changes respectively. Neither component met the
 dominance criterion.
+
+[Base-to-Instruct cache transfer](experiments/244) gained only one
+training hit. On [Python list completions](experiments/245), both
+SmolLM2 donors had eight unique hits relative to the other.
+[A hand-coded digit inventory rule](experiments/248) selected
+52/142 correct held-out answers vs 49 for probability averaging.
+The adjusted interval included zero. Pythia showed [substantial
+example repetition](experiments/250) on training sort prompts.

@@ -556,3 +556,14 @@ Four CPU cores, 16 GiB. All batches finished. No new held-out
 pairs consumed. Run python verify.py and cat NEXT_TASK.md.
 Require gains above both host and mixture with donor controls
 before a fresh test. Long-term goal active.
+
+244–250 complete. Late cache transfer missed the two-hit gate.
+The 245 list task has 48 training triples, one demonstration and
+71 held-out triples consumed by 248–249. No unused unordered
+distinct three-digit sets remain. Best held-out selector reached
+52/142 vs average 49 without confirmed superiority. Pythia
+repeated the example and missed every training query. No model
+updates, no pending jobs. Use four cores and 16 GiB with phase
+27 checkpoints. Run python verify.py then cat NEXT_TASK.md.
+Demand actual new exact answers and no tuning on held-out triples.
+Long-term goal active.

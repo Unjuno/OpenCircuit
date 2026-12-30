@@ -116,3 +116,8 @@ H2 and H5. Phases 242–243 isolate a cache-mediated output
 pathway with fixed tens. Only a subset of changes is replicated
 by individual key or value patches. The effects are in one
 checkpoint and do not establish donor interaction.
+
+H1/H5. The related-checkpoint KV intervention in 244 did not
+qualify. Complementary list answers in 245 permitted selection
+but a strict gain over averaging remains unconfirmed. Inventory
+checking is hand-coded and cannot substantiate circuit reuse.

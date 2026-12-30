@@ -1,19 +1,16 @@
-# 244 · Cross-checkpoint cache transfer
+# 251 · Intervene on the first generated list element
 
     python verify.py
     cd experiments
-    mkdir -p 244
-    cat 243/run.py 233/run.py 234/analysis.md
-    ls /tmp/SmolLM2-135M /tmp/SmolLM2-135M-Instruct
+    mkdir -p 251
+    cat 245/run.py 245/results.csv 250/analysis.md 235/run.py
 
-Register a training screen on the 96 phase 230 rows. Instruct
-as host, base as donor. Verify their generated space tokens and
-identical prompt IDs. Replace K and V together only for the space
-position, in early, middle or late thirds of layers, holding
-host tens fixed. Compare with intact host, base, 233 probability
-mixture and matched shuffled donor cache. Report reachable misses,
-exclusive hits, harms and output collapse. Require at least two
-net hits above all natural baselines and the matched control
-plus an exclusive hit before confirmation. If failed, change task
-to a multi-token problem with greater baseline complementarity.
-Keep 229, 230 validation, 236 and 238 closed to tuning.
+Register a screen on 245 training triples only. Test whether a
+small gradient-selected attention intervention at token two
+reduces input copying while increasing complete nine-token EM.
+Use Instruct, frozen top eight with small signed changes, opposite
+and random controls, intact donors and the 245 probability mixture.
+Report exclusive hits and losses plus syntax and digit preservation.
+Require at least two net gains over every baseline and one
+exclusive answer before confirmation. Use disjoint four-element
+lists for length transfer. Do not reuse 248 for tuning or testing.

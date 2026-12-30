@@ -265,3 +265,8 @@ lost eight. These diagnostics reuse training operands.
 242–243. Neither cache-only nor token-only intervention cleared
 the training screen. Neither K nor V alone dominated the observed
 units changes. No promotion to held-out tests.
+
+244–250. Only one net training rescue from late donor cache
+transfer. Pythia missed every list training prompt and frequently
+repeated the demonstration. Inventory gating failed the held-out
+criterion, including after excluding monotone sorting inputs.
