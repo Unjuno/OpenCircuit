@@ -86,3 +86,9 @@ scored positions. Exclude softmax, norms, activation functions,
 selector arithmetic, table generation and statistical analysis.
 Repeated model calls share parameters. Post hoc recounts have zero
 donor calls. Runtime in environment.json may include CPU contention.
+
+Phases 85–93 include directory-specific instructions. From each
+directory run python evaluate.py to recount tracked outputs.
+Phase 88 requires scikit-learn and OPENBLAS_NUM_THREADS=1 for
+its policy. The elapsed times for 85 and 88 cover cache resumption
+only. Their full analytical budgets appear in the phase READMEs.

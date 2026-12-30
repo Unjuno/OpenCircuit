@@ -78,3 +78,7 @@ donor-plus-mean query oracle but missed 140 of its successes.
 85 failed adjusted accuracy superiority. 86 failed unrestricted
 generalization. 88 switched only three times. 89 failed superiority
 against 14m when both paths had access to order metadata.
+
+91 favored fixed copying over the learned-model margin heuristic.
+92 failed the scale-only contrast. Vocabulary likelihood gains
+alone do not establish new complete answers.

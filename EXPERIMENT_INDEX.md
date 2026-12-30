@@ -66,3 +66,4 @@
 - [90](experiments/90) SmolLM2 conditional likelihood
 - [91](experiments/91) Confidence switching without order metadata
 - [92](experiments/92) SmolLM2 vocabulary likelihood
+- [93](experiments/93) Equal-scale vocabulary likelihood
