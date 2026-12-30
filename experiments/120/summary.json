@@ -1,0 +1,14 @@
+{
+  "valid": {
+    "rescued": 2,
+    "lost": 1,
+    "removed_display_match": 1,
+    "added_display_match": 2
+  },
+  "selected": {
+    "rescued": 0,
+    "lost": 0,
+    "removed_display_match": 0,
+    "added_display_match": 2
+  }
+}
