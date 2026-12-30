@@ -1,0 +1,6 @@
+method,sort,reverse,hits,identity_hits,changed_hits,wrong_copies,exclusive,wins_vs_mean,losses_vs_mean,ties_vs_mean
+base,29,28,57,56,1,71,0,10,0,170
+instruct,20,24,44,43,1,78,0,2,5,173
+mean,21,26,47,47,0,76,0,0,0,180
+scaled_base,28,33,61,53,8,54,8,15,1,164
+scaled_instruct,21,23,44,43,1,61,2,3,6,171
