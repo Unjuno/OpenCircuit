@@ -6,15 +6,10 @@ import json, numpy as np, sys, os, runpy
 cfg = json.loads(Path("config.yaml").read_text())
 with chdir("../" + str(cfg["source"])):
     sys.path.insert(0, os.getcwd())
-    d = (
-        runpy.run_path("evaluate.py", run_name="archive")
-        if "--save" not in sys.argv
-        else None
-    )
-    if d is None:
-        sys.argv.remove("--save")
+    from unittest.mock import patch
+
+    with patch.object(sys, "argv", ["evaluate.py"]):
         d = runpy.run_path("evaluate.py")
-        sys.argv.append("--save")
 pred, t = d["pred"], d["target"]
 a, b, c = pred[:, :3].T
 rep = np.vectorize(repeat)

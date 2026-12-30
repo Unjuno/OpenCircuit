@@ -298,3 +298,7 @@
 * [310](experiments/310) First divergent token by path
 * [311](experiments/311) Local Q/O transfer
 * [312](experiments/312) First-unit bottleneck audit
+* [313](experiments/313) Two-transition factorial
+* [314](experiments/314) Independent lexical screen
+* [315](experiments/315) Repetition as a functional failure
+* [316](experiments/316) Demonstration order sensitivity

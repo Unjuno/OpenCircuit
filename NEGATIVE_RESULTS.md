@@ -326,3 +326,7 @@ on the shifted vocabulary.
 305–310. No confirmed calendar superiority, one numeric transplant loss, no Pythia-only numeric hit and inconclusive context extension (p=.145).
 
 311–312. Single digit substitution ceiling below Instruct on closed step-three panel. No justification for fitting this switch.
+
+313–315. No exclusive joint digit or lexical switch success. Rejecting repeated forms selectively tied the best intact path.
+
+316. Instruct gained two vs the four required on the original lexical panel.

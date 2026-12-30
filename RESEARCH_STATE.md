@@ -667,3 +667,15 @@ win here. No training and no open batches. H5 and general
 scaling unresolved. Four CPU cores, 16 GiB, phase 27 cached
 SmolLM2 pair. Run python verify.py and cat NEXT_TASK.md.
 Require positive net and two exclusive hits for 313 escalation.
+
+## 316 · Verb pair discovery
+
+313 joint substitution failed. 314–316 best exploratory
+base 31/40 rotated, mean 30. Delimiter switching and veto did
+not surpass the strongest intact path. Repetition is both
+useful and harmful. No donor extraction under the 314 rule.
+H4 selective suppression unresolved. 34 unused verbs remain.
+No pending batches. Four CPU cores, 16 GiB and phase 27 files.
+Run python verify.py and cat NEXT_TASK.md. Require two exclusive
+gains and superiority vs base and mean before confirmation.
+Goal active.

@@ -574,3 +574,13 @@ the transplant scored 43/64 vs 45 intact and 47 averaged.
 [first error audit](experiments/310) motivates testing local repairs.
 
 [Local transfer](experiments/311) preserved 7/35. [Switching one digit](experiments/312) solved 9 including two exclusive, below Instruct 13. Even the offline single-digit ceiling was 11.
+
+### Conditional output switching (313–316)
+
+[Joint digit switching](experiments/313) solved 10/35 vs 13
+for Instruct. On [40 English verbs](experiments/314), the best
+switch tied base at 30. [Repeat veto](experiments/315) also
+tied base. These are output controls using related checkpoints.
+No evidence of a new internal capability follows from the ties.
+
+[Rotating the demonstrations](experiments/316) rescued two Instruct cases, below the registered threshold.
