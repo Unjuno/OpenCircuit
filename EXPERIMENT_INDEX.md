@@ -217,3 +217,7 @@
 * [229](experiments/229) Fixed action on addition
 * [230](experiments/230) Position and head selection on addition
 * [231](experiments/231) Finite-step overshoot audit
+* [232](experiments/232) Joint timing screen on addition
+* [233](experiments/233) Parallel cross-checkpoint residuals
+* [234](experiments/234) Carry-specific rescue ceilings
+* [235](experiments/235) Instruct joint head screen

@@ -246,3 +246,9 @@ The positive effect in 225 did not reproduce here.
 benefit. The date action failed the arithmetic transfer criterion.
 The largest gradient led to damaging suppression. A partial reduction
 improved training tens loss without improving answer count.
+
+232–234. Joint timing produced no exclusive addition hit. A
+parallel attention exchange tied the strongest checkpoint on
+training data. The label-aware union of shuffled arms was
+larger than the union of natural ones. Do not credit donor
+transfer based solely on altered or exclusive outputs.
