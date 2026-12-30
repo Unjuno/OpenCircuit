@@ -1,0 +1,13 @@
+{
+  "cache": "/tmp/1dd9b0e24f90166d2ab96a5fdff039a5b804499e35b65f9df1aac79ef7b24977",
+  "torch": "2.16.0+cpu",
+  "seconds": 30.517828775000453,
+  "peak_kib": 1102172,
+  "frozen": [
+    "b232e3703ac6945577148c6d7cec1a259d966720c9f15547a70f064cb2e3a53b",
+    "5e3364f42cbd8915a94451fe7cc8b78120ac73dce1030776769649eadc672ac4",
+    "810f018e42059c7ba5951bc92d90b39b0c091cd581c8013d1e510cab5a5215bf"
+  ],
+  "parameters": 114989056,
+  "updated": 0
+}
