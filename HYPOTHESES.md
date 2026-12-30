@@ -162,3 +162,5 @@ under lexical change. H5 remains open. A hard switch between
 two paths cannot exceed their oracle union by construction.
 
 301–310. H1/H2 local sensitivity predicted exploratory calendar rescues only. H4 test selective digit repair next. H5 lacks a cross-family opportunity on 306–307.
+
+312. H5 remains unresolved. Two exclusive strings under donor switching did not yield superiority.

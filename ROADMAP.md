@@ -59,3 +59,5 @@ establish whether donor complementarity survives tasks where
 the complete target never occurs in the prompt.
 
 After 310 prioritize localized recovery before scaling the bank. Require full-output gains on unseen starts and another task before broader claims.
+
+313. Test both arithmetic transitions separately and jointly before fitting.

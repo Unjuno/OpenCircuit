@@ -324,3 +324,5 @@ prompt-only copy routine. The fixed triple is a weak control
 on the shifted vocabulary.
 
 305–310. No confirmed calendar superiority, one numeric transplant loss, no Pythia-only numeric hit and inconclusive context extension (p=.145).
+
+311–312. Single digit substitution ceiling below Instruct on closed step-three panel. No justification for fitting this switch.

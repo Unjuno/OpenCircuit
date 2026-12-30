@@ -296,3 +296,5 @@
 * [308](experiments/308) Cross-tokenizer opportunity audit
 * [309](experiments/309) Matched prefix extension on step three
 * [310](experiments/310) First divergent token by path
+* [311](experiments/311) Local Q/O transfer
+* [312](experiments/312) First-unit bottleneck audit

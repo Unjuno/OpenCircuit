@@ -657,3 +657,13 @@ H4 localized repair remains open. No cross-task winner. Use four
 CPU threads, 16 GiB, phase 27 cached models. Run python verify.py
 and cat NEXT_TASK.md. Require two exclusive hits at <=1 base loss
 on fresh starts to advance to fitting. Keep ongoing goal active.
+
+## 312 · Single substitution ceiling
+
+311 closed the 35 remaining step-three starts. Base and local
+7, full 5, Instruct 13, mean 11. 312 conditional digit 9 with
+two exclusive answers, oracle 11. Single substitution cannot
+win here. No training and no open batches. H5 and general
+scaling unresolved. Four CPU cores, 16 GiB, phase 27 cached
+SmolLM2 pair. Run python verify.py and cat NEXT_TASK.md.
+Require positive net and two exclusive hits for 313 escalation.

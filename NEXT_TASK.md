@@ -1,12 +1,13 @@
-# 311 · First units intervention
+# 313 · Two-transition factorial
 
-Run python verify.py and cat experiments/310/results.csv. Use
-experiments/309/experiment.py and ../303/lock.json as references.
-Register a screen on new step-three four-term starts 75–84 (targets
-<=99) plus unused starts from 10–74 after excluding 306 and 309.
-Use a temporary Q/O intervention only on decision 3, compare full
-duration, Instruct, base, probability mean, random and no change.
-Require two exclusive full hits with at most one lost base hit
-to warrant fitting. Otherwise test local donor probability margins
-and forced-digit downstream ceiling on exploration only. Never
-use gold digits for deployment. Keep different steps for replication.
+Run python verify.py and cat experiments/312/results.csv.
+Reuse the closed 311 panel only for discovery. Implement
+base/Instruct switching at decisions 3 and 7 with each donor
+conditioned on actual generated tokens. Compare neither, first,
+last, both, intact Instruct and probability mean. Verify first
+against 312. Measure interaction, exclusive hits, net vs best,
+damage and incremental costs. Require two exclusive and positive
+net vs best and mean before new confirmation. If rejected,
+test second-term tens failure and move to an independent task.
+All four-term two-digit step-three starts 10–84 consumed.
+Never route with oracle data. Keep goal active across PR updates.

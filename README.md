@@ -572,3 +572,5 @@ averaging at 68/76. On [numeric progressions](experiments/306)
 the transplant scored 43/64 vs 45 intact and 47 averaged.
 [Pythia](experiments/308) added no exclusive answer. The
 [first error audit](experiments/310) motivates testing local repairs.
+
+[Local transfer](experiments/311) preserved 7/35. [Switching one digit](experiments/312) solved 9 including two exclusive, below Instruct 13. Even the offline single-digit ceiling was 11.
