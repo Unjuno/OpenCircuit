@@ -255,3 +255,7 @@ python scripts/retrieval_cost.py
 (cd experiments/225 && python -m unittest && python evaluate.py)
 (cd experiments/226 && python -m unittest && python evaluate.py)
 (cd experiments/227 && python -m unittest && python evaluate.py && python ceiling.py)
+(cd experiments/228 && python -m unittest && python evaluate.py)
+(cd experiments/229 && python -m unittest && python evaluate.py)
+(cd experiments/230 && python -m unittest && python evaluate.py)
+(cd experiments/231 && python -m unittest && python evaluate.py)

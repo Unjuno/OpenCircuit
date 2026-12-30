@@ -1,18 +1,17 @@
-# 228 · Isolate the format dependence of reachable errors
+# 232 · Test two-position interactions on addition
 
     python verify.py
     cd experiments
-    mkdir -p 228
-    cat 227/analysis.md 227/run.py 225/hypothesis.md
+    mkdir -p 232
+    cat 230/addition.py 231/analysis.md 230/run.py
     ls /tmp/SmolLM2-135M
 
-Register a paired 2 × 2 study on 48 new training tables appended
-after original_test in 227/config.yaml. Render every query with
-arrow or maps to and slash or period, holding dates constant.
-Measure intact and final-only greedy EM, first error position,
-recoverable misses and net changes by format. Resample whole
-tables jointly. Cache each cell. Screen for a consistent change
-in reachable errors across both levels of the other factor.
-If only the last position limits transport, screen earlier positions
-on training rows. Test frozen choices on new tables and a different
-task. Do not select using 225–227 or assume unique donor value.
+Register a 2 × 2 train-only screen. Compare intact, half strength
+at layer 20 head 8 on tens, double layer 23 head 0 on units,
+and both. Use 230 training rows with independent greedy histories.
+Require joint EM above both singles and intact, positive interaction
+and at least one exclusive answer. Check carry harms. Only after
+passing confirm on new unordered pairs disjoint from 229 and all
+230 prompts. If failed, move from single-head scaling to a
+multi-head residual intervention with controls on a different
+public checkpoint. Do not optimize on used validation sets.

@@ -102,3 +102,7 @@ H1/H5. Phase 226 exceeded all five intact and ensemble baselines
 on one template. An unconditional host intervention led the
 conditional cross-model variant. Exclusive hits do not by
 themselves demonstrate interaction between different donors.
+
+H2/H3. The 231 gradient was locally accurate but failed as a
+predictor of full ablation value. Joint action screening must
+measure complete greedy outputs and interaction separately.

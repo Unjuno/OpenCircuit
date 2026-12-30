@@ -241,3 +241,8 @@ an alternative from the same validation split.
 227. On original-format tables no rescue or harm occurred. Only
 one of 47 misses was reachable by a final-token intervention.
 The positive effect in 225 did not reproduce here.
+
+228–231. More reachable misses did not imply reliable intervention
+benefit. The date action failed the arithmetic transfer criterion.
+The largest gradient led to damaging suppression. A partial reduction
+improved training tens loss without improving answer count.

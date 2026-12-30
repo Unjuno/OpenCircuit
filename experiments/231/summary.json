@@ -1,0 +1,9 @@
+{
+  "valid": true,
+  "reference": 0.23705260455608368,
+  "finite": 0.23706569293490323,
+  "plain": 0.11109882283497213,
+  "carry": 0.36303256303483433,
+  "overshoot": true,
+  "cancellation": false
+}

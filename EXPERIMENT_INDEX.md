@@ -213,3 +213,7 @@
 * [225](experiments/225) Held-out last-only confirmation
 * [226](experiments/226) Full donors and simple ensemble controls
 * [227](experiments/227) Original-format transport and final-token ceiling
+* [228](experiments/228) Matched date format factorial
+* [229](experiments/229) Fixed action on addition
+* [230](experiments/230) Position and head selection on addition
+* [231](experiments/231) Finite-step overshoot audit

@@ -463,3 +463,11 @@ not establish an added benefit from cross-model information.
 [Original-format transport](experiments/227) yielded no change in
 384 queries. Only one miss was recoverable by changing the final
 token alone. Generalization beyond the altered template remains open.
+
+[Matched format tests](experiments/228) tied the fraction of errors
+reachable on the last digit to the output separator. On [addition](experiments/229)
+the fixed date intervention gained five net answers out of 320,
+with inconclusive adjusted intervals. [Automatic selection](experiments/230)
+lost four net answers on 128 separate validation queries.
+[A derivative audit](experiments/231) found that full suppression
+overshot the local loss improvement on training data.

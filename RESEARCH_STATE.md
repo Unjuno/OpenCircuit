@@ -523,3 +523,16 @@ Four CPU cores and 16 GiB suffice. No batches pending. Run
 python verify.py then cat NEXT_TASK.md. Require matched-template
 evidence and pre-action selection before any generalization claim.
 The overall research goal remains active.
+
+228–231 complete. The period consistently increased last-only
+opportunity in 48 matched tables. No consistent arrow effect.
+The 225 last-digit action remains a template-specific result.
+On addition 229 achieved 41/320 vs 36/320, inconclusive. The 230
+tens suppression lost four on 128 validation queries. The 231
+training audit found overshoot and no EM benefit from halving.
+No validated arithmetic improvement. Keep 229 and 230 validation
+closed. Use the 96 training rows only for further screening.
+Four CPU cores, 16 GiB, local frozen SmolLM2. No unfinished jobs.
+Run python verify.py then cat NEXT_TASK.md. Require held-out
+benefit beyond both single actions before claiming synergy.
+The long-term goal remains active.
