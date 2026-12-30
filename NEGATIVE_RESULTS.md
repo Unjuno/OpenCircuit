@@ -237,3 +237,7 @@ remained inconclusive. Task-matched targeting was negative.
 223. The combined event predictor missed the always-on baseline
 in validation. Pre-action harm AUC was only .525. Do not promote
 an alternative from the same validation split.
+
+227. On original-format tables no rescue or harm occurred. Only
+one of 47 misses was reachable by a final-token intervention.
+The positive effect in 225 did not reproduce here.

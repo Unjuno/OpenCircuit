@@ -450,3 +450,16 @@ amplification on validation. [Splitting the intervention by digit](experiments/2
 on the training rows identified a timing effect. Amplifying only
 the last digit retained the same crossed hit count as amplifying
 both and recovered nine lookup hits in aggregate.
+
+On [192 new tables](experiments/225), doubling SmolLM2 layer 23
+head 0 on the last token reached 52.95% balanced exact match vs
+48.70% intact. [Full controls](experiments/226) used these same
+tables. The intervention solved 48 queries missed by all three
+intact models, probability averaging and majority voting. Its
+adjusted gain over intact was 4.25 points [0.61,7.99] across
+ten comparisons. A Pythia gate reached 51.74%. This result does
+not establish an added benefit from cross-model information.
+
+[Original-format transport](experiments/227) yielded no change in
+384 queries. Only one miss was recoverable by changing the final
+token alone. Generalization beyond the altered template remains open.

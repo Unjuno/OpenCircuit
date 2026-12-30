@@ -511,3 +511,15 @@ Strong structural AUC .950 failed to target within-task rescue.
 Checkpoints under /tmp, four cores and 16 GiB. Run python verify.py
 and cat NEXT_TASK.md. Require direct event prediction on fresh data
 before scaling. The long-term objective remains open.
+
+223–227 complete. Direct event routing failed 223. Last-only
+amplification of SmolLM2 layer 23 head 0 passed 225 (52.95%
+balanced EM on 192 altered-format tables vs 48.70% intact).
+226 reused 225 and beat three intact donors and two ensembles.
+The 220 cross-model gate scored 51.74%, below unconditional.
+No unique donor value established. Original-format 227 (96 tables)
+had zero rescues, only one reachable miss. All splits consumed.
+Four CPU cores and 16 GiB suffice. No batches pending. Run
+python verify.py then cat NEXT_TASK.md. Require matched-template
+evidence and pre-action selection before any generalization claim.
+The overall research goal remains active.

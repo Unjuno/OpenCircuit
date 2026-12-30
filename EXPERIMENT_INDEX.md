@@ -212,3 +212,4 @@
 * [224](experiments/224) First versus final digit factorial
 * [225](experiments/225) Held-out last-only confirmation
 * [226](experiments/226) Full donors and simple ensemble controls
+* [227](experiments/227) Original-format transport and final-token ceiling

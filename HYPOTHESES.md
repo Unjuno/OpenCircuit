@@ -97,3 +97,8 @@ H4. In 223 direct event supervision with 512 training prompts did
 not establish sufficient state discrimination. The phase 220
 structural gate led these validation controls. This is a small-sample
 screen with no new independent confirmation.
+
+H1/H5. Phase 226 exceeded all five intact and ensemble baselines
+on one template. An unconditional host intervention led the
+conditional cross-model variant. Exclusive hits do not by
+themselves demonstrate interaction between different donors.
