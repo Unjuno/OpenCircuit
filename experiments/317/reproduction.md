@@ -1,0 +1,1 @@
+Use the phase 27 checkpoints under /tmp and the 314 archive. From this directory in a scratch checkout run python -m unittest, python run.py, then python evaluate.py. NumPy suffices for offline evaluation. Use --save only to rebuild analysis tables. Reproduce 317 before 318.
