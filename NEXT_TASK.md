@@ -1,15 +1,15 @@
-# Phase 102 · Incremental response above the context control
+# Phase 105 · Prose-specific donor selection
 
     python verify.py
-    cat experiments/101/{analysis.md,hypothesis.md,run.py}
-    cat experiments/97/summary.json
+    cat experiments/104/{analysis.md,run.py}
+    cat experiments/43/hypothesis.md
 
-Use fresh prose outside existing spans, for example between 91%
-and 98% of each book after verifying length, prose content and
-disjoint positions. Freeze the phase 97 threshold. Register self
-amplification on high-plausibility cues with equal full/short
-mixture otherwise. Compare against identical routing without
-amplification, unconditional mixing and full intact. Include
-neighbor control and report misleading harm, valid losses and
-net exact hits. Use direct float64 mixture likelihood from the
-start. Preserve book-cluster uncertainty and PR 1 workflow.
+Acquire separate previously unused public-domain works for screening
+and evaluation. Check earlier manifests and preserve source hashes.
+Use frozen Instruct as donor and base as recipient. Register a small
+fixed head bank spanning depth. Screen by recipient likelihood gain
+from each donor response, retaining abstention. Freeze selection
+before fresh book evaluation. Include native base, Instruct, mean,
+equal probability mixture, matched recipient self amplification and
+a fixed control head. Record search FLOPs separately. No calibration
+or selection on 104. Update PR 1 and continue across milestones.

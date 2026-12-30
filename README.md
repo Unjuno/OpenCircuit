@@ -295,3 +295,7 @@ but failed to recover a single exact misleading suffix. [Phase
 gate was [sensitive to prevalence](experiments/100). [Soft fallback](experiments/101)
 improved balanced likelihood vs full input but failed to establish
 superiority over unconditional mixing and rescued no misleading hits.
+
+[Matched context controls](experiments/102) left no clear incremental
+head advantage. [Base-to-Instruct transfer](experiments/104) produced
+no new complete prose suffixes beyond the two donors.

@@ -225,3 +225,16 @@ Current priority is to isolate incremental donor response over
 these controls with fresh inputs. CPU four threads and local
 /tmp/SmolLM2-135M and /tmp/books94. Run python verify.py then
 NEXT_TASK.md. Require both matched ablation and greedy damage audit.
+
+## Current checkpoint after 104
+
+All writers finished. Retire positions from 102 (91–98%) and 104
+(5–9%) along with all earlier windows. Incremental response vs
+context-only routing +0.0073 nats/token with interval crossing zero.
+No evidence of ordered damage among false cues in 103. Base had
+the strongest raw donor likelihood in 104. Transfer to Instruct
+did not change its four hits in 128. No established cross-donor
+gain. Next use independent prose for functional selection and
+confirmation per NEXT_TASK.md. Local SmolLM2 base and Instruct
+in /tmp, four CPU threads. Run python verify.py. Require separate
+screen and held-out works, paired controls and frozen checksums.
