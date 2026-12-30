@@ -87,3 +87,5 @@
 - [111](experiments/111) Intact donor feature ablation
 - [112](experiments/112) Greedy switching ceiling
 - [113](experiments/113) Multi-token candidate reachability
+- [114](experiments/114) Matched realized candidate width
+- [115](experiments/115) Greedy response transfer under conflicting repetition
