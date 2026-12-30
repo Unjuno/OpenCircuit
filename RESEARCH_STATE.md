@@ -494,3 +494,11 @@ Phase 214 is complete. Another 480 tables consumed. Matched refits
 failed joint attribution against local. Parser led at 28.30%.
 No jobs pending. Next run python verify.py then cat NEXT_TASK.md.
 Require a change in month outputs before investing in further gates.
+
+215–217 complete. Train-only head screens retained suppression plus
+inversion. Fresh pair_test is consumed. Parser pair leads 28.09%,
+A pair 26.32% failed confirmation. SmolLM2 113/128 on training
+examples warrants a matched comparison. No pending batches.
+Use four CPU cores and 16 GiB. Run python verify.py and cat
+NEXT_TASK.md. Require matched string-level outputs and measured
+exclusive headroom before new cross-family routing.

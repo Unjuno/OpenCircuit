@@ -84,3 +84,7 @@ H4 remains task-dependent. In 209–212, routing between tasks
 explained gains even with weak ranking within a task. Test a
 controller against task-matched random gates and an explicit
 parser before attributing gains to state-specific risk prediction.
+
+H5. In 217 item-level exclusivity coexisted with negative aggregate
+interaction. Both operations were on one host. Cross-donor synergy
+remains unresolved.

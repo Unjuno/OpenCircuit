@@ -221,3 +221,7 @@ triggers. Full branch information alone led C to abstain.
 
 214 failed the joint attribution test. The adjusted interval
 against a refitted local gate includes zero and the parser wins.
+
+215–217. No single replacement passed. The pair failed confirmation
+against mask A, parser mask and lookup noninferiority. One cached
+token flipped in training with no EM change. See 215/audit.json.

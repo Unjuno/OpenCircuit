@@ -1,17 +1,17 @@
-# 215 · Change the month computation
+# 218 · Independent-family headroom
 
     python verify.py
     cd experiments
-    mkdir -p 215
-    cat 211/run.py 214/analysis.md 213/analysis.md
-    ls /tmp/14 /tmp/70 /tmp/SmolLM2-135M
+    mkdir -p 218
+    cat 215/smol.py 217/analysis.md 217/run.py
+    ls /tmp/SmolLM2-135M /tmp/14 /tmp/70
 
-Register a train-only screen on 211 prompts. Sweep signed scaling
-of individual attention heads at the final month position using
-the cached greedy prefix. Compare with zeroing layer 1 head 2,
-intact and a random head. Rank by crossed EM and report lookup
-damage, marginal unique hits and cost. Require additional crossed
-hits beyond both existing branches before testing a frozen choice
-on new tables appended after 214. Never tune on 212–214 outcomes.
-If no additional hits, switch to a multi-head or MLP intervention.
-Check tokenizer and greedy prefix feasibility for SmolLM2 independently.
+Register a diagnostic replay of the consumed 217 tables. Generate
+six greedy SmolLM2 tokens and verify exact decoded strings against
+the same targets as Pythia. Reuse 217 predictions. Count conditional
+rescues and losses, unique hits beyond SmolLM2, and table-paired
+uncertainty. Report label-based ceilings separately. If few
+opportunities exist, use a harder unseen format on training data
+and screen SmolLM2 internal interventions. Otherwise fit a small
+cross-family gate using disjoint training rows. Require untouched
+new tables for confirmation. Keep the broader goal active.

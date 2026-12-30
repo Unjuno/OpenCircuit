@@ -202,3 +202,4 @@
 * [214](experiments/214) Matched single-score event refits
 * [215](experiments/215) Signed head screen and SmolLM2 feasibility
 * [216](experiments/216) Paired head screen
+* [217](experiments/217) Frozen paired head confirmation

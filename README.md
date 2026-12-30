@@ -428,3 +428,9 @@ reused those tables and scored 26.84% for Pythia-14M, 17.64% for
 
 [Matched refits](experiments/214) on another 480 tables did not
 establish a gain from adding the larger model to the local gate.
+
+[Paired interventions](experiments/217) solved 39 crossed queries
+missed by either single intervention and intact Pythia-14M. The
+locked gate failed to show a reliable advantage over one intervention.
+The [SmolLM2 feasibility probe](experiments/215) used different
+training tables and is excluded from these comparisons.
