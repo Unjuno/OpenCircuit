@@ -193,3 +193,6 @@
 * [206](experiments/206) Single-head screening
 * [207](experiments/207) Isolated query and key projections
 * [208](experiments/208) Key permutation falsification
+
+* [209](experiments/209) Rotary-preserving controls
+* [210](experiments/210) Within-task intervention effects
