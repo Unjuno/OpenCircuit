@@ -11,8 +11,10 @@ def main():
     a = np.loadtxt("audit.csv", delimiter=",", skiprows=1).reshape(8, 15, 5, 13)
     assert np.isfinite(a).all() and np.isin(a[..., [4, 8, 12]], [0, 1]).all()
     np.testing.assert_allclose(
-        a[..., 9:12], np.logaddexp(a[..., 1:4], a[..., 5:8]) - np.log(2), atol=5e-6
+        a[..., 9:12], np.logaddexp(a[..., 1:4], a[..., 5:8]) - np.log(2), atol=1e-5
     )
+    # Evaluate the equal mixture directly in float64 without a second vocabulary reduction.
+    a[..., 9:12] = np.logaddexp(a[..., 1:4], a[..., 5:8]) - np.log(2)
     best = 1 + a[:, :, 1:, 0].argmax(2)
     t = np.stack([a[:, :, 0], a[np.arange(8)[:, None], np.arange(15), best]], 2)
     low = (

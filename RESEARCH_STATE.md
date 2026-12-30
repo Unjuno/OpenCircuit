@@ -213,3 +213,15 @@ only. No demonstrated general generation gain. Next test prefix
 removal per NEXT_TASK.md. CPU four threads, /tmp/books94 and
 /tmp/SmolLM2-135M. Run python verify.py. Require new disjoint
 positions, matched intact comparisons, harm counts and recount.
+
+## Current checkpoint after 101
+
+All runs complete, no active writers. Retire all positions in 94–101.
+Frozen SmolLM2 on eight books, 120 paired targets in 101, balanced
+conditional mixture −2.584 nats/token vs full −2.780. Unconditional
+mixture contrast unresolved. Six valid losses and no false-cue
+rescues. No training. Context controls alone can improve likelihood.
+Current priority is to isolate incremental donor response over
+these controls with fresh inputs. CPU four threads and local
+/tmp/SmolLM2-135M and /tmp/books94. Run python verify.py then
+NEXT_TASK.md. Require both matched ablation and greedy damage audit.

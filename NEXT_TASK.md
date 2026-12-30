@@ -1,15 +1,15 @@
-# Phase 99 · Can removing misleading context recover true answers?
+# Phase 102 · Incremental response above the context control
 
     python verify.py
-    cat experiments/98/{analysis.md,hypothesis.md,prompts.py}
-    ls /tmp/books94
+    cat experiments/101/{analysis.md,hypothesis.md,run.py}
+    cat experiments/97/summary.json
 
-Use fresh positions after phase 96 midpoint spans with explicit
-disjointness assertions. Keep the phase 97 threshold frozen and
-phase 98 test books. Register a comparison of retaining full input
-vs dropping the initial ten tokens for low-plausibility cues. Audit
-the unconditional short-context alternative as a control. Compare
-matched balanced and misleading-only target likelihood, exact
-matches and valid-cue losses. No answer labels in routing. If
-the apparent recovery is explained by shortening alone, report it.
-Preserve CPU budgets, checksums and book resampling. Continue PR 1.
+Use fresh prose outside existing spans, for example between 91%
+and 98% of each book after verifying length, prose content and
+disjoint positions. Freeze the phase 97 threshold. Register self
+amplification on high-plausibility cues with equal full/short
+mixture otherwise. Compare against identical routing without
+amplification, unconditional mixing and full intact. Include
+neighbor control and report misleading harm, valid losses and
+net exact hits. Use direct float64 mixture likelihood from the
+start. Preserve book-cluster uncertainty and PR 1 workflow.

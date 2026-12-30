@@ -290,3 +290,8 @@ increased distractor copies from 51 to 54 of 84. An [unlabeled
 plausibility gate](experiments/97) improved balanced likelihood
 but failed to recover a single exact misleading suffix. [Phase
 98](experiments/98) tests the frozen gate against selected distractors.
+
+[Removing context](experiments/99) damaged valid recall. The earlier
+gate was [sensitive to prevalence](experiments/100). [Soft fallback](experiments/101)
+improved balanced likelihood vs full input but failed to establish
+superiority over unconditional mixing and rescued no misleading hits.
