@@ -266,3 +266,6 @@ python scripts/retrieval_cost.py
 (cd experiments/236 && python -m unittest && python evaluate.py)
 (cd experiments/237 && python -m unittest && python evaluate.py)
 (cd experiments/238 && python -m unittest && python evaluate.py)
+(cd experiments/239 && OPENBLAS_NUM_THREADS=1 python -m unittest && python evaluate.py)
+(cd experiments/240 && OPENBLAS_NUM_THREADS=1 python -m unittest && python evaluate.py)
+(cd experiments/241 && python -m unittest && python evaluate.py)

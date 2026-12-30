@@ -224,3 +224,6 @@
 * [236](experiments/236) Held-out arithmetic comparison
 * [237](experiments/237) Fixed rule transfer to base
 * [238](experiments/238) Ten independent demonstration blocks
+* [239](experiments/239) Crossed prompt and operand sensitivity
+* [240](experiments/240) Two-axis cross-fitting of intervention value
+* [241](experiments/241) Dual tens confidence replay

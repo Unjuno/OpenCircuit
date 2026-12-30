@@ -256,3 +256,8 @@ transfer based solely on altered or exclusive outputs.
 236–238. Training selection failed to generalize reliably. Instruct
 joint gain vs intact included zero. Transfer to base was negative
 and ten independent prompt blocks yielded five gains and five losses.
+
+239–241. With fixed operands under ten demonstration contexts,
+eight-head scaling gained in one block and lost 19 net answers.
+Cross-fitted state scores lost nine and choosing by tens confidence
+lost eight. These diagnostics reuse training operands.
