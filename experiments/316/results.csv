@@ -1,0 +1,6 @@
+arm,original,rotated,gain,harm,correct_repeat,wrong_repeat,exclusive
+base,30,31,2,1,19,6,0
+instruct,23,25,2,0,20,15,0
+mean,28,30,2,0,20,10,0
+base_then_instruct,23,27,4,0,20,13,1
+instruct_then_base,30,30,1,1,19,7,0
