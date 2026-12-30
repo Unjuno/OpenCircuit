@@ -121,3 +121,11 @@ H1/H5. The related-checkpoint KV intervention in 244 did not
 qualify. Complementary list answers in 245 permitted selection
 but a strict gain over averaging remains unconfirmed. Inventory
 checking is hand-coded and cannot substantiate circuit reuse.
+
+251–253 constrain H1 and H4. Reducing copies can leave exact
+accuracy flat. Prompt-state routing needs complementary actions.
+H5 remains open because this intervention touches one donor.
+
+254–258 support testing position-specific actions further but
+do not establish H5. Same-lineage scale transfer and post-generation
+selection failed joint superiority on untouched quadruples.

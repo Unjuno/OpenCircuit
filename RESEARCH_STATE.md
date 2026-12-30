@@ -567,3 +567,15 @@ updates, no pending jobs. Use four cores and 16 GiB with phase
 27 checkpoints. Run python verify.py then cat NEXT_TASK.md.
 Demand actual new exact answers and no tuning on held-out triples.
 Long-term goal active.
+
+## Through 258
+Training-only 254–256 gains failed length confirmation. Best
+observed 257 static arm scaled Instruct 14/128 vs original base
+12 and mean 8. Learned 11 tied task-only, missing six of eight
+novel opportunities. No verified winner. Two disjoint four-item
+panels used 64 sets each with both operations per set. No jobs
+pending. H4 and H5 remain open. Use phase 27 CPU checkpoints,
+four cores and 16 GiB. Run python verify.py then cat NEXT_TASK.md.
+259 must isolate within-length transfer with untouched multiset
+groups, paired controls, frozen checksums and full answer metrics.
+Independent families and scaling remain unresolved. Goal active.

@@ -498,3 +498,17 @@ SmolLM2 donors had eight unique hits relative to the other.
 52/142 correct held-out answers vs 49 for probability averaging.
 The adjusted interval included zero. Pythia showed [substantial
 example repetition](experiments/250) on training sort prompts.
+
+### First-digit attention interventions
+[Training](experiments/251) selected eight Instruct heads and
+raised full exact matches from 27 to 38 of 96. On [fresh four-item
+lists](experiments/252), wrong copies fell from 30 to 12 but
+exact matches stayed at 10/128 against 12 for probability averaging.
+[Pre-generation routing](experiments/253) always chose the same
+action on training rows. No cross-model advantage is established.
+
+[Later digit scaling](experiments/254) and [schedule transfer](experiments/255)
+raised training hits to 42 and 45 of 96. [Cross-fitted routing](experiments/256)
+reached 55 on those same selection rows. [Fresh evaluation](experiments/257)
+gave 11/128 vs base 12 and probability mean 8. Only two of eight
+[scaled-only opportunities](experiments/258) were recovered.

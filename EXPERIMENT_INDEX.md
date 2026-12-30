@@ -236,3 +236,11 @@
 * [248](experiments/248) Held-out list selection
 * [249](experiments/249) Monotone input audit
 * [250](experiments/250) Demonstration repetition
+* [251](experiments/251) First-element attention selection
+* [252](experiments/252) Four-item transfer
+* [253](experiments/253) Rescue and harm from prompt states
+* [254](experiments/254) Later digit interventions
+* [255](experiments/255) Instruct schedule on base
+* [256](experiments/256) Post-generation routing
+* [257](experiments/257) Locked length transfer with two scaled donors
+* [258](experiments/258) Task-only and opportunity audit

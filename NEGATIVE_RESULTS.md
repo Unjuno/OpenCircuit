@@ -270,3 +270,10 @@ units changes. No promotion to held-out tests.
 transfer. Pythia missed every list training prompt and frequently
 repeated the demonstration. Inventory gating failed the held-out
 criterion, including after excluding monotone sorting inputs.
+
+252 failed simultaneous superiority. Two exclusive rescues offset
+two losses vs Instruct. 253 had only one oracle hit available above
+the static intervention on 96 training rows.
+
+257–258 missed the superiority gate. Base ranking reversed after
+scaling. Learned tied task-only and missed six scaled-only hits.

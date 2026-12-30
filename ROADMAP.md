@@ -36,3 +36,6 @@ After 85, separate the value of candidate restrictions from the
 ability to recover a target without schema knowledge. Track donor,
 mean and fixed response controls on the same prompts. Require fresh
 tables for each new intervention and a separate natural-text test.
+
+After 258 isolate length shift from within-length error before
+larger banks. Require a pre-generation alternative to full rollout.
