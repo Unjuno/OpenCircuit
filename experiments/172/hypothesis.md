@@ -1,0 +1,10 @@
+# Joint internal perturbation versus logit addition
+Freeze the phase 171 joint training winner (13,23).
+position compare half the 14M logit effect of removing both heads
+simultaneously to the sum of half-scale single effects on 70M.
+Use .73 per twelfth of 134 works with exclusion checks. Require
+positive lower bounds vs additive, both singles, intact donors,
+equal mixture and 154 intact learned blend for NLL. Test EM as a
+separate family requiring the same plus one novel full hit.
+Bonferroni family 95%, 20000 draws of 24 books, seed 17201.
+Log centered interaction RMS under reference prefixes separately.
