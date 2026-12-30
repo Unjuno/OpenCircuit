@@ -1,0 +1,5 @@
+method,first,last,total,self_wins,self_losses
+base,41,43,84,15,5
+scale,38,42,80,25,11
+self,47,47,94,0,0
+neighbor,42,43,85,14,5
