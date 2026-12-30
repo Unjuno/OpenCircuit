@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "ci95": [
+    -0.15,
+    0.05
+  ],
+  "extra": 1,
+  "union": 33,
+  "integrate": false
+}
