@@ -13,3 +13,10 @@ class Split(unittest.TestCase):
         self.assertEqual(len(prompts), len(set(prompts)))
         for g in data["pair_test"]:
             self.assertEqual([y in q for q, y in g], [True, False, False, False])
+
+    def test_balance(self):
+        import numpy as np
+        from evaluate import balanced
+
+        self.assertEqual(balanced(np.array([True, False, False, False]))[0], 0.5)
+        self.assertEqual(balanced(np.array([False, True, True, True]))[0], 0.5)
