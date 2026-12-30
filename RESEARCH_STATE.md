@@ -262,3 +262,15 @@ unchanged from intact base. Best mean likelihood in 110 remained
 base. Four CPU cores, frozen phase 27 SmolLM2 donors. Run python
 verify.py and follow NEXT_TASK.md. Next require incremental predictive
 power beyond base uncertainty, disjoint windows and explicit costs.
+
+## Current checkpoint after 113
+
+All writers complete. Retire 111 one-eighth and 113 three-eighths
+starts in /tmp/books105. Intact donor features failed to improve
+prediction MSE and oracle switching reached zero on 111. On fresh
+113 prompts, union of top four each tied base four at 21/120 and
+trailed base eight 31/120. Realized list sizes differ. Coverage
+is an upper bound only. No confirmed capability gain. CPU four
+threads, phase 27 SmolLM2 donors, no GPU required. Run python
+verify.py and follow NEXT_TASK.md. Require matched realized list
+sizes, causal rollout checks and exact counts.

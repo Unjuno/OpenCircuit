@@ -309,3 +309,9 @@ scores more, with significant harm from the fixed-scale MLP response.
 without beating base. [Directional analysis](experiments/109) found
 an uncertain slope and a large finite-step penalty. A [recipient-only
 gate](experiments/110) changed no complete suffix hit.
+
+[Adding intact donor features](experiments/111) did not improve
+gain prediction. [Even oracle switching](experiments/112) could
+not reach a complete suffix in that sample. On fresh windows,
+[merging top-four lists](experiments/113) added eight covered
+tokens but no complete suffix over base top four.

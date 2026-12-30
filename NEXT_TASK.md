@@ -1,15 +1,14 @@
-# Phase 111 · Is intact donor disagreement informative?
+# Phase 114 · Separate diversity from list width
 
     python verify.py
-    cat experiments/110/{analysis.md,hypothesis.md,run.py}
-    cat experiments/105/config.yaml
+    cat experiments/113/{analysis.md,run.py}
+    cat experiments/111/hypothesis.md
 
-Use disjoint eighth-gap offsets with explicit checks against all
-105–110 windows including the eight-start development grid. Register
-matched ridge models with recipient features alone and additional
-intact donor features (top agreement, probability divergence and
-entropy). Compare prediction error and actual routed gain using the
-same book splits, fixed regularization and matched bootstraps.
-Include the simple probability mixture and both intact donors.
-Count the donor pass before routing separately from masked passes.
-Do not tune on 110. Preserve PR 1 and the ongoing goal.
+Use fresh five-eighths starts in all 15 phase 105 confirmation
+book gaps. Check disjointness with midpoint and three-quarter
+positions. Register union vs base and probability mixture at
+identical per-prefix distinct counts. Also compare a fixed four
+slot rule and report common misses, bootstrap whole books and
+record costs. Do not treat reachable suffixes as decoded answers.
+If the union adds no matched coverage, change donor pool or task
+and evaluate real multi-token generation. Preserve PR 1 workflow.
