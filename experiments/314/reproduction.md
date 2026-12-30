@@ -1,0 +1,1 @@
+Run python -m unittest then python run.py then python evaluate.py in a scratch copy with phase 27 local checkpoints and tokenizers. Offline evaluation needs NumPy, the archive and phase 27 fingerprints. Rows follow panel(), blocks follow results.csv excluding the deterministic copy rule. Decoded strings include special tokens.
