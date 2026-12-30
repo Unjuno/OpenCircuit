@@ -44,6 +44,12 @@ def report():
     hit = z[:, :, 3:].astype(bool)
     em = hit.all(2)
     out = ceiling(hit)
+    prior = np.loadtxt("../177/train.csv", delimiter=",", skiprows=1).reshape(z.shape)
+    np.testing.assert_allclose(z[:, :3], prior[:, :3], rtol=0, atol=1e-8)
+    prev = prior[:, 3::3, 3:].all(2).any(1)
+    out["shared_new"] = int(
+        (prev & hit[:, 3::3].all(2).any(1) & ~hit[:, :3].all(2).any(1)).sum()
+    )
     out["passes"] = out["new"] > 0
     names = Path("train.csv").read_text().splitlines()[0].split(",")[::6]
     draws = np.random.default_rng(cfg["seed"]).integers(16, size=(20000, 16))
