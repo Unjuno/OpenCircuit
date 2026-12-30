@@ -545,3 +545,14 @@ through 238 consumed. No unfinished batches. No validated arithmetic
 gain. Use four CPU cores, 16 GiB and the two phase 27 checkpoints.
 Run python verify.py then cat NEXT_TASK.md. Require prompt-stable
 rescue before investing in new conditional routing. Goal remains open.
+
+239–243 complete. Reused diagnostic grid of 32 training operands
+times ten demonstration blocks. Intact Instruct led routing
+controls at 176/320. State regression reached 167 and dual tens
+confidence 168. Fixed-token cache replacement reached 177 with
+no reliable gain. Key and value patches reproduced 6 and 7 of
+14 selected output changes. No evidence for dominance or transfer.
+Four CPU cores, 16 GiB. All batches finished. No new held-out
+pairs consumed. Run python verify.py and cat NEXT_TASK.md.
+Require gains above both host and mixture with donor controls
+before a fresh test. Long-term goal active.

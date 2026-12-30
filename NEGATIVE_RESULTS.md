@@ -261,3 +261,7 @@ and ten independent prompt blocks yielded five gains and five losses.
 eight-head scaling gained in one block and lost 19 net answers.
 Cross-fitted state scores lost nine and choosing by tens confidence
 lost eight. These diagnostics reuse training operands.
+
+242–243. Neither cache-only nor token-only intervention cleared
+the training screen. Neither K nor V alone dominated the observed
+units changes. No promotion to held-out tests.

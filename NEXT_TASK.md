@@ -1,17 +1,19 @@
-# 239 · Separate demonstration effects from operand effects
+# 244 · Cross-checkpoint cache transfer
 
     python verify.py
     cd experiments
-    mkdir -p 239
-    cat 238/addition.py 238/analysis.md 235/run.py
-    ls /tmp/SmolLM2-135M-Instruct
+    mkdir -p 244
+    cat 243/run.py 233/run.py 234/analysis.md
+    ls /tmp/SmolLM2-135M /tmp/SmolLM2-135M-Instruct
 
-Register a training diagnostic with the first 16 plain and 16 carry
-pairs from 230 train crossed with all ten demonstration sets of 238.
-Keep the frozen 235 action. Compare intact and joint under identical
-inputs. Report rescue sign stability by operand, harm, coverage and
-between-block variation with paired resampling of both axes. This
-reuses prompts, so no confirmation claim. If rescues switch with
-demonstrations, prioritize pre-action context features. If stable,
-test a task-general descriptor on disjoint operands. Preserve unused
-unordered pairs by excluding 229, 230, 236 and every 238 example.
+Register a training screen on the 96 phase 230 rows. Instruct
+as host, base as donor. Verify their generated space tokens and
+identical prompt IDs. Replace K and V together only for the space
+position, in early, middle or late thirds of layers, holding
+host tens fixed. Compare with intact host, base, 233 probability
+mixture and matched shuffled donor cache. Report reachable misses,
+exclusive hits, harms and output collapse. Require at least two
+net hits above all natural baselines and the matched control
+plus an exclusive hit before confirmation. If failed, change task
+to a multi-token problem with greater baseline complementarity.
+Keep 229, 230 validation, 236 and 238 closed to tuning.

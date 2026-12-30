@@ -227,3 +227,5 @@
 * [239](experiments/239) Crossed prompt and operand sensitivity
 * [240](experiments/240) Two-axis cross-fitting of intervention value
 * [241](experiments/241) Dual tens confidence replay
+* [242](experiments/242) Crossed token and cache interventions
+* [243](experiments/243) Separate key and value cache patches

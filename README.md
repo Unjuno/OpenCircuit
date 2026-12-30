@@ -479,3 +479,14 @@ On [320 unseen pairs](experiments/236) the gain shrank to six
 hits, with 32 rescues and 26 losses. Random heads gained four.
 [Rule transfer](experiments/237) lost one hit on base and
 [ten new blocks](experiments/238) improved only half the time.
+
+[Crossing prompts with the same operands](experiments/239) revealed
+four rescue-to-harm reversals. [Prompt states](experiments/240)
+and [tens confidence](experiments/241) failed to improve routing.
+[Cache intervention](experiments/242) changed 14 units predictions
+with unchanged tens, but yielded only one net hit. These are
+training diagnostics on previously used inputs.
+
+[Separate K/V patches](experiments/243) reproduced six and seven
+of those fourteen changes respectively. Neither component met the
+dominance criterion.
