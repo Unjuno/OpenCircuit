@@ -444,3 +444,9 @@ prompt head controlled a SmolLM2 head. It reached 49.35% vs
 intervals for improvement included zero. [Controls](experiments/221)
 support prompt discrimination. [Within-task analysis](experiments/222)
 found no reliable ability to target rescues.
+
+[Direct risk prediction](experiments/223) did not beat unconditional
+amplification on validation. [Splitting the intervention by digit](experiments/224)
+on the training rows identified a timing effect. Amplifying only
+the last digit retained the same crossed hit count as amplifying
+both and recovered nine lookup hits in aggregate.
