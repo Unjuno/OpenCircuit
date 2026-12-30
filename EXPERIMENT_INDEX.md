@@ -229,3 +229,7 @@
 * [241](experiments/241) Dual tens confidence replay
 * [242](experiments/242) Crossed token and cache interventions
 * [243](experiments/243) Separate key and value cache patches
+* [244](experiments/244) Cross-checkpoint cache transfer
+* [245](experiments/245) Nine-token list completion
+* [246](experiments/246) Independent-family list controls
+* [247](experiments/247) Digit multiset selector
