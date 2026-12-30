@@ -12,3 +12,11 @@ class Test(unittest.TestCase):
             self.assertEqual(c, i % 32 >= 16)
             self.assertEqual(int(y), sum(key(q)))
             self.assertNotIn(key(q), [key(s) for s in q.splitlines()[:-1]])
+
+    def test_resampling(self):
+        from evaluate import bounds, np
+
+        x = np.ones((10, 32))
+        np.testing.assert_array_equal(bounds(x), [1.0, 1.0])
+        x[:, 16:] = -1
+        np.testing.assert_array_equal(bounds(x), [0.0, 0.0])

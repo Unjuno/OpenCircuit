@@ -1,0 +1,22 @@
+{
+  "hits": [
+    176,
+    157
+  ],
+  "rescue": 9,
+  "harm": 28,
+  "rescue_only": 3,
+  "harm_only": 11,
+  "neutral_only": 14,
+  "reversals": 4,
+  "gain": -0.059375,
+  "ci": [
+    -0.128125,
+    0.00625
+  ],
+  "block_win": 0.1,
+  "median": -0.046875,
+  "sd": 0.0579039254570304,
+  "minimum": -0.15625,
+  "maximum": 0.03125
+}
