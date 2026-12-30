@@ -1,15 +1,13 @@
-Run python verify.py then tail -9 scripts/check_research.sh | bash -e.
-Register 292 using 268 exploration prompts only. Test whether the
-scaled 14M donor (1.5) has useful standalone answers missing from
-both the 285 union and other amplified singles. Recover per-query
-answers from 290 and 280, or replay missing controls. Report
-whole-sequence oracle gains, losses and overlap by slot. For a
-fair amplified-single control, measure individual 285 union singles
-if absent. Do not substitute 280 pair heads for union singles.
-If at least eight additional queries are reachable over union, test
-pre-generation rescue and harm prediction using prompt-only
-states, grouped cross-fitting and a slot control. Otherwise seek
-a new task with complementary errors before training a router.
-Keep 270, 271, 273, 277–279, 281, 286 and 291 closed. Reserve
-fresh seed ranges before any confirmation. Preserve the 81
-untouched quadruple sets. Phase 70 CPU files are available.
+Run python verify.py and tail -9 scripts/check_research.sh | bash -e.
+Register 301 before scoring. Start a separate continuation task
+without exact span copying. Use English calendar sequences
+(weekday and month cycles, two subsequent names with separators).
+Check tokenizer boundaries for both families. Balance start and
+wraparound. Reject prompts containing the full target. Separate
+template selection from disjoint held-out prompts. Compare
+intact Pythia donors and mean with frozen interventions and
+a task-specific deterministic control. Report per-cycle and
+wraparound EM, copying, donor union and costs. Require distinct
+donor rescues and low harm before any new fit. If ceiling or
+floor effects dominate, change task. Preserve all held-out
+panels, especially 295, 297 and 299. No retuning on them.

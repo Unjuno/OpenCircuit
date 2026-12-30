@@ -312,3 +312,13 @@ amplified donor union. See 278 for position sensitivity at 1.5.
 286 did not beat attention or multiplier averaging. 287 lost eight
 net vs the scaled donor oracle. 289–290 failed third-donor expansion
 even with smaller gains. 291 shows a harmful scale transfer to 14M.
+
+292 had only seven small donor rescues and three exclusive
+hits. 295 recovered 90/400 vs scaled triple 80 but missed
+the corrected gate and exceeded static triple dense compute.
+
+298 learned state choice did not beat an intact top-token
+membership rule. 299 tied scaled 14M at much higher cost and
+harm AUC fell below .5. 300 showed exact solvability by a
+prompt-only copy routine. The fixed triple is a weak control
+on the shifted vocabulary.

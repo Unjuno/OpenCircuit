@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run from repository root. No model files needed.
+# Run from repository root. Some generator tests need the archived tokenizers in /tmp.
 set -euo pipefail
 export OPENBLAS_NUM_THREADS=1
 python verify.py
@@ -319,3 +319,12 @@ python scripts/retrieval_cost.py
 (cd experiments/289 && python -m unittest && python evaluate.py)
 (cd experiments/290 && python -m unittest && python evaluate.py)
 (cd experiments/291 && python -m unittest && python evaluate.py)
+(cd experiments/292 && python -m unittest && OPENBLAS_NUM_THREADS=1 python evaluate.py)
+(cd experiments/293 && python -m unittest && OPENBLAS_NUM_THREADS=1 python evaluate.py)
+(cd experiments/294 && python -m unittest && OPENBLAS_NUM_THREADS=1 python evaluate.py)
+(cd experiments/295 && python -m unittest && OPENBLAS_NUM_THREADS=1 python evaluate.py)
+(cd experiments/296 && python -m unittest && python evaluate.py)
+(cd experiments/297 && python -m unittest && python evaluate.py)
+(cd experiments/298 && python -m unittest && python evaluate.py)
+(cd experiments/299 && python -m unittest && OPENBLAS_NUM_THREADS=1 python evaluate.py)
+(cd experiments/300 && python -m unittest && OPENBLAS_NUM_THREADS=1 python evaluate.py)

@@ -277,3 +277,12 @@
 * [289](experiments/289) Marginal third donor
 * [290](experiments/290) Small donor amplitude grid
 * [291](experiments/291) Independent dose contrasts
+* [292](experiments/292) Third donor opportunity
+* [293](experiments/293) Repeated-bigram continuation
+* [294](experiments/294) All-state rescue and harm routing
+* [295](experiments/295) Chosen-path test and cost
+* [296](experiments/296) Small state ablation
+* [297](experiments/297) Prospective small-state gate
+* [298](experiments/298) Copy-rule ablation
+* [299](experiments/299) Lexical transfer of small gate
+* [300](experiments/300) Dataset overlap and deterministic control

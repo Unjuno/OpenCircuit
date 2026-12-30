@@ -632,3 +632,16 @@ batches. Use four CPU cores, 16 GiB and phase 70 checkpoints.
 Run python verify.py then cat NEXT_TASK.md. Complete a 14M
 opportunity audit before any fit. Do not tune on closed panels.
 The overarching goal remains active.
+
+## Through 300
+Repeated-bigram continuation (four greedy tokens) demonstrated
+lower estimated compute vs scaled triple in 297, but the
+copy indicator reached 232/1000 vs 226 for the 14M-state
+router. On unseen vocabulary both router and scaled 14M
+scored 58/500. No general winner. Prompt-only algorithm solved
+all 2100 rows. H4 harm prediction, H5 synergy and scalability
+are unresolved. All evaluations closed. Run python verify.py
+and cat NEXT_TASK.md. Four cores, 16 GiB and phase 70/27 CPU
+files suffice. Require a new registered non-copying exploration,
+deterministic control and matched full-output evaluation before
+more fitting. No pending batches. Research goal remains active.

@@ -150,3 +150,13 @@ before fitting H4 predictors and found little oracle headroom.
 per donor. The 291 sign reversal concerns fixed head sets, not
 a universal width law. The third donor has no confirmed marginal
 benefit. Probability mixtures still leave oracle opportunities.
+
+292–296 separate H4 predictor accuracy from downstream gains.
+A high rescue AUC can coexist with imprecise harm estimates
+and little advantage over a fixed triple. State extraction and
+repeated prefills count against the routing budget.
+
+297 and 299 support conditional H4 rescue discrimination in
+a constrained continuation task. Harm ranking deteriorates
+under lexical change. H5 remains open. A hard switch between
+two paths cannot exceed their oracle union by construction.

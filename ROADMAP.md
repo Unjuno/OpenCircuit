@@ -53,3 +53,7 @@ policies and charge their respective costs.
 After 291 separate the quality of each donor from how the system
 uses it. Test predicted intervention utility before adding a third
 path. Require no-action controls and charge all executed paths.
+
+Move beyond exact repeated spans. Before more routing work,
+establish whether donor complementarity survives tasks where
+the complete target never occurs in the prompt.

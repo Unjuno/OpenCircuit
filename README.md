@@ -552,3 +552,14 @@ On [240 separate four-record tables](experiments/291), raising
 the selected multiplier from 1.5 to 4 reduced Pythia 14M hits
 from 155 to 74 but improved 31M from 135 to 178 and 70M from
 96 to 171. This comparison does not isolate model size.
+
+### Conditional continuation
+A [14M prompt-state router](experiments/297) selected a scaled
+small donor or larger pair before decoding. On 1,000 new prompts
+it scored 226 exact four-word completions vs 207 for the fixed
+scaled triple, with an estimated 36% fewer dense FLOPs. A
+[copy indicator](experiments/298) reached 232. On [new words](experiments/299)
+the router tied the cheaper scaled 14M at 58/500. The [task
+audit](experiments/300) found an exact hand-coded solution on
+all 2,100 prompts. These tests measure switching on repeated
+sequences, with no evidence of general reasoning gains.
