@@ -1,0 +1,10 @@
+{
+  "queries": 1024,
+  "unique_parameters": 44562432,
+  "updated_parameters": 0,
+  "training_flops": 0,
+  "model_calls_per_query": 9,
+  "dense_flops": 1431432069120,
+  "attention_flops": 18270388224,
+  "total_matmul_flops": 1449702457344
+}
