@@ -1,16 +1,14 @@
-# 123 · Equalize candidate access
+# 127 · Change circuit granularity
 
     python verify.py
-    cat experiments/122/{analysis.md,run.py}
-    mkdir -p experiments/123
+    cat experiments/125/{run.py,hypothesis.md}
+    cat experiments/126/run.py
+    mkdir -p experiments/127
 
-Register an exploratory three-token ranking test before inference.
-Use fresh three-eighth positions in the 117 gaps, verify offsets
-against preceding quarter and following midpoint. Use the same
-hard negatives as 122. Score both suffixes independently given
-the cue for base, Instruct, probability mixture, self and transfer.
-Compare paired wins over both donors and mixture, report joint
-misses, margin and adjusted book intervals. Keep separate from
-free generation. If novel wins exist, train a margin-based selector
-on disjoint books with new calibration and test partitions.
-Update PR 1 and continue the standing objective.
+Register frozen MLP output ablation at three prediction positions
+on fresh 11/16 gap offsets, checking separation from 5/8 and 3/4.
+Keep 105 development and 117 test works, five-way scoring, controls
+and abstention. Select by development hits and margin. Verify
+donor hashes, held-out novel hits and adjusted paired intervals.
+Check convex reachability before learning a router. Preserve
+negative evidence and continue the standing goal with PR 1 open.

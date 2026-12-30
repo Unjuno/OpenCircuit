@@ -316,3 +316,14 @@ checked. See NEXT_TASK.md for 123 on the same CPU and models.
 Run python verify.py then cat experiments/122/analysis.md.
 Complete a matched candidate test with adjusted paired intervals
 before deciding whether to learn a new selector.
+
+## Current checkpoint 123–126
+Matched likelihood tests tied transfer, Instruct and mixture at
+28/36. Development-selected head 9 fell below base (22 vs 24 of
+36). Even a retrospective convex chooser added zero feasible hits
+over controls on development and test. Skip fitting that router.
+Retire three-eighth and nine-sixteenth samples. All writers done.
+Use phase 27 models, 105 and 117 works, 4 CPU cores and 16 GiB.
+Run python verify.py then cat experiments/125/run.py. Next check
+MLP responses on fresh positions, lock selection, test and assess
+convex reachability. Independent model replication remains open.

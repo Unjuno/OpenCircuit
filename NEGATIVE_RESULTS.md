@@ -119,3 +119,11 @@ selected misleading prompts. The two cohorts share works.
 
 122. Hard selection still left score-copy ahead 56 vs 31/72.
 No novel transfer hit. Output constraints differ.
+
+123–124. Matched ranking and five-way evaluation both tied
+transfer with Instruct and token mixture at 28/36. The same
+seven joint errors remained. The analyses share observations.
+
+125–126. Development-selected head 9 reached 22/36 vs base 24.
+The bank added no feasible true winner even under oracle convex
+score routing on either split.

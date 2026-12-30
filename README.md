@@ -330,3 +330,8 @@ and the [matched donor switch](experiments/119) for controls.
 [Counterbalanced evidence](experiments/121) tests order effects
 against direct candidate scoring. [Phase 122](experiments/122)
 deliberately selects difficult alternatives for this control.
+
+[Matched candidate access](experiments/123) and [five-way scoring](experiments/124)
+led to a [development-selected head bank](experiments/125).
+The [convex routing diagnostic](experiments/126) found no new
+feasible winner on either split.

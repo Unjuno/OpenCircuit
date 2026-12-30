@@ -96,3 +96,7 @@
 - [120](experiments/120) Whole-path opportunity on two cohorts
 - [121](experiments/121) Counterbalanced conflicting evidence
 - [122](experiments/122) Counterbalanced best-of-four distractors
+- [123](experiments/123) Matched likelihood ranking
+- [124](experiments/124) Symmetric five-way ranking
+- [125](experiments/125) Disjoint book head selection
+- [126](experiments/126) Convex score feasibility
