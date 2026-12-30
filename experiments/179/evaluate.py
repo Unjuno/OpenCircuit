@@ -1,4 +1,5 @@
 import sys
+from sklearn.metrics import roc_auc_score, average_precision_score
 from fit import fit, load, policies, Path, json, np
 
 
@@ -20,6 +21,19 @@ def report():
         taken=int(take.sum()),
         novel=int(hit[~hit[:, :5].any(1), 5].sum()),
     )
+    # Exploratory token diagnostics on disagreements only.
+    a = x[x[:, 10] == 1]
+    score = a[:, 11:] @ lock["coef"] + lock["bias"]
+    for label, sign in [("rescue", 1), ("harm", -1)]:
+        event = sign * (a[:, 7] - a[:, 1]) > 0
+        out[label] = dict(
+            count=int(event.sum()), taken=int((event & (score > 0)).sum())
+        )
+        if 0 < event.sum() < len(event):
+            out[label].update(
+                auc=roc_auc_score(event, sign * score),
+                ap=average_precision_score(event, sign * score),
+            )
     rows = ["method,em,nll,ppl,gate_rescue,gate_harm"]
     for i, m in enumerate(methods):
         d = hit[:, 5] - hit[:, i]

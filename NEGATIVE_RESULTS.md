@@ -189,3 +189,7 @@ its best simpler control. See experiments/173/analysis.md.
 174–176. All-position transfer lost to intact blending in NLL.
 Conditional abstention failed validation. Even token-wise oracle
 switching between intact and shifted blend added zero exact hits.
+
+177–181. Increased development oracle coverage did not yield
+test gains under a calibrated post-execution gate. Reflected
+layer 2 failed against base on new windows despite one novel hit.

@@ -1,15 +1,15 @@
-# 177 · Screen action diversity on SmolLM2
+# 182 · Distinguish rare rescues from random perturbations
 
     python verify.py
-    cat experiments/176/analysis.md
-    cat experiments/105/README.md
-    cat /tmp/SmolLM2-135M/config.json
+    cat experiments/181/analysis.md
+    cat experiments/178/run.py
 
-Register a development-only action ceiling on phase 150 books
-retokenized for SmolLM2 base and instruct. Contrast intact, probability
-mean and residual effects of masked MLPs sampled across depth. Require
-novel three-token full hits over intact paths even with an oracle
-before fitting EM gates. Report NLL separately. Verify tokenizer and
-weight hashes and avoid test positions until selection is frozen.
-Base and instruct share ancestry. Keep independent donor replication
-open. Continue past PR updates.
+Register a paired layer 2 reflection comparison against deterministic
+channel permutations of the same donor change with matched norm.
+Start with 177 development prompts, ten permutation seeds and
+explicit no-change and direct controls. Check norms and frozen
+hashes. Require novel and net EM improvement with paired uncertainty
+and NLL non-degradation before escalation. Lock before new windows.
+Do not reuse 179 or 181 test rows for selection. Plan independent
+family replication if the real direction exceeds random controls.
+Keep PR 1 open and continue.

@@ -391,3 +391,9 @@ magnitude was reproducible across books but benefit was not.
 did not improve greedy exact match over learned intact mixing.
 [Even label-informed switching](experiments/176) between the two
 175 paths could recover only three of 288 continuations.
+
+[SmolLM2 MLP responses](experiments/177) increased the development
+oracle ceiling. The [learned gate](experiments/179) reproduced the
+same two test hits as base versus five for equal averaging. A
+[reflected MLP](experiments/181) gained one novel hit and lost one
+base hit on separate passages. See [direction controls](experiments/180).

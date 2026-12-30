@@ -433,3 +433,15 @@ The action set limits this sample. All batches saved. On four CPU
 cores and 16 GiB run python verify.py then cat NEXT_TASK.md.
 Next require a measured SmolLM2 action ceiling and recorded costs
 before fitting another gate. No independent capability gain established.
+
+## Checkpoint 181
+Related SmolLM2 135M base and Instruct. 177 and 178 use 192
+development prompts. 179 uses those plus 96 calibration, 96
+validation and 288 test prompts. Retire .63 on 167 and 134 titles
+and .28 on 167 under this tokenizer. Base led test NLL on 179
+and 181. The learned gate failed to rescue a full continuation
+over base. Fixed reflection on 192 items gained one novel hit
+and lost one base hit. No net gain. No pending model writers.
+Four CPU cores and 16 GiB suffice. Run python verify.py and
+cat NEXT_TASK.md. Require matched perturbation controls before
+attributing new hits to transferable direction.

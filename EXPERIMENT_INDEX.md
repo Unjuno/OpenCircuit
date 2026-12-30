@@ -157,3 +157,9 @@
 * [174](experiments/174) Earlier versus last-position masking
 * [175](experiments/175) Calibrated intervention versus abstention
 * [176](experiments/176) Label oracle limits on switching
+
+* [177](experiments/177) SmolLM2 MLP response screen
+* [178](experiments/178) Direct MLP substitution and reflection
+* [179](experiments/179) Calibrated disagreement gate
+* [180](experiments/180) Matched oracle direction test
+* [181](experiments/181) Locked reflection versus temperature
