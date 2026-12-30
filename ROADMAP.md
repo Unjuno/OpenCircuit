@@ -65,3 +65,5 @@ After 310 prioritize localized recovery before scaling the bank. Require full-ou
 After 316 test single-host causal suppression before selecting another donor. Reserve 34 unused verbs.
 
 After 321, investigate factual relations with independently scored multi-field answers. Require exclusive coverage against both intact and mean before fitting.
+
+After 329 exploit shared GPT-2 vocabulary to test causal head transfer on a fresh language task. Keep geography closed.

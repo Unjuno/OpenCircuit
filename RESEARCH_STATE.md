@@ -691,3 +691,16 @@ Original order base 30, rotated base 31 on reused discovery.
 pending. Four CPU cores, 16 GiB, phase 27 cached checkpoints.
 Run python verify.py and cat NEXT_TASK.md. Next screen needs
 two exclusive and positive net before fitting. Goal active.
+
+## 329 · Geography closed, GPT-2 now available
+
+322–326 discovery best search contrast 13/36 missed its rule.
+327 locked sequence scoring 9/26 vs 6 intact and 5 mean. No
+confirmed superiority, one exclusive hit. The entire country
+panel is closed. 328 GPT-2 5/36 and student zero. 329 cache
+replay matched 180 tokens. No pending batches. H1, H4, H5
+and general scaling unresolved. The 34 verbs remain unused.
+Four cores, 16 GiB and /tmp/oc-gpt2 and /tmp/oc-distilgpt2
+per 328. Run python verify.py and cat NEXT_TASK.md. Require
+two unique cases each before circuit selection on a fresh
+screen. Keep the autonomous objective active.

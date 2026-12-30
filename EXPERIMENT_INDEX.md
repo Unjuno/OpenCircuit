@@ -307,3 +307,11 @@
 * [319](experiments/319) Disjoint layer controls
 * [320](experiments/320) Does any routing policy over the attenuation bank have room?
 * [321](experiments/321) Generate participles before past forms
+* [322](experiments/322) Capital and currency code
+* [323](experiments/323) Independent Pythia geography screen
+* [324](experiments/324) Currency inventory control
+* [325](experiments/325) Whole-code likelihood
+* [326](experiments/326) Country contrast without target labels
+* [327](experiments/327) Reserved geography confirmation
+* [328](experiments/328) GPT-2 family discovery transfer
+* [329](experiments/329) Cache correctness across paths

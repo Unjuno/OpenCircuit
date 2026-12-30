@@ -596,3 +596,19 @@ paths reached only 30 with zero exclusive hits. Same discovery
 lemmas throughout. The 34 reserved verbs remain unused.
 
 [Reversing field order](experiments/321) added just one pair beyond the original intact and mean union. The reversed switch scored 28 vs the original base at 30.
+
+### Two-field geography (322–327)
+
+On [36 discovery countries](experiments/322), SmolLM2 base
+scored 7 exact capital and currency pairs. [Pythia](experiments/323)
+had none. [Inventory constraints](experiments/324) reached 8,
+[full-code search](experiments/325) 11 and [batch contrast](experiments/326)
+13 with six losses vs search. Only full-code search qualified.
+On [26 reserved countries](experiments/327), search scored 9 vs 6
+for either intact and 5 for averaging. One exclusive pair and
+no adjusted significance. This gain uses extra decoding work
+and a public inventory. No circuit transfer claim.
+
+[GPT-2 and DistilGPT2](experiments/328) added one discovery
+pair beyond the five SmolLM2 paths. [Uncached replay](experiments/329)
+agreed on 180 sampled tokens. Downloads stay outside Git.

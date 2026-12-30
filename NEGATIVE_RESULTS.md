@@ -332,3 +332,7 @@ on the shifted vocabulary.
 316. Instruct gained two vs the four required on the original lexical panel.
 
 318–321. No lexical superiority over base. Thirteen-path ceiling tied base and reversed output added just one new case. No held-out verb evaluation.
+
+322–327. No qualifying switch on discovery, zero Pythia capital hits, inventory validity alone did not improve over uppercase constraints, batch contrast lost six and full-code search failed confirmation.
+
+328. The GPT-2 family supplied one exclusive geography answer, below the two required. No routing fit.
