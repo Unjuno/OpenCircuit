@@ -8,7 +8,7 @@ def digest(path):
 
 
 def paths():
-    return [Path("/tmp/oc-" + n) for n in json.loads(Path("sources.json").read_text())]
+    return [Path("/tmp/oc-" + n) for n in json.loads(Path(__file__).with_name("sources.json").read_text())]
 
 
 def manifest():

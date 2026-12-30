@@ -1,0 +1,6 @@
+arm,exact,capital,currency,new_vs_smol,distinct
+gpt2,5,15,8,1,34
+distil,0,1,0,0,21
+mean,1,13,3,0,34
+gpt2_then_distil,0,15,0,0,35
+distil_then_gpt2,1,1,2,0,24
