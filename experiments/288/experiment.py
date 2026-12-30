@@ -1,7 +1,7 @@
 from design import *
 import sys, time, resource, hashlib
 
-sys.path.insert(0, "../268")
+sys.path.insert(0, "../212")
 import torch as t, runpy
 from transformers import GPTNeoXForCausalLM
 from tokenizers import Tokenizer
