@@ -1,0 +1,54 @@
+{
+  "ceiling": 464,
+  "possible": 100,
+  "net_fraction": -0.01,
+  "events": {
+    "rescue": {
+      "auc": 0.7354920542881475,
+      "ap": 0.1739162549423134,
+      "brier": 0.062090919221456695,
+      "prevalence": 0.07080078125
+    },
+    "harm": {
+      "auc": 0.8896994346371293,
+      "ap": 0.6483179908113216,
+      "brier": 0.10324596429908257,
+      "prevalence": 0.208984375
+    }
+  },
+  "agree": {
+    "n": 1147,
+    "opportunities": 24,
+    "risks": 14,
+    "overrides": 0,
+    "rescued": 0,
+    "lost": 0
+  },
+  "disagree": {
+    "n": 901,
+    "opportunities": 121,
+    "risks": 414,
+    "overrides": 2,
+    "rescued": 0,
+    "lost": 1
+  },
+  "intervals": {
+    "old": [
+      -0.00390625,
+      0.0
+    ],
+    "top": [
+      0.029290771484375006,
+      0.099609375
+    ],
+    "gap": [
+      0.0205078125,
+      0.0888671875
+    ],
+    "matched": [
+      -0.00390625,
+      0.0
+    ]
+  },
+  "passed": false
+}

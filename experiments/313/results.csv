@@ -1,0 +1,7 @@
+arm,exact,rescue,harm,exclusive_vs_intact_mean,first_ok,first_error_at_tens2,first_error_at_units2
+base,7,0,0,0,9,0,2
+instruct,13,9,3,0,20,0,7
+mean,11,7,3,0,19,1,7
+first,9,4,2,2,20,3,8
+last,7,1,1,0,9,0,2
+both,10,6,3,0,20,3,7

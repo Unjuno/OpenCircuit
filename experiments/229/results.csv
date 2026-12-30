@@ -1,0 +1,13 @@
+group,action,correct,em,rescue,harm,net,wrong1,wrong2,wrong3
+all,intact,36,0.1125,0,0,0,0,200,84
+all,double,41,0.128125,6,1,5,0,200,79
+all,zero,28,0.0875,3,11,-8,0,200,92
+all,random,36,0.1125,0,0,0,0,200,84
+plain,intact,35,0.21875,0,0,0,0,50,75
+plain,double,40,0.25,6,1,5,0,50,70
+plain,zero,27,0.16875,3,11,-8,0,50,83
+plain,random,35,0.21875,0,0,0,0,50,75
+carry,intact,1,0.00625,0,0,0,0,150,9
+carry,double,1,0.00625,0,0,0,0,150,9
+carry,zero,1,0.00625,0,0,0,0,150,9
+carry,random,1,0.00625,0,0,0,0,150,9

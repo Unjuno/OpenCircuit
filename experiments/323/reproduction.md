@@ -1,0 +1,1 @@
+Use phase 70 local Pythia files. Run python -m unittest then python run.py then python evaluate.py here in a scratch copy. For archived metrics run only python evaluate.py with NumPy and the 322 archive. Add --save to regenerate metrics.

@@ -1,0 +1,9 @@
+arm,exact,first,rescue_vs_mean,harm_vs_mean,exclusive,slot0,slot1,slot2,slot3,slot_entropy_bits,repeated_triple
+base,61,89,8,19,0,14,10,24,13,1.919802,5
+instruct,71,85,11,12,0,1,26,29,15,1.618814,3
+mean,72,92,0,0,0,7,18,30,17,1.844873,3
+scaled_base,63,94,10,19,3,12,13,24,14,1.938116,2
+scaled_instruct,70,89,10,12,2,1,24,28,17,1.641684,2
+scaled_mean,73,93,3,2,0,6,19,31,17,1.816025,1
+halved,61,88,3,14,2,5,14,27,15,1.801263,2
+random,76,95,4,0,1,8,20,30,18,1.870244,3

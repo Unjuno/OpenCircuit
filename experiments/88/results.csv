@@ -1,0 +1,7 @@
+method,queries,pairs,gate_wins,gate_losses
+self,479,128,1,0
+14m,466,123,22,16
+31m,382,56,101,28
+mean,443,96,58,25
+margin,464,113,35,19
+gate,480,129,0,0

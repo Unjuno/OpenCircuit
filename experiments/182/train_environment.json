@@ -1,0 +1,12 @@
+{
+  "cache": "/tmp/31b8d69df3014229e1dda54d6579a01f4922faed9467f21951f60275611cc399",
+  "torch": "2.16.0+cpu",
+  "seconds": 67.29802129299969,
+  "peak_kib": 1748600,
+  "frozen": [
+    "f46c4f8b2659b74c777fcb887c2bc4b99e5d60b0f63472c1049c2cf859c8c4a4",
+    "a55ab25a2a51fbd4ca0bc87c0dc9665d65e4fe7db24f5d9ed1a7775664f9d0c2"
+  ],
+  "parameters": 269030016,
+  "updated": 0
+}

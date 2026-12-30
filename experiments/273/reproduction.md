@@ -1,0 +1,1 @@
+From this directory use phase 27 checkpoints and 272 selections. Run python -m unittest, python generate.py, python run.py, python evaluate.py. Evaluation alone works offline. Use --save for refreshing reports in scratch. One writer resumes caches in /tmp.

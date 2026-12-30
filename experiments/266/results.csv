@@ -1,0 +1,7 @@
+arm,old_total,new_total,old_changed,new_changed,new_sort,new_reverse,gained,lost,output_different,new_wrong_copies
+base,57,63,1,6,28,35,9,3,54,66
+instruct,44,45,1,1,19,26,8,7,59,70
+mean,47,52,0,4,24,28,10,5,54,65
+host,61,69,8,16,33,36,18,10,59,54
+import,64,69,12,16,33,36,20,15,61,53
+random,61,68,8,15,32,36,18,11,61,55

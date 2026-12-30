@@ -1,0 +1,24 @@
+{
+  "intervals": {
+    "base": [
+      -0.0078125,
+      0.0625
+    ],
+    "instruct": [
+      0.05859375,
+      0.16015625
+    ],
+    "mean": [
+      0.03125,
+      0.13671875
+    ],
+    "transfer": [
+      0.0,
+      0.0
+    ]
+  },
+  "native_oracle": 30,
+  "expanded_oracle": 38,
+  "two_action_oracle": 32,
+  "passed": false
+}

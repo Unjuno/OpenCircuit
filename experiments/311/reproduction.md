@@ -1,0 +1,1 @@
+Use phase 27 SmolLM2 checkpoints and tokenizers. In a scratch copy run python -m unittest then python run.py then python evaluate.py. Offline metrics only require NumPy and python evaluate.py. Rows are ordered ascending start, seven tokens each for reference, base, full, local, random, instruct and mean.

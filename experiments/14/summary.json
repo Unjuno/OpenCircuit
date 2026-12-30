@@ -1,0 +1,19 @@
+{
+  "74": {
+    "eligible": 479,
+    "exclusive": 4,
+    "beyond_controls": 0,
+    "duplicate_exclusive": 1,
+    "oracle": 33,
+    "control_oracle": 40
+  },
+  "174": {
+    "eligible": 474,
+    "exclusive": 1,
+    "beyond_controls": 0,
+    "duplicate_exclusive": 0,
+    "oracle": 34,
+    "control_oracle": 40
+  },
+  "advance": false
+}

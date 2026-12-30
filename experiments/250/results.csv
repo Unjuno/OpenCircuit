@@ -1,0 +1,13 @@
+task,model,hits,demo_copy,input_copy,extra_suffix,unique,max_count
+sort,SmolLM2-135M,14,1,36,0,48,1
+sort,SmolLM2-135M-Instruct,14,4,31,0,45,4
+sort,SmolLM2-135M_mixture,15,3,35,0,45,3
+sort,14,0,43,0,0,2,43
+sort,70,0,44,0,0,4,44
+sort,14_mixture,0,47,0,0,2,47
+reverse,SmolLM2-135M,13,2,15,0,47,2
+reverse,SmolLM2-135M-Instruct,13,2,16,0,45,2
+reverse,SmolLM2-135M_mixture,16,3,13,0,45,3
+reverse,14,0,2,0,0,20,16
+reverse,70,0,26,0,0,15,26
+reverse,14_mixture,0,11,0,0,21,12

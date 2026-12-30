@@ -1,0 +1,1 @@
+Use phase 70 CPU files and run python -m unittest, python run.py, python evaluate.py here. Single-writer /tmp cache checkpoints after each draw per batch. Use --save to rebuild metrics. Offline replay needs only the last command.

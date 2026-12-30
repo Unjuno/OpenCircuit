@@ -1,0 +1,11 @@
+path,colon,equals,pooled,rescues_vs_fixed,losses_vs_fixed
+14m,125,64,189,14,175
+31m,25,152,177,35,208
+mean,103,149,252,59,157
+weighted,55,175,230,50,170
+transfer,101,225,326,65,89
+colon,177,173,350,88,88
+mixed,175,211,386,82,46
+fixed,125,225,350,0,0
+selected,177,225,402,76,24
+hybrid,177,225,402,76,24

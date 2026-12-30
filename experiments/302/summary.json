@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "extra": 5,
+  "eligible": [
+    "scaled_instruct",
+    "scaled_mean"
+  ],
+  "strata": [
+    30,
+    12,
+    60,
+    12
+  ]
+}

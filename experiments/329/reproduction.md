@@ -1,0 +1,1 @@
+Prepare the 328 archive and external checkpoints as described in ../328/reproduction.md. Run python -m unittest then python run.py then python evaluate.py here. Offline scoring uses NumPy. Audit columns are row index, length, arm, step, cached and uncached token.

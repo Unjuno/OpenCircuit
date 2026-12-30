@@ -1,0 +1,40 @@
+{
+  "controls": {
+    "base": {
+      "mean": 0.2421875,
+      "interval": [
+        0.1484375,
+        0.34375
+      ]
+    },
+    "rotate": {
+      "mean": 0.1484375,
+      "interval": [
+        0.0703125,
+        0.234375
+      ]
+    },
+    "random": {
+      "mean": 0.1640625,
+      "interval": [
+        0.0859375,
+        0.25
+      ]
+    }
+  },
+  "passed": true,
+  "excess_first_damage": {
+    "mean": 0.03125,
+    "interval": [
+      0.0,
+      0.078125
+    ]
+  },
+  "excess_noun_damage": {
+    "mean": 0.234375,
+    "interval": [
+      0.140625,
+      0.3359375
+    ]
+  }
+}

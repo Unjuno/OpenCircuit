@@ -1,0 +1,6 @@
+method,correct,first_correct,mean_margin,rescue_vs_mix,harm_vs_mix
+base,27,34,2.0685765804277016,0,1
+instruct,28,33,1.706869168244227,1,1
+mix,28,34,1.8954685489242773,0,0
+self,27,34,2.0694322263401173,0,1
+transfer,28,33,1.7078250726069557,1,1

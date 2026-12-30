@@ -1,0 +1,11 @@
+arm,exact,capital,currency,new_vs_smol,distinct
+14,0,0,0,0,3
+31,0,0,0,0,6
+70,0,0,0,0,17
+pair,0,0,0,0,7
+triple,0,0,0,0,5
+scaled14,0,0,0,0,4
+scaled31,0,0,6,0,3
+scaled70,0,0,0,0,10
+scaled_pair,0,0,6,0,7
+scaled_triple,0,0,5,0,7

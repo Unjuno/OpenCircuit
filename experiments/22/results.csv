@@ -1,0 +1,15 @@
+format,path,first,last,paired,rescue,harm,exclusive
+comma,14m,98,196,75,29,21,0
+comma,31m,49,204,42,15,40,0
+comma,mean,78,224,67,0,0,0
+comma,prior14,102,213,83,36,20,10
+comma,prior31,63,220,56,25,36,11
+comma,mlp,91,222,82,25,10,10
+comma,prior,99,240,92,31,6,18
+newline,14m,22,225,22,3,55,0
+newline,31m,110,224,96,42,20,0
+newline,mean,75,253,74,0,0,0
+newline,prior14,23,233,23,5,56,3
+newline,prior31,123,241,113,55,16,17
+newline,mlp,78,244,73,19,20,8
+newline,prior,79,255,78,11,7,7

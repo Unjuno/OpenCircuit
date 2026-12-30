@@ -1,0 +1,46 @@
+{
+  "validation": [
+    5,
+    4,
+    6,
+    8,
+    6,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "selected": "base_swap",
+  "intervals": {
+    "base": [
+      -0.00390625,
+      0.04296875
+    ],
+    "instruct": [
+      -0.0078125,
+      0.06640625
+    ],
+    "mean": [
+      -0.021484375,
+      0.005859375
+    ],
+    "base_attenuation": [
+      -0.0013102213541666685,
+      0.0390625
+    ],
+    "base_constant": [
+      -0.005859375,
+      0.0234375
+    ],
+    "base_unrelated": [
+      -0.015625,
+      0.025390625
+    ]
+  },
+  "eligible": 461,
+  "passed": false,
+  "beyond_all_controls": 1,
+  "both_swap_oracle": 41
+}

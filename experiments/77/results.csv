@@ -1,0 +1,7 @@
+method,first,last,total,gained_vs_mean,lost_vs_mean,same_row
+14m,65,90,155,60,27,266
+31m,43,44,87,29,64,344
+mean,58,64,122,0,0,303
+self,65,105,170,73,25,252
+transfer,55,78,133,47,36,297
+gate,60,98,158,64,28,250

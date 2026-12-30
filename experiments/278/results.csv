@@ -1,0 +1,10 @@
+arm,first,second,third,last,total,complete,constant_incorrect,triple_repeat,last_minus_first
+31,4,23,27,33,87,3,6,1,29
+70,9,27,29,18,83,4,1,0,9
+mean,6,30,33,27,96,4,4,0,21
+scaled31,6,54,57,62,179,6,2,0,56
+scaled70,11,40,37,30,118,5,1,0,19
+scaled_mean,12,62,61,51,186,10,0,0,39
+attention,12,43,52,44,151,8,0,1,32
+matched,9,48,57,42,156,6,0,0,33
+uniform,6,28,33,25,92,4,3,0,19

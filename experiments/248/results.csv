@@ -1,0 +1,7 @@
+arm,hits,sort,reverse,rescue_vs_average,harm_vs_average
+base,37,20,17,6,18
+instruct,45,34,11,6,10
+average,49,32,17,0,0
+combined,52,33,19,3,0
+inventory,52,33,19,3,0
+majority,49,32,17,0,0

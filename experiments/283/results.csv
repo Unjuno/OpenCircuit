@@ -1,0 +1,5 @@
+arm,hits,rescue_vs_margin,harm_vs_margin,slot0,slot1,slot2,slot3,unique0,unique1,unique2,unique3
+mean,55,2,52,7,11,20,17,0,0,0,0
+margin,105,0,0,21,28,27,29,1,0,1,0
+attention,109,12,8,20,29,30,30,4,2,3,1
+matched,100,0,5,19,26,26,29,0,0,0,0

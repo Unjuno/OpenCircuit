@@ -1,0 +1,1 @@
+{"seed": 19901, "batch": 24, "dev": [], "test": [], "counts": {"train": 240, "cal": 80, "val": 80, "test": 160, "fresh": 240, "stress": 120, "replication": 320}}

@@ -1,0 +1,7 @@
+arm,hits,rescue,harm,beyond_union_and_scaled14,oracle,delta_low,delta_high
+intact14,64,3,52,2,116,-0.4765625,-0.2890625
+scaled14,39,1,75,0,114,-0.6640625,-0.4921875
+union,113,0,0,0,113,0.0,0.0
+plus_intact,113,4,4,3,117,-0.046875,0.0390625
+plus_scaled,108,4,9,3,117,-0.09375,0.015625
+half_scaled,114,3,2,2,116,-0.0234375,0.0390625

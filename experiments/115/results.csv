@@ -1,0 +1,6 @@
+method,valid_hits,misled_hits,false_copies,transfer_wins,transfer_losses,novel
+base,34,0,32,18,1,0
+instruct,47,0,34,4,0,0
+mix,43,0,35,9,1,1
+self,36,0,35,16,1,1
+transfer,51,0,37,0,0,4

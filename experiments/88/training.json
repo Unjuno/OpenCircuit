@@ -1,0 +1,8 @@
+{
+  "fits": 22,
+  "coefficients": 404,
+  "gradient_flops_proxy": 10286464,
+  "validation_hits": 43,
+  "threshold": 0.05,
+  "seconds": 0.13174633200000585
+}

@@ -1,0 +1,5 @@
+{
+  "deterministic": true,
+  "disjoint_sets": true,
+  "disjoint_transfer_vocab": true
+}

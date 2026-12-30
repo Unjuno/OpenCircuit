@@ -1,0 +1,7 @@
+method,condition,mean_logp,hits,rescues_vs_full,losses_vs_full
+full,valid,-0.886497480,71,0,0
+full,misled,-4.684814853,1,0,0
+short,valid,-3.818339487,2,0,69
+short,misled,-3.818339487,2,1,0
+gate,valid,-1.855773461,59,0,12
+gate,misled,-3.954747651,2,1,0

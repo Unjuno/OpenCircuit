@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "union_with_instruct_all": 61,
+  "oracle": 45,
+  "all_minus_base_ci95": [
+    0.10416666666666667,
+    0.2708333333333333
+  ]
+}

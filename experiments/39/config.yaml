@@ -1,0 +1,1 @@
+{"seeds":[3901,3902],"model":"14","heads":4,"batch":32,"thresholds":[0,0.01,0.03,0.1,1],"control":14}

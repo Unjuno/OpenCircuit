@@ -1,0 +1,13 @@
+{
+  "selected": [
+    13,
+    23
+  ],
+  "legacy_choice": [
+    13,
+    23
+  ],
+  "max_single_difference": 5.317531767623507e-05,
+  "passes": true,
+  "rms_gain_spearman": -0.5757575757575757
+}

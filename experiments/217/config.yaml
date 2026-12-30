@@ -1,0 +1,1 @@
+{"seed": 19901, "batch": 24, "dev": [], "test": [], "counts": {"train": 240, "cal": 80, "val": 80, "test": 160, "fresh": 240, "stress": 120, "replication": 320, "adapt": 64, "confirm": 160, "slice": 320, "paired": 320, "event_train": 480, "event_cal": 160, "event_val": 160, "event_test": 480, "ablation": 480,"pair_test":480}}

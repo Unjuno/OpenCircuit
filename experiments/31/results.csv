@@ -1,0 +1,8 @@
+path,original,keys_only,values_only,both
+14m,38,4,27,3
+31m,16,0,39,1
+mean,37,2,45,1
+prior14,52,9,28,4
+prior31,27,1,45,2
+mlp,44,6,38,0
+prior,53,3,50,2

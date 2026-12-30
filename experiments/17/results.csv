@@ -1,0 +1,7 @@
+policy,hits,rescue,harm,exclusive,nonmean
+14m,35,7,14,0,1024
+31m,51,13,4,0,1024
+mean,42,0,0,0,0
+branch,42,0,0,0,0
+unrelated,42,0,0,0,0
+native,50,12,4,0,894

@@ -1,0 +1,12 @@
+{
+  "sort": {
+    "passed": false,
+    "oracle_changed": 5,
+    "oracle_complete": 0
+  },
+  "reverse": {
+    "passed": false,
+    "oracle_changed": 6,
+    "oracle_complete": 0
+  }
+}

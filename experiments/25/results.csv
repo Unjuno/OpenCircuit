@@ -1,0 +1,10 @@
+policy,colon_comma,colon_newline,equals_comma,equals_newline,total,rescue_vs_rule,harm_vs_rule,exclusive,changed_queries
+14m,77,27,45,26,175,58,255,0,2048
+31m,31,30,59,109,229,38,181,0,2048
+mean,64,34,84,81,263,45,154,0,2048
+prior,91,43,115,93,342,53,83,56,1024
+separator,91,40,115,126,372,0,0,67,0
+router,104,51,112,121,388,50,34,69,1003
+single,108,44,94,121,367,70,75,64,1484
+fixed,104,49,115,125,393,36,15,75,383
+hybrid,104,49,115,125,393,36,15,75,383

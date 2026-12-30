@@ -1,0 +1,4 @@
+task,old_rescue,new_rescue,stable_rescue,stable_loss,stable_exclusive,stable_hit
+sort,2,0,0,0,0,1
+reverse,2,0,0,0,0,2
+total,4,0,0,0,0,3

@@ -1,0 +1,28 @@
+{
+  "files": {
+    "/tmp/11.txt": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+    "/tmp/1342.txt": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+    "/tmp/14/config.json": "f97f966a66c444890ed461fff2a51eefb15d74303df05b948124719f199b0b17",
+    "/tmp/14/tokenizer.json": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2",
+    "/tmp/14/model.safetensors": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1",
+    "/tmp/31/config.json": "ce09b4fa1e222251cda8f5cf0c279b6e45ceb28979ffa1465bd081d045ca3b4b",
+    "/tmp/31/tokenizer.json": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2",
+    "/tmp/31/model.safetensors": "02ddadd516061264cd44b47c84ae49c6641f869e6d3f06c7d0e4855f31e34059"
+  },
+  "frozen_before_and_after": [
+    "b232e3703ac6945577148c6d7cec1a259d966720c9f15547a70f064cb2e3a53b",
+    "5e3364f42cbd8915a94451fe7cc8b78120ac73dce1030776769649eadc672ac4"
+  ],
+  "parameters": [
+    14067712,
+    30494720
+  ],
+  "seconds": 117.47712460899999,
+  "peak_kib": 816236,
+  "python": "3.12.14",
+  "torch": "2.16.0+cpu",
+  "transformers": "4.49.0",
+  "cpu_threads": 4,
+  "cache": "50928ddd9cc23337d5f36750481962b0c5db3bf78ff97524c3b7d1895d7478f8",
+  "bytes": 94318151
+}

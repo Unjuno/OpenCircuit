@@ -1,0 +1,6 @@
+arm,exact,rescue,harm,exclusive_vs_intact_mean,wrong_first_term
+base,7,0,0,0,26
+instruct,13,9,3,0,15
+mean,11,7,3,0,16
+donor,9,4,2,2,15
+oracle,11,4,0,2,3

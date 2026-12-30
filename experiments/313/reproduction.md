@@ -1,0 +1,1 @@
+Run python -m unittest then python run.py then python evaluate.py from a scratch copy with phase 27 checkpoints and 311–312 archives. NumPy suffices for scoring. Seven-token blocks are first, last, both.

@@ -1,0 +1,7 @@
+method,true_first,true_last,wrong,neither
+base,13,19,18,22
+instruct,11,19,21,21
+mix,12,20,21,19
+self,14,19,21,18
+transfer,12,19,20,21
+score_copy,28,28,16,0

@@ -1,0 +1,8 @@
+method,tokens,suffixes,rule_wins,rule_losses
+base,192,19,2,2
+instruct,182,16,4,1
+mix,193,20,1,2
+alternate,192,19,0,0
+union,203,24,0,0
+base_k,202,21,3,0
+mix_k,205,24,1,1

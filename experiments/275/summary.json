@@ -1,0 +1,52 @@
+{
+  "31": {
+    "heads": [
+      38,
+      33
+    ],
+    "early": [
+      38,
+      33
+    ],
+    "late": [
+      38,
+      33
+    ],
+    "attention_match": false,
+    "selected": {
+      "correlation": 0.2107534396977585,
+      "interaction": -0.02404513440981771,
+      "redundant": false
+    },
+    "draw": {
+      "correlation": 0.3877464147445698,
+      "interaction": -0.015393127631632815,
+      "redundant": false
+    }
+  },
+  "70": {
+    "heads": [
+      25,
+      29
+    ],
+    "early": [
+      25,
+      29
+    ],
+    "late": [
+      25,
+      29
+    ],
+    "attention_match": false,
+    "selected": {
+      "correlation": 0.46325693932255557,
+      "interaction": -0.006723721969895825,
+      "redundant": false
+    },
+    "draw": {
+      "correlation": -0.2550713573289772,
+      "interaction": -0.000377019344999997,
+      "redundant": false
+    }
+  }
+}

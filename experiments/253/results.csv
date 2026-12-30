@@ -1,0 +1,7 @@
+method,hits,rescue,harm,intact,joint,random
+intact,27,0,0,96,0,0
+joint,38,12,1,0,96,0
+random,30,3,0,0,0,96
+task,38,12,1,0,96,0
+state,38,12,1,0,96,0
+oracle,39,12,0,84,12,0

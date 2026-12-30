@@ -1,0 +1,7 @@
+method,mean_logp,hits,rescues,losses,novel
+base,-3.7092235519,0,0,0,0
+small,-3.7218051988,0,0,0,0
+mix,-3.8182234093,0,0,0,0
+instruct,-4.1498921923,0,0,0,0
+recipient,-3.7092235519,0,0,0,0
+extended,-3.7085336950,0,0,0,0

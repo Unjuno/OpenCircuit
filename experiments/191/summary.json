@@ -1,0 +1,53 @@
+{
+  "low_swap": {
+    "intact": 0,
+    "new": 0,
+    "unique": 0,
+    "passes": false
+  },
+  "low_keep": {
+    "intact": 0,
+    "new": 0,
+    "unique": 0,
+    "passes": false
+  },
+  "high_swap": {
+    "intact": 0,
+    "new": 0,
+    "unique": 0,
+    "passes": false
+  },
+  "high_keep": {
+    "intact": 5,
+    "new": 2,
+    "unique": 0,
+    "passes": false
+  },
+  "visible_swap": {
+    "intact": 0,
+    "new": 1,
+    "unique": 1,
+    "passes": false
+  },
+  "visible_keep": {
+    "intact": 12,
+    "new": 1,
+    "unique": 0,
+    "passes": false
+  },
+  "support": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "visibility": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "order": [
+    0.041666666666666664,
+    0.008333333333333333,
+    0.09166666666666666
+  ]
+}

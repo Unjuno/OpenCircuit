@@ -1,0 +1,48 @@
+{
+  "all": {
+    "baseline": {
+      "whole": 38,
+      "token": 38
+    },
+    "real": {
+      "whole": 43,
+      "token": 44
+    },
+    "sham": {
+      "whole": 47,
+      "token": 52
+    },
+    "reachable": 11
+  },
+  "plain": {
+    "baseline": {
+      "whole": 27,
+      "token": 27
+    },
+    "real": {
+      "whole": 29,
+      "token": 30
+    },
+    "sham": {
+      "whole": 33,
+      "token": 34
+    },
+    "reachable": 7
+  },
+  "carry": {
+    "baseline": {
+      "whole": 11,
+      "token": 11
+    },
+    "real": {
+      "whole": 14,
+      "token": 14
+    },
+    "sham": {
+      "whole": 14,
+      "token": 18
+    },
+    "reachable": 4
+  },
+  "next": "tens"
+}

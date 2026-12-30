@@ -1,0 +1,7 @@
+arm,exact,gain,harm,exclusive,copy,carry,step1,step2,step3,step5
+base,44,0,0,0,0,26,16,15,0,13
+selected,43,0,1,0,0,25,16,14,0,13
+opposite,44,0,0,0,0,26,16,15,0,13
+random,43,0,1,0,0,25,16,14,0,13
+instruct,45,6,5,0,0,23,16,15,4,10
+mean,47,6,3,0,0,25,16,16,4,11

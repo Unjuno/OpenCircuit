@@ -1,0 +1,1 @@
+Use phase 70 CPU files and archived 288 and 275 choices. Run python -m unittest, python generate.py, python run.py and python evaluate.py. Evaluation alone works offline. Use --save to regenerate reports. One writer resumes /tmp batches.

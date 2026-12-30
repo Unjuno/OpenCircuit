@@ -1,0 +1,40 @@
+{
+  "selected": 168,
+  "control": 169,
+  "intact": {
+    "hits": 8,
+    "losses": 0,
+    "rescues": 0,
+    "mean_nll": 2.4650707262890625,
+    "sensitivity": null,
+    "selected_minus_this": {
+      "estimate": 0.37190630571093747,
+      "ci": [
+        0.3386109794264649,
+        0.4058603835836914
+      ]
+    }
+  },
+  "selected_deletion": {
+    "hits": 4,
+    "losses": 4,
+    "rescues": 0,
+    "mean_nll": 2.836977032,
+    "sensitivity": 0.7962523070140625
+  },
+  "control_deletion": {
+    "hits": 8,
+    "losses": 0,
+    "rescues": 0,
+    "mean_nll": 2.5284533407890626,
+    "sensitivity": 0.25243866021765626,
+    "selected_minus_this": {
+      "estimate": 0.3085236912109375,
+      "ci": [
+        0.27757431551826167,
+        0.3398302806356446
+      ]
+    }
+  },
+  "passed": true
+}

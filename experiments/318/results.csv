@@ -1,0 +1,6 @@
+arm,exact,rescue,harm,exclusive,correct_repeat_loss
+base,30,9,2,0,1
+instruct,23,0,0,0,0
+mean,28,6,1,0,0
+selected,28,6,1,0,1
+random,27,4,0,0,0

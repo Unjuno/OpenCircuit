@@ -1,0 +1,9 @@
+arm,sort,reverse,total,rescue_vs_mean,harm_vs_mean,exclusive
+base,11,1,12,6,2,0
+instruct,6,2,8,2,2,0
+mean,7,1,8,0,0,0
+scaled_base,6,1,7,4,5,1
+scaled_instruct,10,4,14,9,3,7
+rule,11,2,13,6,1,2
+learned,10,1,11,6,3,2
+oracle,19,5,24,16,0,8

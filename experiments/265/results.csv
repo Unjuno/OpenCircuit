@@ -1,0 +1,13 @@
+task,arm,identity,changed,complete,wrong_copy
+sort,base,80,2,0,125
+sort,instruct,50,6,1,115
+sort,mean,66,1,0,120
+sort,host,81,6,1,113
+sort,import,80,11,2,111
+sort,random,81,6,0,112
+reverse,base,84,4,0,87
+reverse,instruct,76,0,0,101
+reverse,mean,82,0,0,94
+reverse,host,79,18,0,47
+reverse,import,79,23,0,42
+reverse,random,79,17,0,48

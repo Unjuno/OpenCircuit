@@ -1,0 +1,15 @@
+{
+  "frozen": [
+    "e563ffe10e2eefeaf9d9a869d4cb43369cdddbe6875789caec4e1abd7c6adfd9",
+    "73d9f64fb946a490e711457193add57a30110663277ff0936d9bcd540b2f5370"
+  ],
+  "params": [
+    124439808,
+    81912576
+  ],
+  "updated": 0,
+  "seconds": 37.60323743200206,
+  "peak_kib": 1629276,
+  "prefix_positions": 2018,
+  "decode_positions": 3456
+}

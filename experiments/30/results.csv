@@ -1,0 +1,13 @@
+method,colon_comma,colon_newline,equals_comma,equals_newline,total,overrides,rescued_vs_original,lost_vs_original,exclusive
+separator,18,9,32,7,66,0,12,7,13
+original,18,8,31,4,61,541,0,0,14
+global_shift,17,8,31,4,60,392,3,4,11
+local_shift,19,8,32,8,67,253,9,3,14
+14m,8,10,13,1,32,2048,14,43,0
+31m,1,12,28,7,48,2048,26,39,0
+mean,9,11,27,3,50,2048,17,28,0
+prior14,14,15,14,1,44,2048,19,36,11
+prior31,2,9,29,7,47,1024,27,41,9
+prior,18,15,32,2,67,1024,17,11,17
+router,10,12,26,2,50,1555,12,23,6
+single,10,12,25,2,49,1789,14,26,6

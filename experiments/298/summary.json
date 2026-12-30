@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "ci95": [
+    -0.017,
+    0.005
+  ],
+  "agreement": 0.812,
+  "wins": 12,
+  "losses": 18
+}

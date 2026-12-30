@@ -1,0 +1,5 @@
+method,mean_logp,hits,gains_vs_base,losses_vs_base
+base,-3.2008618281,6,0,0
+small,-3.2082451107,6,0,0
+mix,-3.2778965897,6,2,2
+gate,-3.2029940030,6,0,0

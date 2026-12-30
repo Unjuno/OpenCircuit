@@ -1,0 +1,11 @@
+cohort,method,hits,novel,rescued_vs_base,harmed_vs_base
+dev,base,25,0,0,0
+dev,instruct,23,0,1,3
+dev,mix,25,0,1,1
+dev,positive2,23,0,1,3
+dev,reflected20,23,0,1,3
+test,base,24,0,0,0
+test,instruct,23,0,2,3
+test,mix,24,0,1,1
+test,positive2,23,0,2,3
+test,reflected20,23,0,2,3

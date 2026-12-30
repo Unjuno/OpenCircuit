@@ -1,0 +1,19 @@
+{
+  "35": {
+    "eligible": 486,
+    "exclusive": 8,
+    "beyond_controls": 6,
+    "duplicate_exclusive": 1,
+    "oracle": 30,
+    "control_oracle": 25
+  },
+  "219": {
+    "eligible": 485,
+    "exclusive": 8,
+    "beyond_controls": 3,
+    "duplicate_exclusive": 1,
+    "oracle": 30,
+    "control_oracle": 32
+  },
+  "advance": true
+}

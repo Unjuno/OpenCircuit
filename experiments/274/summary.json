@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "selected": 72,
+  "uniform": 50,
+  "random_max": 75,
+  "random_min": 45,
+  "random_mean": 58.75,
+  "random_median": 59.0,
+  "random_sd": 7.4753982467403315,
+  "strict_win_rate": 0.95,
+  "ties": 0,
+  "unique_draws": 20
+}

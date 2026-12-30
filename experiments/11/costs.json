@@ -1,0 +1,40 @@
+{
+  "per_run_feature_fit": 193273528320,
+  "per_run_ridge_approx": 220900010.66666666,
+  "paths": {
+    "cal": {
+      "rows": 1024,
+      "decode_prefixes": 1561,
+      "prefill": 312089772032,
+      "decode": 494168342528,
+      "seconds": 40.7676746680001
+    },
+    "val": {
+      "rows": 512,
+      "decode_prefixes": 763,
+      "prefill": 156044886016,
+      "decode": 241544167424,
+      "seconds": 14.042489481000075
+    },
+    "test": {
+      "rows": 1024,
+      "decode_prefixes": 1620,
+      "prefill": 312089772032,
+      "decode": 512846069760,
+      "seconds": 50.610873241999855
+    },
+    "fresh": {
+      "rows": 1024,
+      "decode_prefixes": 1573,
+      "prefill": 312089772032,
+      "decode": 497967202304,
+      "seconds": 31.29613495300015
+    }
+  },
+  "logistic_gradient_estimates": {
+    "output": 19066880,
+    "internal": 3604418560,
+    "native_router": 2569072640
+  },
+  "pooled_gradient_estimate": 4718592
+}

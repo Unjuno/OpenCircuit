@@ -1,0 +1,7 @@
+method,rank_first,copy_first,rank_last,copy_last,rule,self_wins,self_losses
+14m,61,35,67,155,216,29,15
+31m,42,29,48,89,131,138,39
+mean,59,31,72,138,197,67,34
+self,65,38,87,165,230,0,0
+transfer,50,42,71,137,187,89,46
+gate,54,36,80,163,217,37,24

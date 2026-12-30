@@ -1,0 +1,11 @@
+operation,arm,complete,distinct,constant,constant_all_wrong,copy_all
+sort,base,0,20,0,0,15
+sort,instruct,0,18,0,0,7
+sort,mean,0,18,0,0,9
+sort,scaled_base,0,20,0,0,9
+sort,scaled_instruct,0,15,0,0,4
+reverse,base,0,22,0,0,0
+reverse,instruct,0,29,0,0,3
+reverse,mean,0,26,0,0,3
+reverse,scaled_base,0,25,0,0,0
+reverse,scaled_instruct,0,29,0,0,2

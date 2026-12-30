@@ -1,0 +1,30 @@
+{
+  "keys": {
+    "estimate": -0.3828125,
+    "interval": [
+      -0.46484375,
+      -0.3046875
+    ]
+  },
+  "values": {
+    "estimate": -0.015625,
+    "interval": [
+      -0.08984375,
+      0.05859375
+    ]
+  },
+  "interaction": {
+    "estimate": 0.015625,
+    "interval": [
+      -0.125,
+      0.15625
+    ]
+  },
+  "difference": {
+    "estimate": -0.3671875,
+    "interval": [
+      -0.484375,
+      -0.25
+    ]
+  }
+}

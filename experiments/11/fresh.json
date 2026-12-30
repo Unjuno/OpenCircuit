@@ -1,0 +1,73 @@
+{
+  "results": {
+    "small": {
+      "correct": 32,
+      "rescue": 6,
+      "harm": 15,
+      "exclusive": 0
+    },
+    "large": {
+      "correct": 47,
+      "rescue": 13,
+      "harm": 7,
+      "exclusive": 0
+    },
+    "mean": {
+      "correct": 41,
+      "rescue": 0,
+      "harm": 0,
+      "exclusive": 0
+    },
+    "mlp": {
+      "correct": 37,
+      "rescue": 6,
+      "harm": 10,
+      "exclusive": 4
+    },
+    "attention": {
+      "correct": 41,
+      "rescue": 2,
+      "harm": 2,
+      "exclusive": 0
+    },
+    "both": {
+      "correct": 39,
+      "rescue": 9,
+      "harm": 11,
+      "exclusive": 5
+    },
+    "vote": {
+      "correct": 39,
+      "rescue": 1,
+      "harm": 3,
+      "exclusive": 0
+    },
+    "pooled": {
+      "correct": 41,
+      "rescue": 0,
+      "harm": 0,
+      "exclusive": 0
+    }
+  },
+  "threshold": 1,
+  "adopt": 0,
+  "eligible": 964,
+  "coefficients": 25,
+  "iterations": 12,
+  "paired": {
+    "small": [
+      -0.0009765625,
+      0.0185546875
+    ],
+    "large": [
+      -0.0166015625,
+      0.0048828125
+    ],
+    "mean": [
+      0.0,
+      0.0
+    ]
+  },
+  "prefixes": 1573,
+  "seconds": 0.054885612000020956
+}

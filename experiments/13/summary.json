@@ -1,0 +1,19 @@
+{
+  "1661": {
+    "eligible": 484,
+    "exclusive": 3,
+    "beyond_controls": 2,
+    "duplicate_exclusive": 0,
+    "oracle": 26,
+    "control_oracle": 30
+  },
+  "98": {
+    "eligible": 485,
+    "exclusive": 3,
+    "beyond_controls": 0,
+    "duplicate_exclusive": 1,
+    "oracle": 26,
+    "control_oracle": 31
+  },
+  "advance": false
+}

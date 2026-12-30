@@ -1,0 +1,11 @@
+arm,hits,first,gain_vs_scaled_pair,harm_vs_scaled_pair,repeat,offset0,offset1,offset2,offset3,offset4
+14,27,33,25,20,3,6,4,2,8,7
+31,3,11,0,19,0,0,1,0,0,2
+70,0,0,0,22,0,0,0,0,0,0
+pair,0,3,0,22,0,0,0,0,0,0
+triple,7,18,6,21,0,1,1,1,2,2
+scaled14,31,38,29,20,3,5,7,3,8,8
+scaled31,31,97,9,0,3,3,7,8,6,7
+scaled70,0,0,0,22,0,0,0,0,0,0
+scaled_pair,22,76,0,0,0,3,4,6,3,6
+scaled_triple,40,83,22,4,0,6,8,7,9,10

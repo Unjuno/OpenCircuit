@@ -1,0 +1,1 @@
+Use the phase 70 Pythia 31M and 70M files in /tmp/31 and /tmp/70. Run python -m unittest, python run.py and python evaluate.py. Only evaluation is needed offline. Use --save on evaluate.py to refresh reports.

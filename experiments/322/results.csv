@@ -1,0 +1,7 @@
+arm,exact,capital,currency,rescue,harm,exclusive,distinct,malformed
+base,7,30,10,0,0,0,36,0
+instruct,4,25,7,1,4,0,36,0
+mean,6,29,9,1,2,0,36,0
+base_then_instruct,5,30,7,1,3,0,36,0
+instruct_then_base,5,25,10,0,2,0,36,0
+constant,0,0,9,0,7,0,1,0

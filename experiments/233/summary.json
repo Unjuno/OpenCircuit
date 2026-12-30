@@ -1,0 +1,28 @@
+{
+  "selected": "host1_L10",
+  "advance": false,
+  "baseline_oracle": 38,
+  "all_real_oracle": 43,
+  "contrasts": {
+    "base": [
+      0.3020833333333333,
+      0.21875,
+      0.3958333333333333
+    ],
+    "instruct": [
+      0.0,
+      -0.03125,
+      0.03125
+    ],
+    "average": [
+      0.0625,
+      0.0,
+      0.125
+    ],
+    "permuted": [
+      0.0,
+      -0.0625,
+      0.0625
+    ]
+  }
+}
