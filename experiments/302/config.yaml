@@ -1,1 +1,1 @@
-{"lengths":[2,3,4],"separators":[","," |"],"models":["14","31","70","SmolLM2-135M","SmolLM2-135M-Instruct"]}
+{"family":"smol","lengths":[2,3,4],"separators":[","," |"],"models":["14","31","70","SmolLM2-135M","SmolLM2-135M-Instruct"]}

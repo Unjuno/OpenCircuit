@@ -1,0 +1,1 @@
+Run python -m unittest, python run.py and python evaluate.py from this directory. Use phase 70 and 27 tokenizer files and the corresponding family checkpoints. Add --save for rebuilding decoded strings and metrics. Offline replay only needs evaluation. Run in scratch for fresh timing.
