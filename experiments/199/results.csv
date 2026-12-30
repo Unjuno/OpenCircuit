@@ -1,0 +1,7 @@
+task,method,hits,total,rescue_vs_intact,harm_vs_intact
+lookup,intact,125,240,0,0
+lookup,mask6,56,240,1,70
+lookup,random,120,240,2,7
+cross,intact,5,720,0,0
+cross,mask6,53,720,49,1
+cross,random,12,720,8,1
