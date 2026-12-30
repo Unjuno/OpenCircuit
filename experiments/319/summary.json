@@ -1,0 +1,13 @@
+{
+  "selected": 28,
+  "mean": 23.0,
+  "sd": 1.4907119849998598,
+  "median": 22.5,
+  "range": [
+    21,
+    25
+  ],
+  "fraction_beaten": 1.0,
+  "passed": true,
+  "selected_only": 4
+}

@@ -1,3 +1,4 @@
+from design import draws
 from contextlib import chdir
 import sys, time, resource
 from pathlib import Path
@@ -22,7 +23,6 @@ def main():
     m = nets[1]
     x, mask, cache = states(m, [r for r, k in rows])
     out = []
-    from design import draws
 
     for heads in draws():
         cache.crop(mask.shape[1] - 1)
