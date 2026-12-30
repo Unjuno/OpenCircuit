@@ -1,0 +1,11 @@
+split,layer,hits,rescue,harm,beyond_hull
+dev,2,25,0,0,0
+dev,8,25,0,0,0
+dev,14,25,0,0,0
+dev,20,25,0,0,0
+dev,26,25,0,0,0
+test,2,26,0,0,0
+test,8,26,0,0,0
+test,14,27,1,0,0
+test,20,29,3,0,1
+test,26,27,1,0,0
