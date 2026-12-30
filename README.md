@@ -354,3 +354,9 @@ reached 492 hits descriptively, [linear response scoring](experiments/142)
 489, learned routing 481 and the best donor 471. See [subset effects](experiments/143)
 and [cue overlap](experiments/144). These are five-way rankings
 after all response paths execute.
+
+[Separate authors](experiments/145) yielded 466/768 for gap
+selection versus 448 for the best donor and 467 for expanded
+scoring. Adjusted uncertainty included zero vs the best donor.
+[Two sources into 70M](experiments/148) and [equal path counts](experiments/149)
+did not establish a source diversity gain.

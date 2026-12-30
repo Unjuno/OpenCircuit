@@ -167,3 +167,8 @@ python scripts/retrieval_cost.py
 (cd experiments/142 && python -m unittest && python evaluate.py)
 (cd experiments/143 && python -m unittest && python evaluate.py)
 (cd experiments/144 && python -m unittest)
+(cd experiments/145 && python -m unittest && python evaluate.py)
+(cd experiments/146 && python -m unittest && python evaluate.py)
+(cd experiments/147 && python -m unittest && python evaluate.py)
+(cd experiments/148 && python -m unittest && python evaluate.py)
+(cd experiments/149 && python -m unittest && python evaluate.py)

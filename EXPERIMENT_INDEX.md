@@ -118,3 +118,8 @@
 - [142](experiments/142) Learned intact and expanded scorers
 - [143](experiments/143) Exact subset scaling
 - [144](experiments/144) Seven-token cue overlap audit
+- [145](experiments/145) Author-held-out confidence replication
+- [146](experiments/146) Temperature sensitivity
+- [147](experiments/147) Plurality and gap ablations
+- [148](experiments/148) Two-source routing into 70M
+- [149](experiments/149) Equal-width mixed subsets

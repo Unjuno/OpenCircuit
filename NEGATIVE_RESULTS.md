@@ -149,3 +149,7 @@ refitting reached 128. Neither procedure established superiority.
 481/768 vs 480.8 expected for uniform action on the same questions.
 Expanded scoring did not establish superiority over learned intact
 scoring. No adjacent layer increase had a positive adjusted lower bound.
+
+145–149. Author-separated confidence failed the joint criterion.
+Fine calibration lost two hits. Neither pooling ten paths into
+70M nor mixing five across two sources beat the 14M-only bank.

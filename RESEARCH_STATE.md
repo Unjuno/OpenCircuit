@@ -362,3 +362,15 @@ Four CPU cores and 16 GiB suffice. Run python verify.py then
 cat experiments/141/evaluate.py. Next complete the locked
 confidence test on separate works, record paired uncertainty and
 update PR 1. No generation or frontier claim.
+
+## Current checkpoint 145–149
+Pythia gap 466/768 vs best donor 448 and expanded scorer 467
+on 16 new authors. The adjusted gap vs donor includes zero. No
+replicated joint success. With 70M recipient a 14M-only response
+bank led at 136/192 vs 135 pooled. No diversity gain at equal
+width. Retire .12, .24, .37, .53 and .67 on 145 works. The .81
+groups were constructed only for spacing. Use a new .92 offset.
+No running writers. Four CPU cores, 16 GiB, phase 70 models.
+Run python verify.py then cat experiments/148/run.py.
+Next complete a candidate-free paired generation test with
+frozen checksums, adjusted intervals, damage and compute records.
