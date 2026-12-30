@@ -10,3 +10,8 @@ heuristic choosing the changed path with largest top-two gap
 only when greater than intact 31M gap. Require positive simultaneous
 lower bounds over those three for a selection claim. Report
 the two families separately. No stopping based on partial results.
+
+Pre-inference amendment. Duplicate strings failed the uniqueness
+assertion before any scoring. For new groups skip repeated distractor
+triples within a group using the existing one-token advance rule.
+Keep prior groups unaltered. Retain global uniqueness checks.

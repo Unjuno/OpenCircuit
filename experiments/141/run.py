@@ -36,7 +36,7 @@ def data():
         offsets = [0.12, 0.24, 0.37, 0.53, 0.67, 0.81]
         starts = [int((k + d) * len(ids) / 12) for k in range(12) for d in offsets]
         for idx, (j, q) in enumerate(zip(starts, starts[1:] + [len(ids)])):
-            g = group(ids, j, q - 3)
+            g = group(ids, j, q - 3, unique=offsets[idx % 6] not in (0.37, 0.81))
             if offsets[idx % 6] not in (0.37, 0.81):
                 rows.extend(x[:10] for x in g)
     assert len(set(map(tuple, rows))) == 240 * len(cfg[split])
