@@ -100,3 +100,7 @@
 - [124](experiments/124) Symmetric five-way ranking
 - [125](experiments/125) Disjoint book head selection
 - [126](experiments/126) Convex score feasibility
+- [127](experiments/127) Development-selected MLP responses
+- [128](experiments/128) MLP functional descriptors and convex bound
+- [129](experiments/129) Reflected candidate scores
+- [130](experiments/130) Locked MLP score replication

@@ -127,3 +127,10 @@ seven joint errors remained. The analyses share observations.
 125–126. Development-selected head 9 reached 22/36 vs base 24.
 The bank added no feasible true winner even under oracle convex
 score routing on either split.
+
+127–129. Selected layer 14 trailed base by two of 36. Neither
+the positive convex hull nor reflected scores expanded reachability
+on development. Both had a single additional test opportunity.
+
+130. Both frozen MLP paths reached 46/72 with no novel hit on
+new positions. Base and mixture each reached 49.

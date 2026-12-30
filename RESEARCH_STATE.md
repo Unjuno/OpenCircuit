@@ -327,3 +327,14 @@ Use phase 27 models, 105 and 117 works, 4 CPU cores and 16 GiB.
 Run python verify.py then cat experiments/125/run.py. Next check
 MLP responses on fresh positions, lock selection, test and assess
 convex reachability. Independent model replication remains open.
+
+## Current checkpoint after 130
+Retire 11/16 and 13/16 positions. Development-selected MLP 14
+reached 27/36 vs base 29. Positive 2 and reflected 20 each
+showed one retrospective opportunity but neither replicated on
+72 new positions (46 vs 49 base and mixture). Current task leaders
+are intact base and mixture. No confirmed capability gain.
+Frozen phase 27 SmolLM2 pair, 105 and 117 books, four CPU cores,
+16 GiB. All writers finished. Run python verify.py and inspect
+experiments/127/run.py. Complete direct recipient-state substitution,
+paired tests, reachability analysis and PR update next.

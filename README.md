@@ -335,3 +335,8 @@ deliberately selects difficult alternatives for this control.
 led to a [development-selected head bank](experiments/125).
 The [convex routing diagnostic](experiments/126) found no new
 feasible winner on either split.
+
+[MLP selection](experiments/127) repeats the five-way test on
+new positions. [Functional effects](experiments/128/descriptors.csv)
+separate rescues from lost hits. The [reflection screen](experiments/129)
+uses cached scores and known labels to assess available opportunities.

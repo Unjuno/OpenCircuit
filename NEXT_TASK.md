@@ -1,14 +1,14 @@
-# 127 · Change circuit granularity
+# 131 · Direct MLP substitution
 
     python verify.py
-    cat experiments/125/{run.py,hypothesis.md}
-    cat experiments/126/run.py
-    mkdir -p experiments/127
+    cat experiments/127/{run.py,hypothesis.md}
+    mkdir -p experiments/131
 
-Register frozen MLP output ablation at three prediction positions
-on fresh 11/16 gap offsets, checking separation from 5/8 and 3/4.
-Keep 105 development and 117 test works, five-way scoring, controls
-and abstention. Select by development hits and margin. Verify
-donor hashes, held-out novel hits and adjusted paired intervals.
-Check convex reachability before learning a router. Preserve
-negative evidence and continue the standing goal with PR 1 open.
+Register a direct substitution test at previously unused 5/16
+positions between quarter and three-eighths. Run frozen base MLP
+on Instruct inputs, replacing the recipient MLP output at only
+the three prediction positions. Use layers 2, 8, 14, 20 and 26,
+a same-module identity test and intact abstention. Check whether
+new hits exist before learning a router. Preserve development lock,
+adjusted book intervals and novel hits. Record any zero-effect
+result and continue beyond PR sync.
