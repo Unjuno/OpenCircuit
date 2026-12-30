@@ -35,7 +35,9 @@ def main():
         caches = [
             m.transformer(x[:, :-1], use_cache=True).past_key_values for m in nets
         ]
+        initial = caches.copy()
         for j in range(5):
+            caches = initial.copy()
             b = x[:, -1:]
             switched = t.zeros(len(idx), dtype=t.bool)
             for k in range(cfg["tokens"]):
@@ -44,6 +46,8 @@ def main():
                     if j < 2 and i != j:
                         continue
                     state = m.transformer(b, past_key_values=caches[i], use_cache=True)
+                    caches[i] = state.past_key_values
+                    assert caches[i][0][0].shape[-2] == length + k
                     logits.append(m.lm_head(state.last_hidden_state[:, -1]))
                 if j < 2:
                     scores = logits[0]
@@ -60,7 +64,8 @@ def main():
                     ]
                 )
             for cache in caches:
-                cache.crop(length - 1)
+                if hasattr(cache, "crop"):
+                    cache.crop(length - 1)
     assert list(map(fp, nets)) == expected
     np.savetxt("generated.csv", out.reshape(len(out), -1), fmt="%d", delimiter=",")
     table = [
