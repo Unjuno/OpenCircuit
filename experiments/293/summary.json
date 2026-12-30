@@ -1,0 +1,10 @@
+{
+  "route": true,
+  "unique": 26,
+  "rescue": 29,
+  "oracle": 51,
+  "scaled_pair_minus_intact95": [
+    0.07,
+    0.155
+  ]
+}
