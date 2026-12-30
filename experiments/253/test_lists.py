@@ -13,3 +13,14 @@ class Test(unittest.TestCase):
                     ast.literal_eval(y),
                     sorted(r) if op == "sort" else list(reversed(r)),
                 )
+
+
+class Routing(unittest.TestCase):
+    def test_no_test_labels(self):
+        from evaluate import np, predict, choose
+
+        y = np.zeros((3, 4))
+        y[2] = 99
+        p = predict(np.eye(3), y, [0, 1], [2])
+        np.testing.assert_equal(p, np.zeros((1, 4)))
+        np.testing.assert_equal(choose(np.array([[1, 1, 0, 1], [0, 0, 1, 0]])), [0, 2])
