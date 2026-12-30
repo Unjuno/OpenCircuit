@@ -9,3 +9,9 @@ four simultaneous lower bounds positive and a novel hit. Paired
 book bootstrap as in 145, seed 14601. Shared-sample diagnostic.
 Report how often the selected path changes. This tests sensitivity,
 not causal attribution of prior gains.
+
+Pre-test amendment. Validation selected 2 for every path, so
+coarse calibration cannot change decisions. Retain it as an
+identity check. For a separate exploratory sensitivity analysis
+minimize validation NLL on a geometric grid of 257 temperatures
+from 0.25 through 4. Use the same contrasts and success rule.
