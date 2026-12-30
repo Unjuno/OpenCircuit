@@ -153,3 +153,12 @@ scoring. No adjacent layer increase had a positive adjusted lower bound.
 145–149. Author-separated confidence failed the joint criterion.
 Fine calibration lost two hits. Neither pooling ten paths into
 70M nor mixing five across two sources beat the 14M-only bank.
+
+145–149. Gap selection trailed expanded scoring by one on other
+authors. Neither calibration nor adding a second donor resolved
+the gap. Mixed subsets did not outperform single-source banks.
+
+150–154. Free three-token EM tied at 2/192. First-token hits and
+NLL deteriorated vs 70M. No extra full hit even in the fixed-path
+union. The oracle loss reduction was not realized by a static
+learned mixture vs the equivalent intact-only control.

@@ -123,3 +123,13 @@
 - [147](experiments/147) Plurality and gap ablations
 - [148](experiments/148) Two-source routing into 70M
 - [149](experiments/149) Equal-width mixed subsets
+- [145](experiments/145) Top-two gap replication on separate authors
+- [146](experiments/146) Per-path temperature calibration
+- [147](experiments/147) Winner exclusion and plurality controls
+- [148](experiments/148) Scaling to two sources into 70M
+- [149](experiments/149) Width-matched donor diversity
+- [150](experiments/150) Vocabulary-wide free continuation
+- [151](experiments/151) Prefix and likelihood checks
+- [152](experiments/152) Matched five-way scoring
+- [153](experiments/153) Oracle loss by decision granularity
+- [154](experiments/154) Static probability mixture

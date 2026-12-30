@@ -360,3 +360,9 @@ selection versus 448 for the best donor and 467 for expanded
 scoring. Adjusted uncertainty included zero vs the best donor.
 [Two sources into 70M](experiments/148) and [equal path counts](experiments/149)
 did not establish a source diversity gain.
+
+[Separate-author replication](experiments/145) and [donor scaling](experiments/148)
+showed no joint superiority. On [free continuation](experiments/150),
+the gate and 70M each solved 2/192. [Matched five-way choices](experiments/152)
+were much easier. [Static response mixing](experiments/154)
+failed to beat a learned intact ensemble on held-out log loss.

@@ -374,3 +374,16 @@ No running writers. Four CPU cores, 16 GiB, phase 70 models.
 Run python verify.py then cat experiments/148/run.py.
 Next complete a candidate-free paired generation test with
 frozen checksums, adjusted intervals, damage and compute records.
+
+## Current checkpoint 145–154
+Pythia 14M/31M/70M frozen. Separate authors and donor scaling
+did not confirm gap superiority. Phase 150 free EM 2/192 tied
+70M with worse first hits and NLL. Phase 152 restricted sequence
+gap 119/192 vs 106 for 70M. Phase 154 learned intact blend led
+descriptively at 4.60439 nats/token vs 4.60467 expanded. No
+response advantage established. Retire .92 offsets on both 145
+and 141 works. All writers finished. Four CPU cores and 16 GiB.
+Run python verify.py then cat experiments/154/analysis.md.
+Next test longer natural contexts with frozen blends on unused
+positions. Require superiority over learned intact as well as
+donors and simple mixture. Preserve paired intervals and free EM.
