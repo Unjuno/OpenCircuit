@@ -1,0 +1,14 @@
+{
+  "frozen": [
+    "f46c4f8b2659b74c777fcb887c2bc4b99e5d60b0f63472c1049c2cf859c8c4a4",
+    "a55ab25a2a51fbd4ca0bc87c0dc9665d65e4fe7db24f5d9ed1a7775664f9d0c2"
+  ],
+  "updated": 0,
+  "check": [
+    10.64085865020752,
+    10.638379662105812
+  ],
+  "prefix": 1200,
+  "seconds": 30.253285727998446,
+  "peak_kib": 1858924
+}
