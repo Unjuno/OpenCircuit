@@ -6,7 +6,7 @@ from pathlib import Path
 def score(p, y):
     h = (p == y[:, None]).all(2)
     counts = h.sum(0)
-    names = "31 70 mean scaled31 scaled70 scaled_mean halved random".split()
+    names = "base instruct mean scaled_base scaled_instruct scaled_mean halved random".split()
     rows = [
         "arm,exact,first,rescue_vs_mean,harm_vs_mean,exclusive,slot0,slot1,slot2,slot3,slot_entropy_bits,repeated_triple"
     ]
@@ -44,10 +44,10 @@ def score(p, y):
         probs[name] = sum(comb(n, k) for k in range(wins, n + 1)) / 2**n
     exclusive = int((h[:, 5] & ~h[:, :3].any(1)).sum())
     passed = max(probs.values()) <= 0.05 / 7 and exclusive >= 2
-    seeds = h.reshape(10, 32, 8).mean(1)
+    seeds = h.reshape(10, 16, 8).mean(1)
     delta = seeds[:, 5] - seeds[:, 2]
     dispersion = dict(
-        hits_by_seed=(seeds * 32).astype(int).tolist(),
+        hits_by_seed=(seeds * 16).astype(int).tolist(),
         win_rate=float((delta > 0).mean()),
         mean=float(delta.mean()),
         median=float(np.median(delta)),
@@ -71,7 +71,7 @@ def main():
     env = json.loads(Path("environment.json").read_text())
     assert (
         env["frozen"]
-        == json.loads(Path("../70/environment.json").read_text())["frozen"][1:]
+        == json.loads(Path("../27/environment.json").read_text())["frozen"]
         and env["updated"] == 0
     )
     y = np.loadtxt("tables.csv", delimiter=",", dtype=int)[:, 26:]
