@@ -116,3 +116,6 @@ false-copy penalty also gave no simultaneous superiority.
 hit outside both donors and mixture across 84 valid and 84
 selected misleading prompts. The two cohorts share works.
 121. Transfer 37/72 vs score-copy 66/72 and no novel hit.
+
+122. Hard selection still left score-copy ahead 56 vs 31/72.
+No novel transfer hit. Output constraints differ.

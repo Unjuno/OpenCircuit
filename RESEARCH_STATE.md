@@ -306,3 +306,13 @@ growth. Use 4 CPU cores, 16 GiB and phase 27 files plus books117.
 Run python verify.py then cat experiments/122/hypothesis.md.
 Complete the harder replication with frozen hashes, intervals,
 both orders and an updated PR. No independent family claim.
+
+## Current checkpoint after 122
+
+Retire three-quarter windows as well. Hard display scoring led
+56/72 vs transfer 31 and mixture 32. The latter two allow arbitrary
+strings. No response-only win. All writers finished, frozen hashes
+checked. See NEXT_TASK.md for 123 on the same CPU and models.
+Run python verify.py then cat experiments/122/analysis.md.
+Complete a matched candidate test with adjusted paired intervals
+before deciding whether to learn a new selector.

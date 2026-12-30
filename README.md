@@ -326,3 +326,7 @@ test failed. These are constructed repetitions, not open reasoning.
 [Independent works](experiments/117/analysis.md) did not reproduce
 the earlier valid-copy advantage. See [penalty sensitivity](experiments/118)
 and the [matched donor switch](experiments/119) for controls.
+
+[Counterbalanced evidence](experiments/121) tests order effects
+against direct candidate scoring. [Phase 122](experiments/122)
+deliberately selects difficult alternatives for this control.

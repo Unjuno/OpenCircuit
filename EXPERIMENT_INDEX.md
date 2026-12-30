@@ -95,3 +95,4 @@
 - [119](experiments/119) Head response against intact donor switching
 - [120](experiments/120) Whole-path opportunity on two cohorts
 - [121](experiments/121) Counterbalanced conflicting evidence
+- [122](experiments/122) Counterbalanced best-of-four distractors
