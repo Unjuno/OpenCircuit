@@ -78,3 +78,6 @@
 - [102](experiments/102) Incremental response with shared context fallback
 - [103](experiments/103) Harm across false-cue plausibility extremes
 - [104](experiments/104) Matched cross-donor prose transfer
+- [105](experiments/105) Functional prose selection across authors
+- [106](experiments/106) Exhaustive screening stability
+- [107](experiments/107) Late head, attention and MLP granularity

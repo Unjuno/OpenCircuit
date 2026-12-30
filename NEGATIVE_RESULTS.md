@@ -95,3 +95,6 @@ both controls were exceeded in only three of ten reweighted scenarios.
 102 could not isolate incremental head gains over context routing.
 103 did not support greater damage among more plausible false cues.
 104 left recipient hits unchanged and trailed base and both output ensembles.
+
+105 did not beat intact base. Phase 106 failed selection stability.
+107 found significant fixed-scale MLP harm and no novel suffix hits.

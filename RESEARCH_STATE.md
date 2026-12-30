@@ -238,3 +238,15 @@ gain. Next use independent prose for functional selection and
 confirmation per NEXT_TASK.md. Local SmolLM2 base and Instruct
 in /tmp, four CPU threads. Run python verify.py. Require separate
 screen and held-out works, paired controls and frozen checksums.
+
+## Current checkpoint after 107
+
+All writers finished. Phase 105 used four screening and eight
+confirmation authors in /tmp/books105. Retire sampled windows and
+107 first eight midpoints. Selected head 268 tied base at 4/128
+suffixes, probability mixing reached six. Selection recurred in
+120/256 bootstraps. Larger layer 29 MLP response hurt base.
+No confirmed cross-donor gain. Best prose likelihood in 107 was
+intact base. Use four CPU cores, local phase 27 donors. Run python
+verify.py and follow NEXT_TASK.md. Require fresh windows, matched
+amplitude, clustered comparisons and tracked failure counts.

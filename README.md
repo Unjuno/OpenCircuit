@@ -299,3 +299,8 @@ superiority over unconditional mixing and rescued no misleading hits.
 [Matched context controls](experiments/102) left no clear incremental
 head advantage. [Base-to-Instruct transfer](experiments/104) produced
 no new complete prose suffixes beyond the two donors.
+
+[Prose selection](experiments/105) did not beat intact base on
+independent authors. [Resampling](experiments/106) showed unstable
+head choice. [Whole-layer components](experiments/107) changed
+scores more, with significant harm from the fixed-scale MLP response.
