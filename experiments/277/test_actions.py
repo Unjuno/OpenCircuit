@@ -15,3 +15,20 @@ class Split(unittest.TestCase):
 
         x = make()
         np.testing.assert_equal(match(x[:, :26]).reshape(10, 32, 4).sum(1), 8)
+
+    def test_no_reused_values(self):
+        a = np.vstack(
+            [
+                np.loadtxt(f"../{n}/tables.csv", delimiter=",", dtype=int)
+                for n in (268, 270, 271)
+            ]
+        )
+
+        def values(x):
+            return set(
+                map(tuple, x[:, :24].reshape(-1, 4, 6)[:, :, 2:5].reshape(-1, 12))
+            )
+
+        from generate import make
+
+        self.assertFalse(values(a) & values(make()))
