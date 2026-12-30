@@ -84,3 +84,6 @@
 - [108](experiments/108) Label-free response amplitude matching
 - [109](experiments/109) MLP transfer direction and softmax penalty
 - [110](experiments/110) Pre-intervention recipient features
+- [111](experiments/111) Intact donor feature ablation
+- [112](experiments/112) Greedy switching ceiling
+- [113](experiments/113) Multi-token candidate reachability
