@@ -284,3 +284,9 @@ amplification vs zero for base. This leaves generation gains unresolved.
 head amplification. A [matched copy diagnostic](experiments/95)
 found a positive likelihood interaction when the answer was
 already present in context. Exact matches changed from 70 to 72/96.
+
+[Misleading cues](experiments/96) reversed the head effect and
+increased distractor copies from 51 to 54 of 84. An [unlabeled
+plausibility gate](experiments/97) improved balanced likelihood
+but failed to recover a single exact misleading suffix. [Phase
+98](experiments/98) tests the frozen gate against selected distractors.

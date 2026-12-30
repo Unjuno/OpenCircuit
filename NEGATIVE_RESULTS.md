@@ -83,3 +83,7 @@ against 14m when both paths had access to order metadata.
 92 failed the scale-only contrast. Vocabulary likelihood gains
 alone do not establish new complete answers.
 Phase 94 failed all four natural continuation likelihood contrasts.
+
+96 found increased copying of misleading continuations. Phase 97
+achieved zero exact matches in the misleading condition despite
+a positive likelihood comparison across the balanced mixture.

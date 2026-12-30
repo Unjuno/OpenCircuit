@@ -69,3 +69,6 @@
 - [93](experiments/93) Equal-scale vocabulary likelihood
 - [94](experiments/94) Natural prose continuation
 - [95](experiments/95) Matched repeated-value control
+- [96](experiments/96) False-copy interference
+- [97](experiments/97) Visible-suffix plausibility gating
+- [98](experiments/98) Four-way distractor stress test
