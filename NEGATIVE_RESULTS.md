@@ -322,3 +322,5 @@ membership rule. 299 tied scaled 14M at much higher cost and
 harm AUC fell below .5. 300 showed exact solvability by a
 prompt-only copy routine. The fixed triple is a weak control
 on the shifted vocabulary.
+
+305–310. No confirmed calendar superiority, one numeric transplant loss, no Pythia-only numeric hit and inconclusive context extension (p=.145).

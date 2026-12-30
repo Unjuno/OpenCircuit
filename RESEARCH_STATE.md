@@ -645,3 +645,15 @@ and cat NEXT_TASK.md. Four cores, 16 GiB and phase 70/27 CPU
 files suffice. Require a new registered non-copying exploration,
 deterministic control and matched full-output evaluation before
 more fitting. No pending batches. Research goal remains active.
+
+## 310 · Numeric transfer
+
+301–310 closed, no pending batches. Calendar Q/O transplant tied
+the mean on five-name prompts (68/76). Numeric 306 best model
+Instruct 45/64, probability mean 47, transplant 43 and deterministic
+rule 64. No Pythia-only rescue. Extension failed the paired test.
+First units digit leads errors in all three step-three panels.
+H4 localized repair remains open. No cross-task winner. Use four
+CPU threads, 16 GiB, phase 27 cached models. Run python verify.py
+and cat NEXT_TASK.md. Require two exclusive hits at <=1 base loss
+on fresh starts to advance to fitting. Keep ongoing goal active.

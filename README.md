@@ -563,3 +563,12 @@ the router tied the cheaper scaled 14M at 58/500. The [task
 audit](experiments/300) found an exact hand-coded solution on
 all 2,100 prompts. These tests measure switching on repeated
 sequences, with no evidence of general reasoning gains.
+
+### Non-copying continuations (301–310)
+
+[Calendar head selection](experiments/303) yielded three exploratory
+rescues. [Held-out length transfer](experiments/305) tied probability
+averaging at 68/76. On [numeric progressions](experiments/306)
+the transplant scored 43/64 vs 45 intact and 47 averaged.
+[Pythia](experiments/308) added no exclusive answer. The
+[first error audit](experiments/310) motivates testing local repairs.
