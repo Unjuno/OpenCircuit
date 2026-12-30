@@ -1,0 +1,1 @@
+Phase 27 weights and the 311 archive required for python run.py here. Run python -m unittest and python evaluate.py. Saved blocks are switch then oracle per row. Use scratch for rebuilding. Scoring needs NumPy only.
