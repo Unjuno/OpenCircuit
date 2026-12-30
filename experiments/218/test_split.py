@@ -1,6 +1,6 @@
 import sys
 
-sys.path.insert(0, "../212")
+sys.path.insert(1, "../212")
 import json, unittest
 from pathlib import Path
 from dates import tables
