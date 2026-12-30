@@ -107,3 +107,7 @@ features. 112 found no reachable suffix with the two actions.
 Phase 114 matched list widths and still failed to demonstrate a union advantage over both controls.
 115 improved valid copy hits but increased false copies from 34 to 37.
 116 met the observed false-copy rule but failed superiority vs Instruct and mixture.
+
+117–118. The phase 116 valid gain failed on independent authors
+(33/48 vs Instruct 34). No misleading original recovered. A unit
+false-copy penalty also gave no simultaneous superiority.

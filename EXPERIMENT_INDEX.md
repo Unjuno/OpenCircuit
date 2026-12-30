@@ -90,3 +90,6 @@
 - [114](experiments/114) Matched realized candidate width
 - [115](experiments/115) Greedy response transfer under conflicting repetition
 - [116](experiments/116) Frozen cue gate before three-token decoding
+- [117](experiments/117) Independent authors and plausible distractors
+- [118](experiments/118) Cost sensitivity of false copies
+- [119](experiments/119) Head response against intact donor switching

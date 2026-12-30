@@ -322,3 +322,7 @@ valid copies over Instruct but increased false copying. On fresh
 windows a [frozen gate](experiments/116) retained 44 valid hits
 and reduced false copies from 32 to 28. The adjusted accuracy
 test failed. These are constructed repetitions, not open reasoning.
+
+[Independent works](experiments/117/analysis.md) did not reproduce
+the earlier valid-copy advantage. See [penalty sensitivity](experiments/118)
+and the [matched donor switch](experiments/119) for controls.
