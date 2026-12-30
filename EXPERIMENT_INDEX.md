@@ -205,3 +205,6 @@
 * [217](experiments/217) Frozen paired head confirmation
 * [218](experiments/218) Independent-family rescue bounds
 * [219](experiments/219) SmolLM2 head derivatives and format shift
+* [220](experiments/220) Cross-tokenizer conditional head amplification
+* [221](experiments/221) Paired key permutation replication
+* [222](experiments/222) Task-matched intervention value

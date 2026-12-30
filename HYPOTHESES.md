@@ -88,3 +88,7 @@ parser before attributing gains to state-specific risk prediction.
 H5. In 217 item-level exclusivity coexisted with negative aggregate
 interaction. Both operations were on one host. Cross-donor synergy
 remains unresolved.
+
+H2/H4. The phase 220 controller transfers a prompt property across
+vocabularies. Phase 222 finds no useful within-task event ranking.
+Test host state predictors before inferring functional complementarity.

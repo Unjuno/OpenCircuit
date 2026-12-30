@@ -502,3 +502,12 @@ examples warrants a matched comparison. No pending batches.
 Use four CPU cores and 16 GiB. Run python verify.py and cat
 NEXT_TASK.md. Require matched string-level outputs and measured
 exclusive headroom before new cross-family routing.
+
+218–222 complete. All jobs finished. 218 covers original tables.
+219 consumed 32 training and 48 validation tables on a new format.
+220 used 128 new tables, reused for 221–222. Parser led at 50.91%
+vs 49.35% cross-family and 47.01% intact. No unique donor gain.
+Strong structural AUC .950 failed to target within-task rescue.
+Checkpoints under /tmp, four cores and 16 GiB. Run python verify.py
+and cat NEXT_TASK.md. Require direct event prediction on fresh data
+before scaling. The long-term objective remains open.

@@ -434,3 +434,13 @@ missed by either single intervention and intact Pythia-14M. The
 locked gate failed to show a reliable advantage over one intervention.
 The [SmolLM2 feasibility probe](experiments/215) used different
 training tables and is excluded from these comparisons.
+
+[SmolLM2-135M](experiments/218) reached 91.84% balanced exact
+match on the same original tables as phase 217. Pythia routing
+could cover only 23 of 225 misses even with label-based selection.
+On a [different date format](experiments/220), a Pythia-14M
+prompt head controlled a SmolLM2 head. It reached 49.35% vs
+47.01% intact and 48.96% always intervening. Both adjusted
+intervals for improvement included zero. [Controls](experiments/221)
+support prompt discrimination. [Within-task analysis](experiments/222)
+found no reliable ability to target rescues.

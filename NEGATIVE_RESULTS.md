@@ -229,3 +229,7 @@ token flipped in training with no EM change. See 215/audit.json.
 218–219. Locked Pythia A pair covered 23/225 SmolLM2 misses,
 below 48 required. Doubling the selected SmolLM2 head on a
 separate format improved crossed EM but lost four lookup hits.
+
+220–222. Conditional amplification failed three registered tests.
+Ten K disruptions reduced structural discrimination, yet EM gain
+remained inconclusive. Task-matched targeting was negative.
