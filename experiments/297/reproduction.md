@@ -1,4 +1,4 @@
-From this folder use phase 70 files and 293–294 archives.
+From this folder use phase 70 files and 293 and 296 archives.
 Run in a scratch copy in order.
 
     export OPENBLAS_NUM_THREADS=1
