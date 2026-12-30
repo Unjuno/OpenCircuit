@@ -286,3 +286,12 @@
 * [298](experiments/298) Copy-rule ablation
 * [299](experiments/299) Lexical transfer of small gate
 * [300](experiments/300) Dataset overlap and deterministic control
+* [301](experiments/301) Non-copying calendar cycles
+* [302](experiments/302) SmolLM2 calendar controls
+* [303](experiments/303) Infinitesimal Q/O transfer
+* [304](experiments/304) Hard transfer vs local sensitivity
+* [305](experiments/305) Calendar length and separator transfer
+* [306](experiments/306) From calendars to numeric progression
+* [307](experiments/307) Numeric replication in Pythia
+* [308](experiments/308) Cross-tokenizer opportunity audit
+* [309](experiments/309) Matched prefix extension on step three
