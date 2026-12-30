@@ -1,15 +1,15 @@
-# 155 · Context length as a moderator
+# 164 · Change the response donor
 
     python verify.py
-    cat experiments/15{0,4}/{analysis.md,run.py}
-    cat experiments/154/choice.json
+    cat experiments/156/{run.py,fit.py}
+    cat experiments/163/analysis.md
 
-Use fresh .45 per twelfth targets on 141 books. Verify prior
-.37 distractors and following .53 boundaries before inference.
-Register paired 7 vs 32 token contexts ending at the same targets.
-Reuse frozen probability weights from 154 and the fixed gap rule.
-Compare response contribution beyond intact mixing by context,
-with matched losses, three-token EM and actual free rollouts.
-Budget CPU batches and cache. If the response remains unhelpful
-change circuit family before further score tuning. Continue the
-standing objective after PR sync.
+Register 31M attention responses into 70M with 32-channel head
+slices, eight heads per layer. Use one predeclared head per
+corresponding layer without tuning on test. Fit the same 200-step
+mixture on phase 150 reference prefixes. Compare on new .85
+positions in 134 works after explicit boundary checks against 134,
+158 and 162. Keep the 14M blend frozen, learned intact, simple
+mixture and donor controls. Compare NLL and three-token EM with
+book intervals. Record compute and donor checksums. No claims
+of independent training corpora. Keep the research goal active.

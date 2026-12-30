@@ -162,3 +162,15 @@ the gap. Mixed subsets did not outperform single-source banks.
 NLL deteriorated vs 70M. No extra full hit even in the fixed-path
 union. The oracle loss reduction was not realized by a static
 learned mixture vs the equivalent intact-only control.
+
+155–157. No adjusted joint context interaction or 32-token
+response advantage over the learned intact mixture. Large
+component weights can occur for identical 70M copies.
+
+158–162. NLL superiority on the short-context test did not
+translate to EM superiority. Replacing all five heads with
+neighbors gave no significant difference. An exploratory head 1
+nomination failed isolated validation at fresh positions.
+
+163. Restoring all five heads on the isolation sample did not
+replicate phase 158 superiority over learned intact mixing.

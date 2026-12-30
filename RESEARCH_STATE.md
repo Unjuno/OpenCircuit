@@ -387,3 +387,16 @@ Run python verify.py then cat experiments/154/analysis.md.
 Next test longer natural contexts with frozen blends on unused
 positions. Require superiority over learned intact as well as
 donors and simple mixture. Preserve paired intervals and free EM.
+
+## Current checkpoint after 163
+The 155 context test did not show greater incremental MLP value.
+Frozen 14M head responses into 70M passed short-context NLL tests
+on 158 (gain 0.00443 over learned intact) but missed EM and did
+not retain NLL superiority on 163 (+0.00075, interval crosses zero).
+No reliable improvement over learned intact mixing. On 163 the
+five-head mixture led NLL descriptively and solved only one prompt.
+Retire .45 on 141 works and .34 and .55 on 134 works. Training
+and test hashes passed. All writers finished. Four CPU cores,
+16 GiB and phase 70 checkpoints. Run python verify.py and inspect
+experiments/156/fit.py. Complete a donor-width contrast with
+independent fit, locked evaluation and matched controls next.

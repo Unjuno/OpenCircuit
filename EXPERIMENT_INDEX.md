@@ -133,3 +133,12 @@
 - [152](experiments/152) Matched five-way scoring
 - [153](experiments/153) Oracle loss by decision granularity
 - [154](experiments/154) Static probability mixture
+- [155](experiments/155) Paired seven and 32 token contexts
+- [156](experiments/156) Matched attention response fitting
+- [157](experiments/157) Fixed and refitted duplicate controls
+- [158](experiments/158) Locked short-context head replication
+- [159](experiments/159) Within-layer neighbor control
+- [160](experiments/160) Book sensitivity and exact sign flips
+- [161](experiments/161) Fixed-mass Shapley attribution
+- [162](experiments/162) Isolated first-layer head validation
+- [163](experiments/163) Matched five-head replay

@@ -366,3 +366,11 @@ showed no joint superiority. On [free continuation](experiments/150),
 the gate and 70M each solved 2/192. [Matched five-way choices](experiments/152)
 were much easier. [Static response mixing](experiments/154)
 failed to beat a learned intact ensemble on held-out log loss.
+
+[Paired context length](experiments/155) did not establish that
+longer prompts help MLP transfer. A [short-context attention blend](experiments/158)
+lowered NLL by 0.00443 nats/token against learned intact mixing
+on 288 items. It missed the three-token EM criterion. See the
+[neighbor](experiments/159), [attribution](experiments/161)
+and [isolated replication](experiments/162) before interpreting
+this effect as specific to a head.
