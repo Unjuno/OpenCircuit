@@ -211,3 +211,10 @@ tables but failed after a changed arrow. Mean-logit shifts only
 partially recovered performance. Neither full nor sliced 70M
 controllers established superiority over 14M routing. No new hits
 beyond the parser in 204 or 207.
+
+## 209–212
+Preserving rotary coordinates while disrupting key pairing broke
+task discrimination but did not establish a reliable EM advantage
+for intact pairing. Within-task targeting was weak. The locked
+two-score event gate failed both comparisons with individual
+triggers. Full branch information alone led C to abstain.

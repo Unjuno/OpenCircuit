@@ -479,3 +479,13 @@ and matched the reference decisions. The 14M slice led there.
 All model batches finished. Use four CPU cores and 16 GiB. Run
 python verify.py then cat NEXT_TASK.md. Require rotary-preserving
 controls and new evaluation tables before attribution claims.
+
+209–213 supersede the preceding next steps. Disruption reduced task
+AUC but did not isolate EM benefit. Phase 211 fitted rescue and harm
+on 480 tables, calibrated on 160 and selected A on 160. The fresh
+480 tables of 212 are now consumed, including full controls in 213.
+A at 28.99% beat both donors and averaging but failed to establish
+superiority to either trigger. Parser 30.07% remains strongest deployable
+control on these tables. Frozen checks passed. No incomplete batches.
+Use the same CPU budget. Run python verify.py and cat NEXT_TASK.md.
+Require independent tests against refitted controls before attribution.

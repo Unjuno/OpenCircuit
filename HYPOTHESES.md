@@ -79,3 +79,8 @@ completion is useful. H5 is not established by self ablation.
 decision position. 203 limits format generalization. 204 and
 207 support transfer of a decision signal but leave H5 open.
 208 indicates dependence on key ordering in a reused sample.
+
+H4 remains task-dependent. In 209–212, routing between tasks
+explained gains even with weak ranking within a task. Test a
+controller against task-matched random gates and an explicit
+parser before attributing gains to state-specific risk prediction.

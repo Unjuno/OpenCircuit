@@ -196,3 +196,6 @@
 
 * [209](experiments/209) Rotary-preserving controls
 * [210](experiments/210) Within-task intervention effects
+* [211](experiments/211) Separate rescue and harm fitting
+* [212](experiments/212) Frozen policy confirmation
+* [213](experiments/213) Full-model greedy controls

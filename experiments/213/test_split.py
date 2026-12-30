@@ -1,5 +1,6 @@
 import sys
-sys.path.insert(0,"../212")
+
+sys.path.insert(0, "../212")
 import json, unittest
 from pathlib import Path
 from dates import tables
@@ -12,3 +13,11 @@ class Split(unittest.TestCase):
         self.assertEqual(len(prompts), len(set(prompts)))
         for g in data["event_test"]:
             self.assertEqual([y in q for q, y in g], [True, False, False, False])
+
+    def test_weight(self):
+        import numpy as np
+        from evaluate_helpers import balanced
+
+        np.testing.assert_allclose(
+            balanced(np.array([1, 0, 0, 0, 0, 1, 1, 1])), [0.5, 0.5]
+        )

@@ -419,3 +419,9 @@ mixture without establishing superiority over local routing.
 [One isolated QK head](experiments/207) reproduced its own
 full-width signals exactly. See [permuted controls](experiments/208).
 These findings are limited to synthetic tables and a single family.
+
+[Locked event routing](experiments/212) reached 28.99% balanced
+exact match on 480 new date tables. [Full controls](experiments/213)
+reused those tables and scored 26.84% for Pythia-14M, 17.64% for
+70M and 23.16% for probability averaging. The parser reached
+30.07%. A unique contribution from the larger model remains unclear.
