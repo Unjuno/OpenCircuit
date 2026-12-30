@@ -140,3 +140,12 @@ Joint substitution lost one vs additive. Pythia offered genuine
 candidate opportunities but neither locked ranking evaluation
 established superiority. The replicated net gain of six also
 failed to separate from two matched random policies.
+
+139–140. Uniform action on the original gate's chosen questions
+scored 129.5 expected hits against 130 for the gate. Changed-only
+refitting reached 128. Neither procedure established superiority.
+
+141–143. Neither comparison family passed. The learned gate scored
+481/768 vs 480.8 expected for uniform action on the same questions.
+Expanded scoring did not establish superiority over learned intact
+scoring. No adjacent layer increase had a positive adjusted lower bound.

@@ -349,3 +349,16 @@ positions. No free generation or cross-task claim. All writers
 finished. Four CPU cores, 16 GiB, phase 11 donors and 137 books.
 Run python verify.py then cat experiments/138/analysis.md.
 Complete a fresh matched disagreement test and update PR 1.
+
+## Current checkpoint after 144
+Frozen Pythia 14M and 31M. Phase 139 gate 130/192 vs 125 donor.
+Phase 141 five-way ranking on 768 new cues across 16 reused books
+gave 492 confidence, 489 expanded scorer, 481 gate and 471 donor.
+No confirmed gate advantage or sustained layer gains. Confidence
+is descriptive leader and needs prospective replication. Exact
+cue overlap with six prior splits was zero. Retire .12, .24,
+.37, .53, .67 and .81 offsets. All inference writers finished.
+Four CPU cores and 16 GiB suffice. Run python verify.py then
+cat experiments/141/evaluate.py. Next complete the locked
+confidence test on separate works, record paired uncertainty and
+update PR 1. No generation or frontier claim.

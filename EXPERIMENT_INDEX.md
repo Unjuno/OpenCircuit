@@ -112,3 +112,9 @@
 - [136](experiments/136) Pooled rescue and harm regression
 - [137](experiments/137) Locked gate replication
 - [138](experiments/138) Matched random intervention controls
+- [139](experiments/139) Frozen gate against prospective disagreement controls
+- [140](experiments/140) Changed-action training ablation
+- [141](experiments/141) Four-window replication and confidence heuristic
+- [142](experiments/142) Learned intact and expanded scorers
+- [143](experiments/143) Exact subset scaling
+- [144](experiments/144) Seven-token cue overlap audit

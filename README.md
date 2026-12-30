@@ -347,3 +347,10 @@ reached [128/192](experiments/137) vs 122 for the best donor on
 five-way ranking. Adjusted intervals included zero and [matched
 random actions](experiments/138) left the value of learned selection
 unresolved. All response paths execute before routing.
+
+[Prospective controls](experiments/139) and a [768-item test](experiments/141)
+did not establish learned routing superiority. Top-two gap selection
+reached 492 hits descriptively, [linear response scoring](experiments/142)
+489, learned routing 481 and the best donor 471. See [subset effects](experiments/143)
+and [cue overlap](experiments/144). These are five-way rankings
+after all response paths execute.

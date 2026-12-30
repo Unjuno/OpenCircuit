@@ -1,15 +1,14 @@
-# Phase 139 · Is learning needed on changed actions?
+# 145 · Test confidence on separate works
 
     python verify.py
-    cat experiments/13{6,7,8}/analysis.md
-    cat experiments/137/{run.py,router.py}
+    cat experiments/141/{hypothesis.md,evaluate.py}
+    cat experiments/142/evaluate.py
+    ls /tmp/books94 /tmp/books105 /tmp/books117
 
-Register fresh phase 137 positions (i + .81)/12, checking all
-boundaries against prior .37 groups. Freeze the phase 136 gate.
-Compare with a uniform changed-action policy on every eligible
-question and an expected count-matched policy with a rate frozen
-from validation. Use exact expected accuracy and paired book
-intervals against these, both donors, mixture and layer 2.
-Separate gains from question choice and action choice. If no
-advantage, test changed-only training with independent validation.
-Keep the research objective active after sync.
+Find public domain works outside 134–144, pin byte hashes and check
+author and cue overlap. Register top-two gap selection unchanged.
+Compare against both Pythia donors, token mixture, 136 gate, 142
+linear scorer and the same confidence rule restricted to intact
+outputs. Require new hits and paired book bounds. Report rescue,
+damage and passes. If unavailable use disjoint positions with an
+explicit limitation. Preserve the standing goal after PR sync.
