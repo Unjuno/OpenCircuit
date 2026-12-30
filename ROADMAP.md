@@ -45,3 +45,7 @@ adding more heads. Use disjoint tasks and families for replication.
 
 Separate head selection from generic attention gain and calibrate
 against a distribution of random head sets before adding donors.
+
+After 282 test whether a label-free decision can exploit differing
+head-set strengths. Compare post-generation selection with pre-action
+policies and charge their respective costs.

@@ -1,12 +1,12 @@
-Run python verify.py then tail -8 scripts/check_research.sh | bash -e.
-Register 274 before scoring. Return only to Pythia 268 exploration
-tables. Replay the 269 scaled mixture and test 20 random pairs of
-heads per model (independent seeds, same layer counts as selected),
-plus all-head scaling with matched total excess gain. Require a
-higher exact score than all 20 draws and the uniform arm. Report
-ties, paired effects, per-slot sensitivity and inference cost.
-Cache per draw. If passed, confirm on fresh tables with changed
-separators and an untouched seed range. If failed, check downstream
-output margins and descriptor redundancy. Avoid tuning on 270,
-271, 273 or any previous held-out panel. Preserve the 81 unused
-four-element sets. Use frozen phase 70 CPU checkpoints.
+Run python verify.py and tail -9 scripts/check_research.sh | bash -e.
+Register 283 on 268 exploration tables only. Measure the scale-four
+attention and matched arms missing from 280. Replay the margin arm.
+Estimate oracle headroom across these three and intact mean, with
+exact hits, damage and complementary answers by slot. If at least
+eight oracle hits remain over best static, evaluate label-free
+post-generation selection using sequence confidence or agreement.
+Include a task-slot baseline. Separate pre-action routing from
+post-generation costs. Never fit or select on 270, 271, 273,
+277–279 or 281. For independent confirmation change record count
+and hold out new seed blocks before scoring. Keep 81 distinct
+four-element sets reserved. Use phase 70 CPU files.

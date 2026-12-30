@@ -259,3 +259,12 @@
 * [271](experiments/271) Disjoint vocabulary shift
 * [272](experiments/272) SmolLM2 attention selection
 * [273](experiments/273) SmolLM2 replication
+* [274](experiments/274) Within-layer randomization
+* [275](experiments/275) Per-head causal margin response
+* [276](experiments/276) Margin-selected free generation
+* [277](experiments/277) Delimiter shift confirmation
+* [278](experiments/278) Cyclic record positions
+* [279](experiments/279) One-token boundary counterfactual
+* [280](experiments/280) Amplitude and routing ceiling
+* [281](experiments/281) Fourfold amplification confirmation
+* [282](experiments/282) Amplified donor union decomposition

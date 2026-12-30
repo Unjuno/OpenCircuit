@@ -297,3 +297,13 @@ but missed the adjusted threshold vs the amplified 70M donor.
 273 found no new complete answers absent from both intact
 models and their mixture. Random scaling exceeded the selected
 mixture by three. Cross-family replication failed.
+
+274 selected heads lost to one matched draw. 275 found both
+attention ranks failed to identify the highest margin responses.
+278 failed position robustness against scaled 31M. Adding a
+newline (279) hurt second-slot accuracy and gave no overall gain.
+280 had only five additional oracle hits beyond static scaling.
+
+281 tied attention selection at 267 and missed superiority against
+the matched draw. 282 showed 12 fewer hits than the post hoc
+amplified donor union. See 278 for position sensitivity at 1.5.

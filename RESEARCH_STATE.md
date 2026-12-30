@@ -606,3 +606,16 @@ fitting or pending jobs. Next run python verify.py and cat
 NEXT_TASK.md. Phase 274 needs 4 CPU cores, 16 GiB and phase 70
 files. Complete the matched controls and archive all draws before
 further scaling. Research goal remains active.
+
+## Through 282
+Strongest observed Pythia retrieval actions tie at 267/320 on
+281 (four records, three generated words, 10 seeds). Uniform
+probability averaging after factor-four head scaling gained
+140 vs intact mean. Ranking superiority failed. Oracle choice
+of an amplified donor reached 279, unavailable at inference.
+H5 and independent-family transfer remain unresolved. The
+stronger scaled single explains much of the gain. All held-out
+panels closed. Run python verify.py then cat NEXT_TASK.md.
+Four CPU cores and 16 GiB with phase 70 files suffice. Require
+a registered multi-action ceiling and paired controls before
+investing in new routing fits. No pending batches. Goal active.

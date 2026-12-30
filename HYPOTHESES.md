@@ -139,3 +139,9 @@ whether both projection types are needed together.
 descriptor (H2) in fixed-layout retrieval. The mixture combines
 outputs after internal head scaling. No conditional intervention
 or cross-model hidden computation has been shown in these runs.
+
+275–277 support causal margin response as a descriptor within
+a retrieval template. Label-dependent selection used only the
+128 exploration tables. Shared positions and incomplete recovery
+under rotation limit transfer claims. 280 tested static controls
+before fitting H4 predictors and found little oracle headroom.

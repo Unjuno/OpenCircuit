@@ -531,3 +531,12 @@ failed the adjusted comparison with scaled 70M. The method
 [did not replicate in SmolLM2](experiments/273) (73/160 vs
 72 mean and 76 random). These are fixed-schema outputs, with
 no transfer of hidden states between models.
+
+### What stronger head scaling changes
+On [320 new retrieval tables](experiments/281), quadrupling two
+attention heads per frozen Pythia donor and averaging probabilities
+reached 267 exact three-token outputs vs 127 intact mean and 244
+strongest scaled single. Attention and margin rankings tied.
+[Only eight](experiments/282) of the 267 were absent from both
+amplified singles. The oracle union reached 279. Earlier [rotation
+tests](experiments/278) at 1.5 showed sensitivity to record order.
