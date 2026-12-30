@@ -198,3 +198,9 @@ layer 2 failed against base on new windows despite one novel hit.
 establish novel net EM. Cross-family pooling failed on separate
 books. Convergence worsened held-out NLL against the finite fit
 in 187, and removing one development book moved 28% of the mass.
+
+189–198. Trimmed prose gains did not support expansion. Date
+transposition failed on unseen fields. Head 6 self ablation on
+visible fields improved EM in 198 but query tracking remained
+limited. The 195 transfer to 70M failed. The 196 two-hit group
+criterion also failed and remains a limitation.

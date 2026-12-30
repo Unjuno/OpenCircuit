@@ -456,3 +456,13 @@ intact on both. Phase 187 had no novel full hit over controls.
 remain open. All batches saved. Run python verify.py and cat
 NEXT_TASK.md. Require excluded-book diagnostics before enlarging
 the bank. No evidence here for frontier-scale extrapolation.
+
+## Checkpoint 198
+Pythia 14M head 6 masked only on the third output is the leading
+local intervention on visible crossed dates. Fresh 480 tables,
+1440 queries, 109 vs 23 intact greedy matches. Only four groups
+reached two hits. No verified integrated gain. Cross-model transfer
+failed in 195. All batches saved. Use four CPU cores, 16 GiB and
+phase 70 checkpoints. Run python verify.py then cat NEXT_TASK.md.
+Require paired lookup harm and transposition rescue measurements
+before learning a gate. Keep the 198 tables out of selection.

@@ -403,3 +403,10 @@ match differences. A [cross-family bridge](experiments/183) connects
 Pythia 14M to SmolLM2 base. Neither [finite](experiments/185) nor
 [converged](experiments/187) response mixtures established a gain
 over base. [Book sensitivity](experiments/188) documents instability.
+
+On [480 fresh date tables](experiments/198), suppressing Pythia
+14M head 6 at the final answer position increased three-token
+greedy matches from 23 to 109 of 1440. Only four tables yielded
+two or more correct responses. This is a single-model ablation.
+[Transferring its response to 70M](experiments/195) produced
+zero exact matches in that separate trial.

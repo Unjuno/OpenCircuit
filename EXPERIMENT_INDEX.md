@@ -171,3 +171,14 @@
 * [186](experiments/186) Simplex optimality audit
 * [187](experiments/187) Converged mixture comparison
 * [188](experiments/188) Book influence and excluded-book losses
+
+* [189](experiments/189) Token-level concentration and trimming
+* [190](experiments/190) Date transposition screen
+* [191](experiments/191) Paired support, visibility and order
+* [192](experiments/192) Field-switching ceilings
+* [193](experiments/193) Distractor exchange versus sham
+* [194](experiments/194) Final-position head screen
+* [195](experiments/195) Reserved date identity test
+* [196](experiments/196) Greedy query counterfactuals
+* [197](experiments/197) Conditional assignment diagnostic
+* [198](experiments/198) Fresh table confirmation

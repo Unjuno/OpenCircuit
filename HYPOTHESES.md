@@ -69,3 +69,8 @@ against frozen incumbents. No inference about frontier scaling.
 H5 remains open. Phase 87 found 77 query answers absent from both
 donors and mean. Fixed self only modifies one donor. This does
 not establish constructive interactions between distinct models.
+
+193 and 198 support a narrow interference hypothesis for 14M at
+the final date field. The trigger is still hand-specified. H4
+requires label-free detection and preservation where same-row
+completion is useful. H5 is not established by self ablation.
