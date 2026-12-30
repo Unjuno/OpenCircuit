@@ -1,0 +1,5 @@
+panel,n,duplicate_multisets,training_targets,training_cues,training_vocab_overlap,rule_hits,abstain
+293,200,0,200,200,32,200,0
+295,400,0,0,86,32,400,0
+297,1000,0,1,174,32,1000,0
+299,500,0,0,0,0,500,0
