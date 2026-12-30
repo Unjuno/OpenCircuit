@@ -106,3 +106,4 @@ features. 112 found no reachable suffix with the two actions.
 113 failed both list coverage criteria. The union averaged 5.21 distinct tokens.
 Phase 114 matched list widths and still failed to demonstrate a union advantage over both controls.
 115 improved valid copy hits but increased false copies from 34 to 37.
+116 met the observed false-copy rule but failed superiority vs Instruct and mixture.

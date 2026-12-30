@@ -315,3 +315,10 @@ gain prediction. [Even oracle switching](experiments/112) could
 not reach a complete suffix in that sample. On fresh windows,
 [merging top-four lists](experiments/113) added eight covered
 tokens but no complete suffix over base top four.
+
+[Matching list widths](experiments/114) did not establish donor
+complementarity. [Free transfer](experiments/115) gained four
+valid copies over Instruct but increased false copying. On fresh
+windows a [frozen gate](experiments/116) retained 44 valid hits
+and reduced false copies from 32 to 28. The adjusted accuracy
+test failed. These are constructed repetitions, not open reasoning.

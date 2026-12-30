@@ -274,3 +274,15 @@ is an upper bound only. No confirmed capability gain. CPU four
 threads, phase 27 SmolLM2 donors, no GPU required. Run python
 verify.py and follow NEXT_TASK.md. Require matched realized list
 sizes, causal rollout checks and exact counts.
+
+## Current checkpoint after 116
+
+All inference writers finished. Retire 114 five-eighths and 115–116
+seven-eighths windows. Equal-width union tied mixture 24/120. In
+115 free transfer gained four valid hits vs Instruct but increased
+false copies. Phase 116 frozen gate tied transfer on valid hits
+44/56 and reduced false copies to 28/56. It failed strict accuracy
+superiority over Instruct and mixture. No misleading recovery.
+Four CPU threads, phase 27 frozen SmolLM2 pair. Run python verify.py.
+Next require independent works, the same frozen gate, matched
+controls and explicit reporting of both benefits and harms.
