@@ -252,3 +252,7 @@ parallel attention exchange tied the strongest checkpoint on
 training data. The label-aware union of shuffled arms was
 larger than the union of natural ones. Do not credit donor
 transfer based solely on altered or exclusive outputs.
+
+236–238. Training selection failed to generalize reliably. Instruct
+joint gain vs intact included zero. Transfer to base was negative
+and ten independent prompt blocks yielded five gains and five losses.

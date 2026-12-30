@@ -536,3 +536,12 @@ Four CPU cores, 16 GiB, local frozen SmolLM2. No unfinished jobs.
 Run python verify.py then cat NEXT_TASK.md. Require held-out
 benefit beyond both single actions before claiming synergy.
 The long-term goal remains active.
+
+232–238 complete. Instruct led intact donors on addition. Attention
+exchange tied it on training. Eight-head tens scaling gained six
+on 320 new pairs but failed the six-control test. Replaying on base
+lost one. Across ten new blocks the change was −5/160. All splits
+through 238 consumed. No unfinished batches. No validated arithmetic
+gain. Use four CPU cores, 16 GiB and the two phase 27 checkpoints.
+Run python verify.py then cat NEXT_TASK.md. Require prompt-stable
+rescue before investing in new conditional routing. Goal remains open.

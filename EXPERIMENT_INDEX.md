@@ -221,3 +221,6 @@
 * [233](experiments/233) Parallel cross-checkpoint residuals
 * [234](experiments/234) Carry-specific rescue ceilings
 * [235](experiments/235) Instruct joint head screen
+* [236](experiments/236) Held-out arithmetic comparison
+* [237](experiments/237) Fixed rule transfer to base
+* [238](experiments/238) Ten independent demonstration blocks

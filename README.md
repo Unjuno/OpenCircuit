@@ -471,3 +471,11 @@ with inconclusive adjusted intervals. [Automatic selection](experiments/230)
 lost four net answers on 128 separate validation queries.
 [A derivative audit](experiments/231) found that full suppression
 overshot the local loss improvement on training data.
+
+[Addition controls](experiments/233) found no benefit over Instruct
+from mixing attention outputs with the base checkpoint. Selecting
+eight heads on 96 prompts raised training hits from 37 to 50.
+On [320 unseen pairs](experiments/236) the gain shrank to six
+hits, with 32 rescues and 26 losses. Random heads gained four.
+[Rule transfer](experiments/237) lost one hit on base and
+[ten new blocks](experiments/238) improved only half the time.

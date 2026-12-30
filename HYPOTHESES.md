@@ -106,3 +106,8 @@ themselves demonstrate interaction between different donors.
 H2/H3. The 231 gradient was locally accurate but failed as a
 predictor of full ablation value. Joint action screening must
 measure complete greedy outputs and interaction separately.
+
+H5. A positive aggregate interaction in 232 yielded zero exclusive
+hits. H4/H6 remain unresolved. Selected eight-head changes caused
+substantial harm, and their advantage over random heads in 236
+was uncertain. Related checkpoints did not ensure rule transfer.

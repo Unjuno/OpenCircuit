@@ -1,17 +1,17 @@
-# 232 · Test two-position interactions on addition
+# 239 · Separate demonstration effects from operand effects
 
     python verify.py
     cd experiments
-    mkdir -p 232
-    cat 230/addition.py 231/analysis.md 230/run.py
-    ls /tmp/SmolLM2-135M
+    mkdir -p 239
+    cat 238/addition.py 238/analysis.md 235/run.py
+    ls /tmp/SmolLM2-135M-Instruct
 
-Register a 2 × 2 train-only screen. Compare intact, half strength
-at layer 20 head 8 on tens, double layer 23 head 0 on units,
-and both. Use 230 training rows with independent greedy histories.
-Require joint EM above both singles and intact, positive interaction
-and at least one exclusive answer. Check carry harms. Only after
-passing confirm on new unordered pairs disjoint from 229 and all
-230 prompts. If failed, move from single-head scaling to a
-multi-head residual intervention with controls on a different
-public checkpoint. Do not optimize on used validation sets.
+Register a training diagnostic with the first 16 plain and 16 carry
+pairs from 230 train crossed with all ten demonstration sets of 238.
+Keep the frozen 235 action. Compare intact and joint under identical
+inputs. Report rescue sign stability by operand, harm, coverage and
+between-block variation with paired resampling of both axes. This
+reuses prompts, so no confirmation claim. If rescues switch with
+demonstrations, prioritize pre-action context features. If stable,
+test a task-general descriptor on disjoint operands. Preserve unused
+unordered pairs by excluding 229, 230, 236 and every 238 example.
