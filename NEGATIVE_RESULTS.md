@@ -289,3 +289,11 @@ effects differed.
 264 failed the grouped five-comparison gate. Import added one hit
 vs scaling alone. 265 found no complete reversal group across
 all 90 multisets and gains concentrated in a few digit strata.
+
+266–267 found zero stable changed-target rescues vs both controls
+after example substitution. 271 improved over probability mean
+but missed the adjusted threshold vs the amplified 70M donor.
+
+273 found no new complete answers absent from both intact
+models and their mixture. Random scaling exceeded the selected
+mixture by three. Cross-family replication failed.

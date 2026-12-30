@@ -134,3 +134,8 @@ selection failed joint superiority on untouched quadruples.
 a related checkpoint. Four new changed targets on exploration
 do not establish generalization. Factorial ablation in 263 tests
 whether both projection types are needed together.
+
+268–271 support testing attention contrast as a functional
+descriptor (H2) in fixed-layout retrieval. The mixture combines
+outputs after internal head scaling. No conditional intervention
+or cross-model hidden computation has been shown in these runs.

@@ -251,3 +251,11 @@
 * [263](experiments/263) Projection interaction
 * [264](experiments/264) Final disjoint projection confirmation
 * [265](experiments/265) Exhaustive repeated-digit audit
+* [266](experiments/266) Demonstration substitution
+* [267](experiments/267) Stable import rescues
+* [268](experiments/268) Repeated-prefix attention descriptors
+* [269](experiments/269) Pythia causal screen
+* [270](experiments/270) Ten-seed table confirmation
+* [271](experiments/271) Disjoint vocabulary shift
+* [272](experiments/272) SmolLM2 attention selection
+* [273](experiments/273) SmolLM2 replication

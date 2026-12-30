@@ -520,3 +520,14 @@ query and output slices inside scaled SmolLM2 base reached
 base alone. The five-comparison criterion failed. Across the
 [finite domain](experiments/265), only 34/360 answers requiring
 an actual change were correct. No general sorting claim follows.
+
+### Three-token retrieval from four-record tables
+[Prompt attention](experiments/268) selected two heads per
+frozen Pythia donor. Scaling them by 1.5 during decoding and
+averaging probabilities gave [173/320 exact answers](experiments/270)
+vs 128 for averaging alone and 92 for the stronger intact donor.
+The seven-way confirmation passed. [New words](experiments/271)
+failed the adjusted comparison with scaled 70M. The method
+[did not replicate in SmolLM2](experiments/273) (73/160 vs
+72 mean and 76 random). These are fixed-schema outputs, with
+no transfer of hidden states between models.

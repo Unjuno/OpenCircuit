@@ -42,3 +42,6 @@ larger banks. Require a pre-generation alternative to full rollout.
 
 After 265 test prompt dependence of projection effects before
 adding more heads. Use disjoint tasks and families for replication.
+
+Separate head selection from generic attention gain and calibrate
+against a distribution of random head sets before adding donors.

@@ -593,3 +593,16 @@ Run python verify.py then cat NEXT_TASK.md. Phase 266 requires
 a paired demonstration comparison, frozen fingerprints, full
 EM and digit-conditioned effects. Use 4 CPU cores, 16 GiB
 and phase 27 checkpoints. No pending batches. Goal active.
+
+## Through 273
+Example substitution erased the repeated-digit import advantage.
+Best confirmed method on one fixed retrieval schema is Pythia
+31M and 70M amplified probability mean, heads selected by prompt
+attention contrast in 268. On 10 seeds of 32 unseen tables each,
+173 exact three-token answers vs mean 128 and intact 70M 92.
+Vocabulary shift missed the scaled-single comparison. SmolLM2
+replication failed. No general circuit integration claim. No
+fitting or pending jobs. Next run python verify.py and cat
+NEXT_TASK.md. Phase 274 needs 4 CPU cores, 16 GiB and phase 70
+files. Complete the matched controls and archive all draws before
+further scaling. Research goal remains active.
