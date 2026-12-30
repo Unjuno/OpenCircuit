@@ -39,7 +39,7 @@ def report():
     out = dict(
         selected=choice,
         legacy_choice=summarize(legacy.mean(0), pairs)[1],
-        max_single_difference=float(np.max(abs(x[:,:,:3]-legacy[:,:,:3]))),
+        max_single_difference=float(np.max(abs(x[:, :, :3] - legacy[:, :, :3]))),
         passes=bool(gains.max() > 0),
         rms_gain_spearman=spearmanr(m[:, 5], gains).statistic,
     )
