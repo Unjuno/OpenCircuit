@@ -39,3 +39,6 @@ tables for each new intervention and a separate natural-text test.
 
 After 258 isolate length shift from within-length error before
 larger banks. Require a pre-generation alternative to full rollout.
+
+After 265 test prompt dependence of projection effects before
+adding more heads. Use disjoint tasks and families for replication.

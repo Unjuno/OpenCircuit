@@ -244,3 +244,10 @@
 * [256](experiments/256) Post-generation routing
 * [257](experiments/257) Locked length transfer with two scaled donors
 * [258](experiments/258) Task-only and opportunity audit
+* [259](experiments/259) Repeated-digit transfer
+* [260](experiments/260) Three-permutation consistency
+* [261](experiments/261) Query and output import
+* [262](experiments/262) Disjoint multiset validation
+* [263](experiments/263) Projection interaction
+* [264](experiments/264) Final disjoint projection confirmation
+* [265](experiments/265) Exhaustive repeated-digit audit

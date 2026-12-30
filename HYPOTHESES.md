@@ -129,3 +129,8 @@ H5 remains open because this intervention touches one donor.
 254–258 support testing position-specific actions further but
 do not establish H5. Same-lineage scale transfer and post-generation
 selection failed joint superiority on untouched quadruples.
+
+261 tests H1 with actual query and output projection slices from
+a related checkpoint. Four new changed targets on exploration
+do not establish generalization. Factorial ablation in 263 tests
+whether both projection types are needed together.

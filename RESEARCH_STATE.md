@@ -579,3 +579,17 @@ four cores and 16 GiB. Run python verify.py then cat NEXT_TASK.md.
 259 must isolate within-length transfer with untouched multiset
 groups, paired controls, frozen checksums and full answer metrics.
 Independent families and scaling remain unresolved. Goal active.
+
+## Through 265
+Frozen 254 scales plus 15 unique Instruct Q/O head slices in
+SmolLM2 base reached 63/180 on final repeated-digit triples,
+ahead of original base 54, probability mean 49 and scaled base
+62 by count. Superiority failed grouped testing. Current simplest
+competitive action is scaled base. No verified cross-model winner.
+Task used nine greedy tokens for sort and reversal, disjoint
+30-group exploration, validation and final partitions. All
+repeated-digit groups consumed. 265 shows narrow digit coverage.
+Run python verify.py then cat NEXT_TASK.md. Phase 266 requires
+a paired demonstration comparison, frozen fingerprints, full
+EM and digit-conditioned effects. Use 4 CPU cores, 16 GiB
+and phase 27 checkpoints. No pending batches. Goal active.

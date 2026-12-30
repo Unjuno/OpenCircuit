@@ -277,3 +277,15 @@ the static intervention on 96 training rows.
 
 257–258 missed the superiority gate. Base ranking reversed after
 scaling. Learned tied task-only and missed six scaled-only hits.
+
+259–260 failed common transfer. Only 11/120 changed targets
+were covered by the five-way oracle. No multiset had all three
+permutations covered for either operation.
+
+263 found zero aggregate interaction. Query import alone matched
+joint total accuracy on exploration groups. Changed and identity
+effects differed.
+
+264 failed the grouped five-comparison gate. Import added one hit
+vs scaling alone. 265 found no complete reversal group across
+all 90 multisets and gains concentrated in a few digit strata.

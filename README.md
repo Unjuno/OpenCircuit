@@ -512,3 +512,11 @@ raised training hits to 42 and 45 of 96. [Cross-fitted routing](experiments/256)
 reached 55 on those same selection rows. [Fresh evaluation](experiments/257)
 gave 11/128 vs base 12 and probability mean 8. Only two of eight
 [scaled-only opportunities](experiments/258) were recovered.
+
+### Frozen projection import on repeated digits
+On [180 untouched prompts](experiments/264), using Instruct
+query and output slices inside scaled SmolLM2 base reached
+63 exact answers vs 54 base, 49 probability mean and 62 scaled
+base alone. The five-comparison criterion failed. Across the
+[finite domain](experiments/265), only 34/360 answers requiring
+an actual change were correct. No general sorting claim follows.
