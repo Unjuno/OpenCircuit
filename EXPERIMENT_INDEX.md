@@ -210,3 +210,5 @@
 * [222](experiments/222) Task-matched intervention value
 * [223](experiments/223) Direct rescue and harm models on SmolLM2
 * [224](experiments/224) First versus final digit factorial
+* [225](experiments/225) Held-out last-only confirmation
+* [226](experiments/226) Full donors and simple ensemble controls

@@ -252,3 +252,5 @@ python scripts/retrieval_cost.py
 (cd experiments/222 && python -m unittest && python evaluate.py)
 (cd experiments/223 && OMP_NUM_THREADS=1 python -m unittest && python evaluate.py)
 (cd experiments/224 && python -m unittest && python evaluate.py)
+(cd experiments/225 && python -m unittest && python evaluate.py)
+(cd experiments/226 && python -m unittest && python evaluate.py)
