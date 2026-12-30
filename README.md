@@ -275,3 +275,7 @@ gain under candidate ranking than unrestricted greedy matching.
 reversed the preferred scoring rule. [SmolLM2 head amplification](experiments/90)
 improved log probability conditional on three candidates. Vocabulary
 likelihood is evaluated independently in [92](experiments/92).
+
+[Matched scaling](experiments/93) improved SmolLM2 target likelihood
+at both fixed multipliers. Paired greedy hits remained 2/256 under
+amplification vs zero for base. This leaves generation gains unresolved.

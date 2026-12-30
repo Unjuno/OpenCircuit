@@ -174,3 +174,18 @@ and both familiar formats. Running on three CPU threads, local
 /tmp/SmolLM2-135M and /tmp/14/tokenizer.json. Run tail /tmp/log85.
 Completion requires 32 batches, hash check, three adjusted contrasts,
 analysis, recount and PR update. See NEXT_TASK.md. Goal remains active.
+
+## Current checkpoint after 93
+
+All runs through 93 completed. Retire all evaluation seeds through
+9302. No active writers. Pythia self gains depended on ranking
+(86). Order-aware scoring beat confidence switching descriptively
+(91). Calibrated overrides added only one query (88). SmolLM2 head
+168 improved conditional likelihood in 90. Scale alone beat unscaled
+self in 92. At equal scales in 93 self improved token log probability
+by 0.199 and 0.180 nats on 64 matched tables but solved only 2/256
+pairs. Best observed phase 93 likelihood was scaled self. No established
+cross-family ability gain, no new donor training. Tests and recounts
+85–93 passed. CPU four threads, RAM 16 GiB, local /tmp/SmolLM2-135M.
+Next run python verify.py then follow NEXT_TASK.md. Require fresh
+prose, matched multipliers, adjacent control and clustered intervals.
