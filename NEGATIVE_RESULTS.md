@@ -87,3 +87,6 @@ Phase 94 failed all four natural continuation likelihood contrasts.
 96 found increased copying of misleading continuations. Phase 97
 achieved zero exact matches in the misleading condition despite
 a positive likelihood comparison across the balanced mixture.
+
+99 rescued one misleading case but lost twelve valid ones. In 100
+both controls were exceeded in only three of ten reweighted scenarios.

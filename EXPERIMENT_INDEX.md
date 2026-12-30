@@ -72,3 +72,6 @@
 - [96](experiments/96) False-copy interference
 - [97](experiments/97) Visible-suffix plausibility gating
 - [98](experiments/98) Four-way distractor stress test
+- [99](experiments/99) Prefix removal control
+- [100](experiments/100) Sensitivity to cue prevalence
+- [101](experiments/101) Conditional probability mixing
