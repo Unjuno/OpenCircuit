@@ -16,3 +16,7 @@ eight-book bootstrap, 20,000 draws seed 11501, Bonferroni 95% over
 four gains. For controls use equivalent causal exact-match scoring
 along both references. Verify transfer rollout against both indicators.
 No training. Valid cues expose answers, misleading cues do not.
+
+Pre-run amendment. Use the three tokens immediately preceding the
+cue as bridge to avoid exposing future prose after the target.
+Require separation from earlier windows including this bridge.
