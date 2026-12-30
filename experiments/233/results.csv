@@ -1,0 +1,16 @@
+action,correct,plain,carry,exclusive,rescue_vs_base,lost_vs_base
+base,8,7,1,0,0,0
+instruct,37,26,11,0,29,0
+average,31,26,5,0,23,0
+host0_L10,8,7,1,0,0,0
+host0_L10_perm,7,6,1,0,0,1
+host0_L20,10,9,1,0,2,0
+host0_L20_perm,8,8,0,0,3,3
+host0_L25,8,7,1,0,0,0
+host0_L25_perm,7,7,0,0,0,1
+host1_L10,37,26,11,1,29,0
+host1_L10_perm,37,26,11,4,29,0
+host1_L20,34,25,9,4,26,0
+host1_L20_perm,21,19,2,6,16,3
+host1_L25,36,26,10,0,28,0
+host1_L25_perm,36,27,9,1,28,0
