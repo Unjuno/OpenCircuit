@@ -250,3 +250,15 @@ No confirmed cross-donor gain. Best prose likelihood in 107 was
 intact base. Use four CPU cores, local phase 27 donors. Run python
 verify.py and follow NEXT_TASK.md. Require fresh windows, matched
 amplitude, clustered comparisons and tracked failure counts.
+
+## Current checkpoint after 110
+
+All writers complete. Retire 108 remaining midpoints, 109 quarter
+positions and 110 three-quarter positions in /tmp/books105. Matched
+amplitude mitigated MLP damage but added no hits. The tenth step
+failed superiority. A four-coefficient gate fitted on 180 tokens
+selected 48/360 positions on eight other books, six hits in 120,
+unchanged from intact base. Best mean likelihood in 110 remained
+base. Four CPU cores, frozen phase 27 SmolLM2 donors. Run python
+verify.py and follow NEXT_TASK.md. Next require incremental predictive
+power beyond base uncertainty, disjoint windows and explicit costs.

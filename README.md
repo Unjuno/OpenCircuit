@@ -304,3 +304,8 @@ no new complete prose suffixes beyond the two donors.
 independent authors. [Resampling](experiments/106) showed unstable
 head choice. [Whole-layer components](experiments/107) changed
 scores more, with significant harm from the fixed-scale MLP response.
+
+[Amplitude matching](experiments/108) mitigated MLP transfer damage
+without beating base. [Directional analysis](experiments/109) found
+an uncertain slope and a large finite-step penalty. A [recipient-only
+gate](experiments/110) changed no complete suffix hit.
