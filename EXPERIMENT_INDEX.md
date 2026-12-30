@@ -208,3 +208,4 @@
 * [220](experiments/220) Cross-tokenizer conditional head amplification
 * [221](experiments/221) Paired key permutation replication
 * [222](experiments/222) Task-matched intervention value
+* [223](experiments/223) Direct rescue and harm models on SmolLM2

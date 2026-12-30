@@ -92,3 +92,8 @@ remains unresolved.
 H2/H4. The phase 220 controller transfers a prompt property across
 vocabularies. Phase 222 finds no useful within-task event ranking.
 Test host state predictors before inferring functional complementarity.
+
+H4. In 223 direct event supervision with 512 training prompts did
+not establish sufficient state discrimination. The phase 220
+structural gate led these validation controls. This is a small-sample
+screen with no new independent confirmation.

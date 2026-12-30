@@ -233,3 +233,7 @@ separate format improved crossed EM but lost four lookup hits.
 220–222. Conditional amplification failed three registered tests.
 Ten K disruptions reduced structural discrimination, yet EM gain
 remained inconclusive. Task-matched targeting was negative.
+
+223. The combined event predictor missed the always-on baseline
+in validation. Pre-action harm AUC was only .525. Do not promote
+an alternative from the same validation split.
