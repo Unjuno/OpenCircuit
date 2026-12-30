@@ -397,3 +397,9 @@ oracle ceiling. The [learned gate](experiments/179) reproduced the
 same two test hits as base versus five for equal averaging. A
 [reflected MLP](experiments/181) gained one novel hit and lost one
 base hit on separate passages. See [direction controls](experiments/180).
+
+[Matched perturbations](experiments/182) gave inconclusive exact
+match differences. A [cross-family bridge](experiments/183) connects
+Pythia 14M to SmolLM2 base. Neither [finite](experiments/185) nor
+[converged](experiments/187) response mixtures established a gain
+over base. [Book sensitivity](experiments/188) documents instability.

@@ -445,3 +445,14 @@ and lost one base hit. No net gain. No pending model writers.
 Four CPU cores and 16 GiB suffice. Run python verify.py and
 cat NEXT_TASK.md. Require matched perturbation controls before
 attributing new hits to transferable direction.
+
+## Checkpoint 188
+Frozen SmolLM2 base and Pythia 14M, ByteLevel vocabulary overlap.
+Use four CPU cores and 16 GiB. The 192-item 184 training screen
+did not generalize. Retire .49 on 134 works (288 items) and .78
+on 167 works (192 items) under SmolLM2. Base led NLL or tied
+intact on both. Phase 187 had no novel full hit over controls.
+188 detected weight instability. Cause and native donor comparison
+remain open. All batches saved. Run python verify.py and cat
+NEXT_TASK.md. Require excluded-book diagnostics before enlarging
+the bank. No evidence here for frontier-scale extrapolation.

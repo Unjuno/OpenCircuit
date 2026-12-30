@@ -193,3 +193,8 @@ switching between intact and shifted blend added zero exact hits.
 177–181. Increased development oracle coverage did not yield
 test gains under a calibrated post-execution gate. Reflected
 layer 2 failed against base on new windows despite one novel hit.
+
+182–188. Directional improvement against matched noise did not
+establish novel net EM. Cross-family pooling failed on separate
+books. Convergence worsened held-out NLL against the finite fit
+in 187, and removing one development book moved 28% of the mass.

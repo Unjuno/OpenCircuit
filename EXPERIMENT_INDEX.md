@@ -163,3 +163,11 @@
 * [179](experiments/179) Calibrated disagreement gate
 * [180](experiments/180) Matched oracle direction test
 * [181](experiments/181) Locked reflection versus temperature
+
+* [182](experiments/182) Ten matched channel permutations
+* [183](experiments/183) SmolLM2 and Pythia vocabulary bridge
+* [184](experiments/184) Cross-family signed probability pools
+* [185](experiments/185) Locked finite-step mixture test
+* [186](experiments/186) Simplex optimality audit
+* [187](experiments/187) Converged mixture comparison
+* [188](experiments/188) Book influence and excluded-book losses
