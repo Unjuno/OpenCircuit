@@ -330,3 +330,5 @@ on the shifted vocabulary.
 313–315. No exclusive joint digit or lexical switch success. Rejecting repeated forms selectively tied the best intact path.
 
 316. Instruct gained two vs the four required on the original lexical panel.
+
+318–321. No lexical superiority over base. Thirteen-path ceiling tied base and reversed output added just one new case. No held-out verb evaluation.

@@ -584,3 +584,15 @@ tied base. These are output controls using related checkpoints.
 No evidence of a new internal capability follows from the ties.
 
 [Rotating the demonstrations](experiments/316) rescued two Instruct cases, below the registered threshold.
+
+### Head specificity and routing limits (317–320)
+
+[Local sensitivity](experiments/317) selected eight Instruct
+heads for one-step attenuation. [Exact pairs](experiments/318)
+rose from 23 to 28 of 40 vs 30 for base and 28 for averaging.
+[Ten disjoint controls](experiments/319) scored 21–25. Even
+[perfect retrospective routing](experiments/320) across 13
+paths reached only 30 with zero exclusive hits. Same discovery
+lemmas throughout. The 34 reserved verbs remain unused.
+
+[Reversing field order](experiments/321) added just one pair beyond the original intact and mean union. The reversed switch scored 28 vs the original base at 30.

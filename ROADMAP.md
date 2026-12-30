@@ -63,3 +63,5 @@ After 310 prioritize localized recovery before scaling the bank. Require full-ou
 313. Test both arithmetic transitions separately and jointly before fitting.
 
 After 316 test single-host causal suppression before selecting another donor. Reserve 34 unused verbs.
+
+After 321, investigate factual relations with independently scored multi-field answers. Require exclusive coverage against both intact and mean before fitting.

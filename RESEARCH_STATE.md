@@ -679,3 +679,15 @@ No pending batches. Four CPU cores, 16 GiB and phase 27 files.
 Run python verify.py and cat NEXT_TASK.md. Require two exclusive
 gains and superiority vs base and mean before confirmation.
 Goal active.
+
+## 321 · Local specificity without new coverage
+
+317–319 gradient-selected attenuation 28/40 vs disjoint
+controls 21–25, original base 30, probability mean 28.
+320 post-hoc ceiling 30. 321 reversed factorization added
+one new pair only. No qualifying router. No training updates.
+Original order base 30, rotated base 31 on reused discovery.
+34 verbs unused. H4, H5 and general scaling open. No jobs
+pending. Four CPU cores, 16 GiB, phase 27 cached checkpoints.
+Run python verify.py and cat NEXT_TASK.md. Next screen needs
+two exclusive and positive net before fitting. Goal active.

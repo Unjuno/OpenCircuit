@@ -166,3 +166,5 @@ two paths cannot exceed their oracle union by construction.
 312. H5 remains unresolved. Two exclusive strings under donor switching did not yield superiority.
 
 313–315. H5 lacks support for conditional token switching. A one-count arithmetic interaction spans zero. Repetition can be appropriate for English participles.
+
+317–321. H2 local gradients identified a stronger in-sample perturbation than ten disjoint controls. H4 remains open. H5 has no exclusive attenuation hits. H6 local oracle saturates after four paths, without a general scale inference.

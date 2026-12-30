@@ -302,3 +302,8 @@
 * [314](experiments/314) Independent lexical screen
 * [315](experiments/315) Repetition as a functional failure
 * [316](experiments/316) Demonstration order sensitivity
+* [317](experiments/317) Local sensitivity of generated participles
+* [318](experiments/318) One-decision attenuation
+* [319](experiments/319) Disjoint layer controls
+* [320](experiments/320) Does any routing policy over the attenuation bank have room?
+* [321](experiments/321) Generate participles before past forms
