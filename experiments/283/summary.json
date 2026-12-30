@@ -1,0 +1,11 @@
+{
+  "oracle": 117,
+  "gap": 8,
+  "route": true,
+  "oracle_by_slot": [
+    25,
+    30,
+    31,
+    31
+  ]
+}
