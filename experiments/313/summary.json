@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "interaction": 1,
+  "ci95_interaction_rate": [
+    -0.08571428571428572,
+    0.14285714285714285
+  ],
+  "joint_only": 0
+}
