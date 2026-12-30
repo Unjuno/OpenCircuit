@@ -74,3 +74,7 @@ not establish all-comparator superiority.
 
 Phase 87 fixed self added 53 pairs beyond the retrospective
 donor-plus-mean query oracle but missed 140 of its successes.
+
+85 failed adjusted accuracy superiority. 86 failed unrestricted
+generalization. 88 switched only three times. 89 failed superiority
+against 14m when both paths had access to order metadata.

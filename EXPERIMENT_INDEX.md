@@ -62,3 +62,7 @@
 - [86](experiments/86) Decoding interaction under matched prompts
 - [87](experiments/87) Oracle recombination decomposition
 - [88](experiments/88) Calibrated rescue and harm overrides
+- [89](experiments/89) Suffix ranking vs copying
+- [90](experiments/90) SmolLM2 conditional likelihood
+- [91](experiments/91) Confidence switching without order metadata
+- [92](experiments/92) SmolLM2 vocabulary likelihood

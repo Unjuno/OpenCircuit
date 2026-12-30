@@ -267,3 +267,11 @@ an answer absent from both donors and mean. Self missed 140 pairs
 recoverable by selecting among those three alternatives with access
 to answers. The [follow-up policy](experiments/88) learns rescue
 and harm on separate development tables.
+
+[Matched decoding](experiments/86) found a larger Pythia response
+gain under candidate ranking than unrestricted greedy matching.
+[SmolLM2](experiments/85) did not establish accuracy superiority.
+[Calibrated overrides](experiments/88) rescued one query. [Order](experiments/89)
+reversed the preferred scoring rule. [SmolLM2 head amplification](experiments/90)
+improved log probability conditional on three candidates. Vocabulary
+likelihood is evaluated independently in [92](experiments/92).
