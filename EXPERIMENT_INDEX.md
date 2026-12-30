@@ -81,3 +81,5 @@
 - [105](experiments/105) Functional prose selection across authors
 - [106](experiments/106) Exhaustive screening stability
 - [107](experiments/107) Late head, attention and MLP granularity
+- [108](experiments/108) Label-free response amplitude matching
+- [109](experiments/109) MLP transfer direction and softmax penalty

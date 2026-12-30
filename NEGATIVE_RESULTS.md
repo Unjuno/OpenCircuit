@@ -98,3 +98,4 @@ both controls were exceeded in only three of ten reweighted scenarios.
 
 105 did not beat intact base. Phase 106 failed selection stability.
 107 found significant fixed-scale MLP harm and no novel suffix hits.
+108 mitigated MLP damage without establishing superiority over the intact recipient.
