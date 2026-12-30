@@ -19,7 +19,7 @@ methods = ["donor", "mask5", "mask6", "mask7"]
 
 
 def train():
-    a, b = [Tokenizer.from_file(f"/tmp/{i}/tokenizer.json") for i in [14]]
+    a, b = [Tokenizer.from_file(f"/tmp/{i}/tokenizer.json") for i in [14, 70]]
     assert a.get_vocab(False) == b.get_vocab(False)
     rows = []
     for q, answer in dates(cfg["seed"]):
