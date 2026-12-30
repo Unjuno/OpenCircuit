@@ -1,0 +1,16 @@
+{
+  "hits": [
+    27,
+    27,
+    31
+  ],
+  "base_only": 8,
+  "instruct_only": 8,
+  "oracle": 35,
+  "average_only": 4,
+  "oracle_gain_ci": [
+    -0.03125,
+    0.11458333333333333
+  ],
+  "route": true
+}
