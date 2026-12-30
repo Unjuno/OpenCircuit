@@ -1,0 +1,5 @@
+policy,taken,hits,rescue,harm
+never,0,176,0,0
+always,320,157,9,28
+higher,38,168,4,12
+inverse,28,164,2,14
