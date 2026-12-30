@@ -218,3 +218,6 @@ task discrimination but did not establish a reliable EM advantage
 for intact pairing. Within-task targeting was weak. The locked
 two-score event gate failed both comparisons with individual
 triggers. Full branch information alone led C to abstain.
+
+214 failed the joint attribution test. The adjusted interval
+against a refitted local gate includes zero and the parser wins.

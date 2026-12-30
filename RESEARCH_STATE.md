@@ -489,3 +489,8 @@ superiority to either trigger. Parser 30.07% remains strongest deployable
 control on these tables. Frozen checks passed. No incomplete batches.
 Use the same CPU budget. Run python verify.py and cat NEXT_TASK.md.
 Require independent tests against refitted controls before attribution.
+
+Phase 214 is complete. Another 480 tables consumed. Matched refits
+failed joint attribution against local. Parser led at 28.30%.
+No jobs pending. Next run python verify.py then cat NEXT_TASK.md.
+Require a change in month outputs before investing in further gates.
