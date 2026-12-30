@@ -89,3 +89,4 @@
 - [113](experiments/113) Multi-token candidate reachability
 - [114](experiments/114) Matched realized candidate width
 - [115](experiments/115) Greedy response transfer under conflicting repetition
+- [116](experiments/116) Frozen cue gate before three-token decoding

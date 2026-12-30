@@ -105,3 +105,4 @@ both controls were exceeded in only three of ten reweighted scenarios.
 features. 112 found no reachable suffix with the two actions.
 113 failed both list coverage criteria. The union averaged 5.21 distinct tokens.
 Phase 114 matched list widths and still failed to demonstrate a union advantage over both controls.
+115 improved valid copy hits but increased false copies from 34 to 37.
