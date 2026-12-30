@@ -1,0 +1,7 @@
+{
+  "seconds": 11.705371176998597,
+  "peak_kib": 812648,
+  "donor_updates": 0,
+  "frozen": "810f018e42059c7ba5951bc92d90b39b0c091cd581c8013d1e510cab5a5215bf",
+  "torch": "2.16.0+cpu"
+}
