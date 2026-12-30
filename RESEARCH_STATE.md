@@ -466,3 +466,16 @@ failed in 195. All batches saved. Use four CPU cores, 16 GiB and
 phase 70 checkpoints. Run python verify.py then cat NEXT_TASK.md.
 Require paired lookup harm and transposition rescue measurements
 before learning a gate. Keep the 198 tables out of selection.
+
+## Checkpoint 208
+Fixed-format paired lookup and crossed dates. Local 14M prompt
+gate passed 202. The 70M prompt gate on 14M led learned policies
+in 204 (30.21% balanced EM on 1280 queries) but its lead over
+the local trigger was inconclusive and the parser reached 30.26%.
+The 203 format shift broke gating. 205 did not fully recover it.
+207 isolated a 91264-scalar QK controller for a 48-token alphabet
+and matched the reference decisions. The 14M slice led there.
+208 reused those outputs. No independent-family gain established.
+All model batches finished. Use four CPU cores and 16 GiB. Run
+python verify.py then cat NEXT_TASK.md. Require rotary-preserving
+controls and new evaluation tables before attribution claims.

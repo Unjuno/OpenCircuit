@@ -74,3 +74,8 @@ not establish constructive interactions between distinct models.
 the final date field. The trigger is still hand-specified. H4
 requires label-free detection and preservation where same-row
 completion is useful. H5 is not established by self ablation.
+
+202 supports H4 locally under structural supervision and fixed
+decision position. 203 limits format generalization. 204 and
+207 support transfer of a decision signal but leave H5 open.
+208 indicates dependence on key ordering in a reused sample.

@@ -204,3 +204,10 @@ transposition failed on unseen fields. Head 6 self ablation on
 visible fields improved EM in 198 but query tracking remained
 limited. The 195 transfer to 70M failed. The 196 two-hit group
 criterion also failed and remains a limitation.
+
+199–208. Universal suppression damaged lookup. The first learned
+gate selected abstention. Prompt attention passed on fixed-format
+tables but failed after a changed arrow. Mean-logit shifts only
+partially recovered performance. Neither full nor sliced 70M
+controllers established superiority over 14M routing. No new hits
+beyond the parser in 204 or 207.

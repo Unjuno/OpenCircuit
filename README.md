@@ -410,3 +410,12 @@ greedy matches from 23 to 109 of 1440. Only four tables yielded
 two or more correct responses. This is a single-model ablation.
 [Transferring its response to 70M](experiments/195) produced
 zero exact matches in that separate trial.
+
+[Prompt attention routing](experiments/202) improved balanced
+three-token EM on lookup and recombined dates, but [changing
+the arrow](experiments/203) broke the threshold. A [70M trigger
+on 14M](experiments/204) beat both intact models and the equal
+mixture without establishing superiority over local routing.
+[One isolated QK head](experiments/207) reproduced its own
+full-width signals exactly. See [permuted controls](experiments/208).
+These findings are limited to synthetic tables and a single family.

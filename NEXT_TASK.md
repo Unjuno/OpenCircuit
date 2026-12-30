@@ -1,17 +1,15 @@
-# 199 · Distinguish harmful copying from useful lookup
+# 209 · Separate learned pairing from rotary effects
 
     python verify.py
-    cat experiments/198/analysis.md
-    cat experiments/198/run.py
+    cat experiments/208/analysis.md
+    cat experiments/207/slice_head.py
 
-Register fresh paired tables. For each day compare the original
-demonstrated month against the three crossed months. Measure free
-generation with and without final head 6 masking. Report rescue,
-harm, exact match, and equal-weight task averages. Verify that
-suppression helps crossed cases without damaging demonstrated
-ones before recommending universal use. If it damages lookup,
-learn a small trigger from pre-intervention internal states on
-development tables only. Use disjoint calibration, validation
-and final tables. Include a rule-based lookup control, an intact
-donor ensemble and a matched random head. Preserve 198 and 195
-as retired data. Continue after PR 1 updates.
+Register matched controls for the isolated 70M head. Keep rotary
+channels unchanged and permute only nonrotary K dimensions.
+Use the same permutation on both nonrotary Q and K as a positive
+invariance test. Compare ten seeds and refit each classifier on
+199 development splits, then freeze before fresh tables after 207.
+Require numerically matched joint permutations, paired intervals
+vs disrupted controls, 14M local gate and parser outcomes. Record
+harm, rescue, AUC, dense cost and frozen checksums. Do not optimize
+on 202–205 or 207. Keep the ongoing research and PR active.

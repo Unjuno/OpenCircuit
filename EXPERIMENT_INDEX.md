@@ -182,3 +182,14 @@
 * [196](experiments/196) Greedy query counterfactuals
 * [197](experiments/197) Conditional assignment diagnostic
 * [198](experiments/198) Fresh table confirmation
+
+* [199](experiments/199) Lookup harm and crossed-date rescue
+* [200](experiments/200) Pre-projection gate failure
+* [201](experiments/201) Prompt attention classifiers
+* [202](experiments/202) Live conditional intervention
+* [203](experiments/203) Format sensitivity
+* [204](experiments/204) Cross-model controller confirmation
+* [205](experiments/205) Label-free format offsets
+* [206](experiments/206) Single-head screening
+* [207](experiments/207) Isolated query and key projections
+* [208](experiments/208) Key permutation falsification
