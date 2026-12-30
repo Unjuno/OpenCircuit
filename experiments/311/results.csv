@@ -1,0 +1,7 @@
+arm,exact,rescue,harm,exclusive,changed_at_three
+base,7,0,0,0,0
+full,5,0,2,0,1
+local,7,0,0,0,1
+random,6,0,1,0,2
+instruct,13,9,3,2,21
+mean,11,7,3,0,17
