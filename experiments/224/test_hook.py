@@ -1,0 +1,11 @@
+from run import hook_at, t
+import unittest
+
+
+class Test(unittest.TestCase):
+    def test_first_head(self):
+        x = t.ones(2, 1, 576)
+        y = hook_at(2)(None, (x,))[0]
+        self.assertEqual(y.sum(), 1280)
+        self.assertTrue((y[:, :, :64] == 2).all())
+        self.assertTrue((x == 1).all())
