@@ -540,3 +540,15 @@ strongest scaled single. Attention and margin rankings tied.
 [Only eight](experiments/282) of the 267 were absent from both
 amplified singles. The oracle union reached 279. Earlier [rotation
 tests](experiments/278) at 1.5 showed sensitivity to record order.
+
+### More records and a third donor
+On [400 fresh five-record tables](experiments/286), the
+three-head union mixture scored 343 vs 149 intact mean and
+308 best amplified single. Averaging the head multipliers
+scored 346, so the full superiority criterion failed.
+[Only eight](experiments/287) union hits were absent from both
+amplified singles. A third donor failed the exploration gate.
+On [240 separate four-record tables](experiments/291), raising
+the selected multiplier from 1.5 to 4 reduced Pythia 14M hits
+from 155 to 74 but improved 31M from 135 to 178 and 70M from
+96 to 171. This comparison does not isolate model size.

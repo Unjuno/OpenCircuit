@@ -268,3 +268,12 @@
 * [280](experiments/280) Amplitude and routing ceiling
 * [281](experiments/281) Fourfold amplification confirmation
 * [282](experiments/282) Amplified donor union decomposition
+* [283](experiments/283) Four-path complementarity
+* [284](experiments/284) Confidence and agreement selection
+* [285](experiments/285) Equal-gain composition
+* [286](experiments/286) Five-record confirmation
+* [287](experiments/287) Longer-context attribution
+* [288](experiments/288) Small donor selection
+* [289](experiments/289) Marginal third donor
+* [290](experiments/290) Small donor amplitude grid
+* [291](experiments/291) Independent dose contrasts

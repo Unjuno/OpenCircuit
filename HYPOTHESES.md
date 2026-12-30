@@ -145,3 +145,8 @@ a retrieval template. Label-dependent selection used only the
 128 exploration tables. Shared positions and incomplete recovery
 under rotation limit transfer claims. 280 tested static controls
 before fitting H4 predictors and found little oracle headroom.
+
+283–291 limit H4–H6. Successful additions require calibration
+per donor. The 291 sign reversal concerns fixed head sets, not
+a universal width law. The third donor has no confirmed marginal
+benefit. Probability mixtures still leave oracle opportunities.

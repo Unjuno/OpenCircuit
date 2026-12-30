@@ -49,3 +49,7 @@ against a distribution of random head sets before adding donors.
 After 282 test whether a label-free decision can exploit differing
 head-set strengths. Compare post-generation selection with pre-action
 policies and charge their respective costs.
+
+After 291 separate the quality of each donor from how the system
+uses it. Test predicted intervention utility before adding a third
+path. Require no-action controls and charge all executed paths.

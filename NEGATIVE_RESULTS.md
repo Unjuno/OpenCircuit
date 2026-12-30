@@ -307,3 +307,8 @@ newline (279) hurt second-slot accuracy and gave no overall gain.
 281 tied attention selection at 267 and missed superiority against
 the matched draw. 282 showed 12 fewer hits than the post hoc
 amplified donor union. See 278 for position sensitivity at 1.5.
+
+284 confidence captured all eight available rescues but lost nine.
+286 did not beat attention or multiplier averaging. 287 lost eight
+net vs the scaled donor oracle. 289–290 failed third-donor expansion
+even with smaller gains. 291 shows a harmful scale transfer to 14M.

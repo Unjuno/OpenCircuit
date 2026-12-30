@@ -619,3 +619,16 @@ panels closed. Run python verify.py then cat NEXT_TASK.md.
 Four CPU cores and 16 GiB with phase 70 files suffice. Require
 a registered multi-action ceiling and paired controls before
 investing in new routing fits. No pending batches. Goal active.
+
+## Through 291
+Pythia scale calibration replicated on ten independent four-record
+seed blocks in 291. A factor of 1.5 beat four on 14M, with the
+opposite sign on 31M and 70M. Five-record union reached 343/400
+vs 149 intact mean, but multiplier averaging scored 346 and
+the original superiority gate failed. No uniquely best method.
+The third donor failed exploration. Conditional adoption, donor
+independence and broader tasks remain unresolved. No pending
+batches. Use four CPU cores, 16 GiB and phase 70 checkpoints.
+Run python verify.py then cat NEXT_TASK.md. Complete a 14M
+opportunity audit before any fit. Do not tune on closed panels.
+The overarching goal remains active.
