@@ -1,0 +1,17 @@
+format,policy,lookup,cross,balanced,taken
+original,intact,76,9,0.246875,0
+original,frozen,76,22,0.2604166666666667,390
+original,adjusted,76,22,0.2604166666666667,390
+original,parser,76,26,0.26458333333333334,480
+arrow,intact,59,7,0.19166666666666665,0
+arrow,frozen,30,24,0.11875,640
+arrow,adjusted,58,21,0.203125,394
+arrow,parser,59,24,0.209375,480
+separators,intact,86,4,0.27291666666666664,0
+separators,frozen,76,31,0.26979166666666665,507
+separators,adjusted,86,24,0.29375,394
+separators,parser,86,31,0.30104166666666665,480
+both,intact,63,3,0.19999999999999998,0
+both,frozen,28,37,0.12604166666666666,640
+both,adjusted,59,30,0.215625,406
+both,parser,63,37,0.23541666666666666,480
