@@ -203,3 +203,5 @@
 * [215](experiments/215) Signed head screen and SmolLM2 feasibility
 * [216](experiments/216) Paired head screen
 * [217](experiments/217) Frozen paired head confirmation
+* [218](experiments/218) Independent-family rescue bounds
+* [219](experiments/219) SmolLM2 head derivatives and format shift

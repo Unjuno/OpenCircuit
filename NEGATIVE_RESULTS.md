@@ -225,3 +225,7 @@ against a refitted local gate includes zero and the parser wins.
 215–217. No single replacement passed. The pair failed confirmation
 against mask A, parser mask and lookup noninferiority. One cached
 token flipped in training with no EM change. See 215/audit.json.
+
+218–219. Locked Pythia A pair covered 23/225 SmolLM2 misses,
+below 48 required. Doubling the selected SmolLM2 head on a
+separate format improved crossed EM but lost four lookup hits.
