@@ -148,3 +148,8 @@
 - [167](experiments/167) Free rollout and simple averaging control
 - [168](experiments/168) Source-specific fixed coefficient audit
 - [169](experiments/169) Intact temperature mixture control
+
+* [170](experiments/170) Single-ranked pair and additive control
+* [171](experiments/171) Ten-pair selection with precision replay
+* [172](experiments/172) Locked joint selection on separate windows
+* [173](experiments/173) Rank transfer across books

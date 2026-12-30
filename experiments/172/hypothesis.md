@@ -1,6 +1,6 @@
 # Joint internal perturbation versus logit addition
 Freeze the phase 171 joint training winner (13,23).
-position compare half the 14M logit effect of removing both heads
+At each last position compare half the 14M logit effect of removing both heads
 simultaneously to the sum of half-scale single effects on 70M.
 Use .73 per twelfth of 134 works with exclusion checks. Require
 positive lower bounds vs additive, both singles, intact donors,

@@ -381,3 +381,8 @@ NLL over learned intact mixing in one cohort. On [another set of
 works](experiments/167) the interval included zero and both
 methods solved the same four continuations. See [source ablations](experiments/168)
 and the [temperature-only control](experiments/169).
+
+[Joint attention interventions](experiments/170) and a
+[training-selected pair](experiments/172) preserved the same exact
+hits as 70M. Across [ten pairs](experiments/173), interaction
+magnitude was reproducible across books but benefit was not.

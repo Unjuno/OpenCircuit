@@ -414,3 +414,12 @@ then cat experiments/168/analysis.md. Next test whether simultaneous
 internal head interventions add information beyond score mixing.
 Require held-out comparisons with additive effects and intact mixing,
 frozen checksums, resource accounting and a PR update.
+
+## Checkpoint 173
+Frozen Pythias, 192 training prompts and two disjoint 288-item
+windows on 24 recurring works. Retire .17 and .73 on 134 books.
+Learned intact mixing led NLL on both. Joint ranking failed to
+produce new EM over 70M. Magnitude transferred but utility did
+not rank reliably. Next run python verify.py and cat NEXT_TASK.md.
+Use four CPU cores and 16 GiB. Require a locked context ablation
+with adjusted comparisons and no donor updates before scaling.

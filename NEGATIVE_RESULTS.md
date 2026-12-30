@@ -181,3 +181,7 @@ gain vs learned intact fell from 0.00533 to 0.00190 nats/token
 and its interval included zero. The 31M incremental contribution
 at fixed coefficients was unresolved in both cohorts.
 169. The joint advantage over equally parameterized temperature mixing was unresolved on 167.
+
+170–173. No new greedy hits over 70M for either selected pair.
+Even the adjusted gain for 6+23 over addition left a deficit against
+its best simpler control. See experiments/173/analysis.md.

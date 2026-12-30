@@ -4,7 +4,9 @@ import sys
 
 
 def load():
-    assert json.loads(Path("../171/choice.json").read_text()) == json.loads(Path("choice.json").read_text())
+    assert json.loads(Path("../171/choice.json").read_text()) == json.loads(
+        Path("choice.json").read_text()
+    )
     env = json.loads(Path("test_environment.json").read_text())
     assert (
         env["updated"] == 0
