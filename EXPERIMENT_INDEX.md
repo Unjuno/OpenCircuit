@@ -59,3 +59,6 @@
 - [83](experiments/83) Position-specific repair and damage
 - [84](experiments/84) All keys across all cyclic positions
 - [85](experiments/85) Independent SmolLM2 constrained screen
+- [86](experiments/86) Decoding interaction under matched prompts
+- [87](experiments/87) Oracle recombination decomposition
+- [88](experiments/88) Calibrated rescue and harm overrides

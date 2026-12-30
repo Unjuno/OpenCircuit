@@ -65,3 +65,7 @@ Phase 82 supports a local H1 response effect beyond a scale change
 or one neighboring head. Phase 84 reduces the likelihood of a pure
 middle-row avoidance explanation. H4 and H8 need stronger evidence
 against frozen incumbents. No inference about frontier scaling.
+
+H5 remains open. Phase 87 found 77 query answers absent from both
+donors and mean. Fixed self only modifies one donor. This does
+not establish constructive interactions between distinct models.

@@ -261,3 +261,9 @@ the selector remained uncertain. [Endpoint attribution](experiments/83)
 motivated [all-key rotations](experiments/84). Amplification improved
 middle-key accuracy but the robust contrast against mean logits
 included zero. These findings concern constrained Pythia retrieval.
+
+[Query-level audit](experiments/87) found 53 self successes requiring
+an answer absent from both donors and mean. Self missed 140 pairs
+recoverable by selecting among those three alternatives with access
+to answers. The [follow-up policy](experiments/88) learns rescue
+and harm on separate development tables.

@@ -71,3 +71,6 @@ leave middle-query harm unmeasured.
 The joint criteria failed in 79 (incumbent), 82 (frozen selector)
 and 84 (mean logits). Passing individual adjusted contrasts does
 not establish all-comparator superiority.
+
+Phase 87 fixed self added 53 pairs beyond the retrospective
+donor-plus-mean query oracle but missed 140 of its successes.
