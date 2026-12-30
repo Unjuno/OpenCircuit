@@ -1,0 +1,1 @@
+Run python -m unittest, python run.py and python evaluate.py here with phase 70 files and 268 artifacts. One writer resumes cached batches under /tmp. Evaluation alone is offline. Add --save to evaluation to rebuild metrics.
