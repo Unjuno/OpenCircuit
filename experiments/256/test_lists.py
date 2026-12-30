@@ -13,3 +13,12 @@ class Test(unittest.TestCase):
                     ast.literal_eval(y),
                     sorted(r) if op == "sort" else list(reversed(r)),
                 )
+
+
+class TestFeatures(unittest.TestCase):
+    def test_descriptors(self):
+        from run import features
+
+        a = features([["[1, 2, 3]"] * 4 + ["[2, 1, 4]"]], [[1, 2, 3]])
+        self.assertEqual(a[0, 0, 6:10].tolist(), [1, 1, 1, 0.8])
+        self.assertEqual(a[0, 4, 6:10].tolist(), [0, 1, 0, 0.2])

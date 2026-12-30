@@ -1,0 +1,9 @@
+method,sort,reverse,total
+base,14,13,27
+instruct,14,13,27
+mean,15,16,31
+scaled_base,16,29,45
+scaled_instruct,21,21,42
+rule,17,20,37
+learned,23,32,55
+oracle,29,33,62
