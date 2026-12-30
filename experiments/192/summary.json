@@ -1,0 +1,18 @@
+{
+  "passes": false,
+  "base": {
+    "row_completion": 98,
+    "first_hit": 28,
+    "completion_given_first_hit": 28
+  },
+  "donor": {
+    "row_completion": 107,
+    "first_hit": 42,
+    "completion_given_first_hit": 38
+  },
+  "mean": {
+    "row_completion": 113,
+    "first_hit": 35,
+    "completion_given_first_hit": 35
+  }
+}
